@@ -21,7 +21,8 @@ Repères :
 - Environ **5 tags ⭐⭐⭐** par perso, hors catégorie Univers (voir la règle CONSEIL plus bas).
 - **10 tags maximum par catégorie** : garder les plus iconiques.
 - Un tag partagé par **tout un groupe** n'est pas ⭐⭐⭐ pour chacun (ex. le tatouage d'araignée de la
-  Brigade Fantôme = ⭐⭐).
+  Brigade Fantôme = ⭐⭐). « Groupe » veut dire ici uniquement un groupe qui a son propre tag dans la
+  catégorie Univers (Brigade Fantôme, Akatsuki, Espada, Sternritter, un équipage de One Piece…).
 
 ---
 
