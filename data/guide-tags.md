@@ -38,7 +38,8 @@ Formats :
 - `SI TagA : TagB MAX ⭐` (ou `MAX ⭐⭐`) : quand le perso a TagA, TagB ne dépasse pas cette rareté.
 - `JAMAIS : Tag → Nom, Nom` : ces persos ne doivent pas avoir ce tag.
 - `RÉSERVÉ DANS Manga : Tag → Nom, Nom` : dans ce manga, seuls ces persos ont ce tag.
-- `OBLIGATOIRE : au moins 1 tag Catégorie`.
+- `OBLIGATOIRE : au moins 1 tag Catégorie` (une ligne par catégorie : chaque perso a au moins un tag dans
+  chaque catégorie, sauf Univers).
 - `CONSEIL : …` : simple avertissement, jamais bloquant.
 
 ### Règles
@@ -63,6 +64,9 @@ Formats :
 - JAMAIS : Extraterrestre → Son Gohan, Trunks, Son Goten, Piccolo, Hagoromo Otsutsuki
 - RÉSERVÉ DANS Bleach : Cape → Yhwach
 - OBLIGATOIRE : au moins 1 tag Physique
+- OBLIGATOIRE : au moins 1 tag Rôle
+- OBLIGATOIRE : au moins 1 tag Combat
+- OBLIGATOIRE : au moins 1 tag Caractère
 - CONSEIL : 5 tags ⭐⭐⭐ maximum hors Univers (sauf : persos qui ont Protagoniste, Deutéragoniste, Tritagoniste ou Antagoniste ⭐⭐⭐)
 
 Règles déjà appliquées par les outils (rappel, pas besoin de les vérifier) : 10 tags maximum par
