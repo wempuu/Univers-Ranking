@@ -18,7 +18,9 @@ La rareté est propre à chaque perso : elle dit à quel point ce trait est **ic
 - **⭐ Commun** : vrai, mais secondaire ou ponctuel.
 
 Repères :
-- **Au moins 1 tag ⭐⭐⭐** par perso (règle OBLIGATOIRE plus bas).
+- **Au moins 1 tag ⭐⭐⭐** par perso, hors catégorie Univers (règle OBLIGATOIRE plus bas). Si c'est
+  incohérent ou impossible pour un perso dans les catégories Physique, Rôle, Combat et Caractère, ne pas
+  forcer : prévenir l'utilisateur en citant le cas.
 - Environ **5 tags ⭐⭐⭐** par perso, hors catégorie Univers (voir la règle CONSEIL plus bas).
 - **10 tags maximum par catégorie** : garder les plus iconiques.
 - Un tag partagé par **tout un groupe** n'est pas ⭐⭐⭐ pour chacun (ex. le tatouage d'araignée de la
@@ -64,7 +66,7 @@ Formats :
 - `JAMAIS : Tag → Nom, Nom` : ces persos ne doivent pas avoir ce tag.
 - `RÉSERVÉ DANS Manga : Tag → Nom, Nom` : dans ce manga, seuls ces persos ont ce tag.
 - `OBLIGATOIRE : au moins 1 tag Catégorie` (une ligne par catégorie : chaque perso a au moins un tag dans
-  chaque catégorie, sauf Univers) ; `OBLIGATOIRE : au moins 1 tag ⭐⭐⭐` (toutes catégories confondues).
+  chaque catégorie, sauf Univers) ; `OBLIGATOIRE : au moins 1 tag ⭐⭐⭐ hors Univers`.
 - `CONSEIL : …` : simple avertissement, jamais bloquant.
 
 ### Règles
@@ -80,11 +82,12 @@ Incompatibilités :
 - INTERDIT : Capitaine + Chef militaire (sauf : Genryusai Yamamoto)
 
 Raretés impossibles :
-- MAX ⭐⭐ : Cheveux blonds, Chauve, Non-humain, Uniforme militaire, Tenue traditionnelle
+- MAX ⭐⭐ : Cheveux blonds, Non-humain, Uniforme militaire, Tenue traditionnelle
 - MAX ⭐⭐ : Allié, Soldat, Marchand
-- MIN ⭐⭐ : Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
+- MAX ⭐⭐ : Vol
+- MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
-- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Pouvoir culinaire, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits
+- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Pouvoir culinaire, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
 - UNIQUEMENT ⭐⭐ : Peau colorée, Costume
 - UNIQUEMENT ⭐⭐ : Assassin, Esclave / Opprimé
@@ -117,7 +120,7 @@ Minimums :
 - OBLIGATOIRE : au moins 1 tag Rôle
 - OBLIGATOIRE : au moins 1 tag Combat
 - OBLIGATOIRE : au moins 1 tag Caractère
-- OBLIGATOIRE : au moins 1 tag ⭐⭐⭐
+- OBLIGATOIRE : au moins 1 tag ⭐⭐⭐ hors Univers
 - CONSEIL : 5 tags ⭐⭐⭐ maximum hors Univers (sauf : persos qui ont Protagoniste, Deutéragoniste, Tritagoniste ou Antagoniste ⭐⭐⭐)
 
 Règles déjà appliquées par les outils (rappel, pas besoin de les vérifier) : 10 tags maximum par
@@ -160,13 +163,17 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
     One Piece, Shirahoshi, les démons à queues de Naruto, Shenron).
 - **Petit** : le perso est nettement plus petit qu'un humain adulte (sans être un enfant).
 - **Musclé** : le perso a une carrure musclée qui se remarque.
-  - ⭐⭐⭐ : le perso a Super-force ⭐⭐⭐, ou sa musculature est très caractéristique (ex. Jesus Burgess,
-    Yujiro Hanma de Baki).
+  - ⭐ : le perso est sec et musclé, mais pas anormalement massif.
+  - ⭐⭐ : le perso est trop baraqué et massif pour un humain.
+  - ⭐⭐⭐ : le perso a au moins Super-force ⭐⭐, et être anormalement musclé et massif est très iconique
+    pour lui (ex. Jesus Burgess, Yujiro Hanma de Baki).
 - **Corpulent** : le perso est gros, rond.
 - **Cheveux longs** : le perso a des cheveux longs marquants (hommes uniquement).
   - Cas particuliers : jamais pour les femmes (voir règles), sauf cas spéciaux.
 - **Chauve** : le perso a le crâne rasé ou chauve.
-  - ⭐⭐⭐ : jamais, sauf cas très spéciaux (ex. Saitama de One Punch Man, très connu pour son crâne).
+  - ⭐ : jamais.
+  - ⭐⭐ : le perso est chauve.
+  - ⭐⭐⭐ : le crâne chauve est l'iconographie principale du perso (ex. Saitama de One Punch Man).
 - **Cheveux blonds** : le perso a les cheveux blonds. Les cheveux noirs ou bruns n'ont pas de tag.
   - ⭐⭐⭐ : jamais.
 - **Cheveux rouges** : le perso a les cheveux rouge vif.
@@ -641,6 +648,7 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ : le perso vole grâce à une transformation ou à l'activation de son pouvoir (ex. Luffy, Loki).
   - ⭐⭐ : le perso sait voler de base, sans l'aide d'un pouvoir (ex. Goku et Vegeta, qui n'utilisent que
     le ki).
+  - ⭐⭐⭐ : jamais.
 - **Invisibilité** : le perso peut se rendre invisible.
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
@@ -706,6 +714,7 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
 - **Fils / Chaînes** : le perso se bat avec des fils, des chaînes ou d'autres liens.
+  - ⭐ : jamais.
   - ⭐⭐ : des chaînes ou d'autres liens (ex. Gunko, Hanta Sero de My Hero Academia).
   - ⭐⭐⭐ : des fils.
 - **Pouvoir élastique** : le perso peut allonger ou étirer son corps, ou maîtrise une matière élastique.
