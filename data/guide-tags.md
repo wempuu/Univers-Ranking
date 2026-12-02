@@ -19,8 +19,10 @@ La rareté est propre à chaque perso : elle dit à quel point ce trait est **ic
 
 Repères :
 - **Au moins 1 tag ⭐⭐⭐** par perso, hors catégorie Univers (règle OBLIGATOIRE plus bas). Si c'est
-  incohérent ou impossible pour un perso dans les catégories Physique, Rôle, Combat et Caractère, ne pas
-  forcer : prévenir l'utilisateur en citant le cas.
+  incohérent ou impossible pour un perso dans les catégories Physique, Rôle, Combat et Caractère, voir
+  d'abord si un tag Caractère peut passer ⭐⭐⭐, même s'il ne fait pas sa renommée. Si ce n'est toujours
+  pas possible, ne pas forcer : prévenir l'utilisateur en citant le cas.
+- **Au moins 3 tags** en Physique et **au moins 3 tags** en Caractère par perso (règles OBLIGATOIRE).
 - Environ **5 tags ⭐⭐⭐** par perso, hors catégorie Univers (voir la règle CONSEIL plus bas).
 - **10 tags maximum par catégorie** : garder les plus iconiques.
 - Un tag partagé par **tout un groupe** n'est pas ⭐⭐⭐ pour chacun (ex. le tatouage d'araignée de la
@@ -65,8 +67,9 @@ Formats :
 - `UN PAR MANGA : Tag` : un seul perso par manga peut avoir ce tag.
 - `JAMAIS : Tag → Nom, Nom` : ces persos ne doivent pas avoir ce tag.
 - `RÉSERVÉ DANS Manga : Tag → Nom, Nom` : dans ce manga, seuls ces persos ont ce tag.
-- `OBLIGATOIRE : au moins 1 tag Catégorie` (une ligne par catégorie : chaque perso a au moins un tag dans
-  chaque catégorie, sauf Univers) ; `OBLIGATOIRE : au moins 1 tag ⭐⭐⭐ hors Univers`.
+- `OBLIGATOIRE : au moins N tags Catégorie` (chaque perso a au moins N tags dans cette catégorie) ;
+  `OBLIGATOIRE : au moins 1 tag ⭐⭐⭐ hors Univers`.
+- `SI TagA ⭐⭐ ou plus : …` : la condition vaut quand le perso a TagA à cette rareté ou au-dessus.
 - `CONSEIL : …` : simple avertissement, jamais bloquant.
 
 ### Règles
@@ -84,27 +87,26 @@ Incompatibilités :
 Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Non-humain, Uniforme militaire, Tenue traditionnelle
 - MAX ⭐⭐ : Allié, Soldat, Marchand
-- MAX ⭐⭐ : Vol
+- MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
-- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Pouvoir culinaire, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits
+- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
-- UNIQUEMENT ⭐⭐ : Peau colorée, Costume
+- UNIQUEMENT ⭐⭐ : Peau colorée, Costume, Cheveux colorés, Malade
 - UNIQUEMENT ⭐⭐ : Assassin, Esclave / Opprimé
-- UNIQUEMENT ⭐⭐ : Arme Tranchante, Bâton
+- UNIQUEMENT ⭐⭐ : Arme Tranchante, Bâton, Non combattant
 - UNIQUEMENT ⭐⭐⭐ : Squelette, Homme-poisson
 - UNIQUEMENT ⭐⭐⭐ : Protagoniste, Deutéragoniste, Tritagoniste, Cuisinier, Clown, Sniper
-- UNIQUEMENT ⭐⭐⭐ : Invisibilité, Contrôle du son, Pouvoir musical, Magnétisme, Pétrification, Pouvoir Romantique, Chronomorphose, Séisme, Copie
+- UNIQUEMENT ⭐⭐⭐ : Invisibilité, Contrôle du son, Pouvoir musical, Magnétisme, Pétrification, Pouvoir Romantique, Chronomorphose, Séisme, Copie, Pouvoir culinaire, Dévoration
 - UNIQUEMENT ⭐⭐⭐ : Pervers
 - SI Âgé : Cheveux gris / blancs MAX ⭐ (sauf : King, Imu)
 
 Liens obligatoires :
-- SI Sniper : Armes à distance ⭐⭐⭐ OU Armes à feu ⭐⭐⭐
-- SI Armes à feu ⭐⭐⭐ : Sniper ⭐⭐⭐
-- SI Armes à distance ⭐⭐⭐ : Sniper ⭐⭐⭐
+- SI Sniper ⭐⭐ ou plus : Armes à distance ⭐⭐⭐ OU Armes à feu ⭐⭐⭐ (sauf : )
 - UN PAR MANGA : Protagoniste
 
 Univers :
+- UNIQUEMENT ⭐⭐⭐ : Nen : Renforcement, Nen : Émission, Nen : Transformation, Nen : Manipulation, Nen : Matérialisation, Nen : Spécialisation
 - ⭐⭐⭐ RÉSERVÉ : Pirate → Monkey D. Luffy, Gol D. Roger, Marshall D. Teach (Barbe Noire), Baggy, Shiki
 
 Persos exclus :
@@ -116,11 +118,11 @@ Persos exclus :
 - RÉSERVÉ DANS Bleach : Cape → Yhwach
 
 Minimums :
-- OBLIGATOIRE : au moins 1 tag Physique
+- OBLIGATOIRE : au moins 3 tags Physique
 - OBLIGATOIRE : au moins 1 tag Rôle
-- OBLIGATOIRE : au moins 1 tag Combat
-- OBLIGATOIRE : au moins 1 tag Caractère
+- OBLIGATOIRE : au moins 3 tags Caractère
 - OBLIGATOIRE : au moins 1 tag ⭐⭐⭐ hors Univers
+- CONSEIL : un perso jamais vu combattre mais supposé combattant (ex. Assistant de Zeno) reçoit au moins 1 tag Combat, le plus associable à lui ; un perso connu pour ne pas combattre reçoit Non combattant
 - CONSEIL : 5 tags ⭐⭐⭐ maximum hors Univers (sauf : persos qui ont Protagoniste, Deutéragoniste, Tritagoniste ou Antagoniste ⭐⭐⭐)
 
 Règles déjà appliquées par les outils (rappel, pas besoin de les vérifier) : 10 tags maximum par
@@ -174,18 +176,31 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ : jamais.
   - ⭐⭐ : le perso est chauve.
   - ⭐⭐⭐ : le crâne chauve est l'iconographie principale du perso (ex. Saitama de One Punch Man).
-- **Cheveux blonds** : le perso a les cheveux blonds. Les cheveux noirs ou bruns n'ont pas de tag.
+**Couleurs de cheveux** : chaque perso a le tag de sa couleur de cheveux, sauf les cheveux noirs ou bruns
+(pas de tag). Un perso aux cheveux de deux couleurs a Cheveux colorés ⭐⭐ et le tag de chacune des deux
+couleurs en ⭐ (ex. Uta : Cheveux colorés ⭐⭐, Cheveux rouges ⭐, Cheveux gris / blancs ⭐) ; cela passe
+avant les repères ci-dessous.
+
+- **Cheveux blonds** : le perso a les cheveux blonds.
+  - ⭐ : le perso a eu les cheveux blonds dans le passé, ou les a lors d'une transformation, ou il est peu
+    important pour l'histoire.
+  - ⭐⭐ : le perso a les cheveux blonds (cas général).
   - ⭐⭐⭐ : jamais.
-- **Cheveux rouges** : le perso a les cheveux rouge vif.
-- **Cheveux roux** : le perso a les cheveux orange (comme Nami).
 - **Cheveux gris / blancs** : le perso a les cheveux gris ou blancs.
-  - ⭐ : le perso est âgé.
-  - ⭐⭐ : le perso est plus jeune et c'est sa couleur naturelle.
-- **Cheveux verts** : le perso a les cheveux verts.
-- **Cheveux bleus** : le perso a les cheveux bleus.
-- **Cheveux roses** : le perso a les cheveux roses.
-- **Cheveux violets** : le perso a les cheveux violets.
-- **Cheveux colorés** : le perso a des cheveux de trois couleurs ou plus.
+  - ⭐ : le perso est âgé (voir règles), ou a eu ces cheveux dans le passé ou lors d'une transformation.
+  - ⭐⭐ : le perso a les cheveux gris ou blancs.
+
+Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange), **Cheveux verts**,
+**Cheveux bleus**, **Cheveux roses** et **Cheveux violets** :
+- le perso a les cheveux de cette couleur.
+  - ⭐ : le perso a eu cette couleur dans le passé (ex. un perso âgé autrefois roux, aux cheveux gris
+    aujourd'hui), ou l'a lors d'une transformation (ex. Goku, Vegeta).
+  - ⭐⭐ : le perso a les cheveux de cette couleur (ex. Nami pour Cheveux roux).
+  - ⭐⭐⭐ : pas de repère précis, suivre la grille générale.
+
+- **Cheveux colorés** : le perso a des cheveux de deux couleurs ou plus (ex. Uta).
+  - ⭐ et ⭐⭐⭐ : jamais.
+  - ⭐⭐ : tous les persos qui ont le tag.
 - **Barbu** : le perso porte la barbe.
   - ⭐ : le perso a un peu de barbe, qui ne change pas la forme de son visage.
   - ⭐⭐ : le perso a une barbe très fournie.
@@ -308,6 +323,11 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐⭐ : le nez du perso n'est pas normal.
   - ⭐⭐⭐ : le nez fait partie de l'iconographie du perso (ex. Usopp, Baggy).
   - Cas particuliers : les persos qui ont Animal anthropomorphe ne peuvent pas avoir ce tag.
+- **Malade** : le perso a une maladie incurable, ou a été malade plus de 3 fois dans le manga (ex. Barbe
+  Blanche, Ukitake).
+  - ⭐ et ⭐⭐⭐ : jamais.
+  - ⭐⭐ : tous les persos qui ont le tag.
+  - Cas particuliers : pas pour le protagoniste.
 
 ### Rôle
 
@@ -367,7 +387,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
     médecin de métier.
   - ⭐⭐ : le perso est médecin de métier.
   - ⭐⭐⭐ : le perso est médecin de métier et a déjà soigné le héros (ex. Sakura, Tsunade, Chopper,
-    Trafalgar Law), ou n'a pas d'autre compétence connue, comme le combat (ex. Dr. Hiriluk).
+    Trafalgar Law), ou est simplement proche du héros (ex. Leorio), ou n'a pas d'autre compétence connue, comme le
+    combat (ex. Dr. Hiriluk).
 - **Assassin** : le perso tue sur contrat ou par métier (famille Zoldyck).
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.
@@ -504,7 +525,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ : le perso est connu pour avoir des enfants, sans que ce soit important pour l'histoire (ex.
     Krilin).
   - ⭐⭐ : le perso ou ses enfants sont importants pour l'histoire.
-  - ⭐⭐⭐ : le perso est un protagoniste qui a des enfants, ou un parent du protagoniste.
+  - ⭐⭐⭐ : le perso est un protagoniste qui a des enfants, ou un parent du protagoniste ou du
+    deutéragoniste.
 - **Frère / Soeur** : le perso a un frère ou une sœur.
   - ⭐ : le perso est connu pour avoir un frère ou une sœur, sans que ce soit important pour l'histoire.
   - ⭐⭐ : le perso ou sa fratrie sont importants pour l'histoire.
@@ -516,7 +538,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
   - Cas particuliers : le perso a aussi Armes à distance ⭐⭐⭐ ou Armes à feu ⭐⭐⭐ (selon leurs
-    définitions), et inversement.
+    définitions). Un perso qui n'a que Projectiles, sans Armes à distance ni Armes à feu, n'a pas Sniper, sauf
+    cas particulier (ex. le perso a le titre de sniper dans le manga).
 - **Noble** : le perso appartient à une famille de la noblesse.
   - ⭐ : le perso est issu d'une famille noble peu importante dans le manga (ex. Vivi, Sanji).
   - ⭐⭐ : le perso est issu de la noblesse principale du manga (ex. les Dragons célestes dans One Piece).
@@ -592,14 +615,14 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ : jamais.
   - ⭐⭐ : le perso utilise une arme à feu mais n'est pas connu pour ça.
   - ⭐⭐⭐ : la renommée du perso repose sur son arme à feu.
-  - Cas particuliers : jamais avec Armes à distance ; un perso qui a Armes à feu ⭐⭐⭐ a aussi Sniper
-    ⭐⭐⭐.
-- **Armes à distance** : le perso utilise de façon récurrente un arc, un lance-pierre ou des projectiles.
+  - Cas particuliers : jamais avec Armes à distance. Un perso qui a Sniper a Armes à feu ⭐⭐⭐ ou Armes à
+    distance ⭐⭐⭐.
+- **Armes à distance** : le perso utilise de façon récurrente une arme à distance (arc, lance-pierre…).
   - ⭐ : jamais.
   - ⭐⭐ : le perso utilise une arme à distance mais n'est pas connu pour ça.
   - ⭐⭐⭐ : la renommée du perso repose sur son arme à distance.
-  - Cas particuliers : jamais avec Armes à feu ; un perso qui a Armes à distance ⭐⭐⭐ a aussi Sniper
-    ⭐⭐⭐.
+  - Cas particuliers : jamais avec Armes à feu. Un perso qui a Sniper a Armes à distance ⭐⭐⭐ ou Armes à
+    feu ⭐⭐⭐. Des projectiles lancés sans arme relèvent de Projectiles.
 - **Arme contondante** : le perso utilise une massue, un poing américain…
   - ⭐ : un bâton ou une arme plutôt fine (ex. Nami, Smoker).
   - ⭐⭐ : un marteau, un poing américain ou une autre arme de ce type (ex. Loki).
@@ -764,7 +787,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐ : le perso a déjà tiré des lasers grâce à une arme ou un pouvoir, mais n'est pas connu pour ça.
   - ⭐⭐ : le perso utilise régulièrement des lasers en combat.
   - ⭐⭐⭐ : une technique iconique du perso est un laser, ou son pouvoir est lié au laser (ex. Kizaru).
-  - Cas particuliers : les projectiles d'énergie (balles ou boules) ne comptent pas.
+  - Cas particuliers : les rayons de ki comptent, mais seuls les utilisateurs du Kamehameha ont ⭐⭐⭐ pour
+    un rayon de ki (les autres ⭐⭐ au plus) ; les projectiles d'énergie (balles ou boules) ne comptent pas.
 - **Pouvoir musical** : le pouvoir principal du perso est lié à la musique (ex. Brook, Uta, Melody).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
@@ -827,10 +851,11 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐⭐ : le perso a un pouvoir lié à l'âme, mais n'est pas connu pour ça (ex. Brook).
   - ⭐⭐⭐ : le pouvoir du perso lui permet de manipuler l'âme des autres ou de donner une âme à un objet
     (ex. Big Mom).
-- **Pouvoir culinaire** : le pouvoir du perso est lié à la nourriture.
-  - ⭐ : jamais.
-  - ⭐⭐ : le pouvoir permet de contrôler un aliment.
-  - ⭐⭐⭐ : le pouvoir permet d'avaler n'importe quoi.
+- **Pouvoir culinaire** : le perso contrôle un aliment et s'en sert pour se battre (ex. Katakuri,
+  Perospero).
+  - ⭐ et ⭐⭐ : jamais.
+  - ⭐⭐⭐ : tous les persos qui ont le tag.
+  - Cas particuliers : un pouvoir qui permet de manger des gens ou des objets relève de Dévoration.
 - **Peur** : le perso inspire ou manipule la peur.
   - ⭐ : jamais.
   - ⭐⭐ : le pouvoir du perso n'est pas directement lié à la peur, mais peut l'inspirer (ex. Moria, Big
@@ -873,12 +898,33 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐⭐ : le perso peut invoquer ou contrôler des fantômes, ou se transformer en fantôme (ex. Brook, Kon,
     Gotenks).
   - ⭐⭐⭐ : les fantômes sont la principale façon de se battre du perso (ex. Perona).
+- **Projectiles** : le perso lance des projectiles à la main ou grâce à une compétence, sans arme.
+  - ⭐ : le perso sait lancer des projectiles, mais seulement comme compétence secondaire (ex. la plupart
+    des shinobis de Naruto).
+  - ⭐⭐ : lancer des projectiles est la principale capacité du perso (ex. Tenten, Gotoh).
+  - ⭐⭐⭐ : jamais.
+  - Cas particuliers : à distinguer de Armes à distance et Armes à feu, qui demandent une arme ; un perso
+    peut avoir les deux, mais Tenten et Gotoh n'ont que Projectiles. Sans Armes à distance ni Armes à feu,
+    pas de Sniper (voir Sniper).
+- **Non combattant** : le perso est connu pour ne pas être un combattant.
+  - ⭐ et ⭐⭐⭐ : jamais.
+  - ⭐⭐ : tous les persos qui ont le tag.
+  - Cas particuliers : un perso jamais vu combattre mais supposé combattant (ex. Assistant de Zeno) n'a
+    pas ce tag : il reçoit au moins 1 tag Combat, le plus associable à lui.
+- **Dévoration** : le pouvoir du perso lui permet de manger des gens ou des objets (ex. Wapol, Gluttony
+  de Fullmetal Alchemist).
+  - ⭐ et ⭐⭐ : jamais.
+  - ⭐⭐⭐ : tous les persos qui ont le tag.
+- **Lames multiples** : le perso est un épéiste qui se bat avec deux épées ou plus.
+  - ⭐ : jamais.
+  - ⭐⭐ : le perso s'est déjà battu avec plusieurs lames (ex. Killer Bee).
+  - ⭐⭐⭐ : se battre avec plusieurs lames est le style principal du perso (ex. Zoro, Jushiro Ukitake).
 
 ### Caractère
 
 **Raretés communes** à tous les tags Caractère, sauf Manipulateur, Charismatique, Mystérieux, Vengeur,
 Pervers, Fêtard, Travailleur et Fanatique (qui ont leurs propres repères plus bas) :
-- ⭐ : le perso a indéniablement ce trait de caractère, mais n'est pas du tout connu pour lui (ex.
+- ⭐ : le perso a ce trait de caractère, mais n'est pas du tout connu pour lui (ex.
   Arrogant pour Lucci).
 - ⭐⭐ : le perso est connu pour ce trait, mais il ne fait pas partie de son iconographie (ex. Arrogant
   pour Cell).
@@ -1037,4 +1083,4 @@ que les Alters, au plus One for All) ni de race.
 - **Fourmi-chimère**
 - **Garde royal**
 - **Kuruta**
-- **Nen : Renforcement**, **Nen : Émission**, **Nen : Transformation**, **Nen : Manipulation**, **Nen : Matérialisation**, **Nen : Spécialisation** : type de Nen, seulement s'il est confirmé ou se déduit d'une capacité montrée.
+- **Nen : Renforcement**, **Nen : Émission**, **Nen : Transformation**, **Nen : Manipulation**, **Nen : Matérialisation**, **Nen : Spécialisation** : type de Nen, seulement s'il est confirmé ou se déduit d'une capacité montrée ; toujours ⭐⭐⭐.
