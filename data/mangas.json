@@ -4135,7 +4135,8 @@
             },
             "role": {
               "Conseiller": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Transformation": 2,
@@ -4201,7 +4202,8 @@
             },
             "role": {
               "Conseiller": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Transformation": 2,
@@ -4267,7 +4269,8 @@
             },
             "role": {
               "Conseiller": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Épée": 3,
@@ -4335,7 +4338,8 @@
             },
             "role": {
               "Conseiller": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Transformation": 2,
@@ -4403,7 +4407,8 @@
               "Chef militaire": 2,
               "Conseiller": 2,
               "Parent": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Épée": 3,
