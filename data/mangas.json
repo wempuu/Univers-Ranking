@@ -3319,6 +3319,7 @@
               "Criminel"
             ],
             "style-de-combat": [
+              "Arme perçante",
               "Super-force"
             ],
             "caractere": [
@@ -3340,7 +3341,8 @@
               "Criminel": 2
             },
             "style-de-combat": {
-              "Super-force": 2
+              "Super-force": 2,
+              "Arme perçante": 2
             },
             "caractere": {
               "Sadique": 2,
