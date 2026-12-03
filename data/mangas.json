@@ -188,7 +188,8 @@
         "Projectiles",
         "Non combattant",
         "Dévoration",
-        "Lames multiples"
+        "Lames multiples",
+        "Lance"
       ]
     },
     "caractere": {
@@ -1497,7 +1498,8 @@
               "Super-force",
               "Séisme",
               "Durabilité",
-              "Onde de choc"
+              "Onde de choc",
+              "Lance"
             ],
             "caractere": [
               "Loyal",
@@ -1531,7 +1533,8 @@
               "Super-force": 2,
               "Séisme": 3,
               "Durabilité": 2,
-              "Onde de choc": 2
+              "Onde de choc": 2,
+              "Lance": 3
             },
             "caractere": {
               "Loyal": 2,
@@ -3370,7 +3373,8 @@
             ],
             "style-de-combat": [
               "Arme perçante",
-              "Super-force"
+              "Super-force",
+              "Lance"
             ],
             "caractere": [
               "Colérique",
@@ -3394,7 +3398,8 @@
             },
             "style-de-combat": {
               "Arme perçante": 3,
-              "Super-force": 2
+              "Super-force": 2,
+              "Lance": 3
             },
             "caractere": {
               "Naïf": 2
@@ -12650,7 +12655,9 @@
             "style-de-combat": [
               "Arme Tranchante",
               "Régénération",
-              "Manipulation des âmes"
+              "Arme perçante",
+              "Manipulation des âmes",
+              "Lance"
             ],
             "caractere": [
               "Sadique",
@@ -12674,7 +12681,9 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Régénération": 3,
-              "Manipulation des âmes": 2
+              "Manipulation des âmes": 2,
+              "Arme perçante": 3,
+              "Lance": 2
             },
             "caractere": {
               "Sadique": 2,
@@ -14454,7 +14463,8 @@
             ],
             "style-de-combat": [
               "Katana",
-              "Poison"
+              "Poison",
+              "Arme perçante"
             ],
             "caractere": [
               "Arrogant",
@@ -14479,7 +14489,8 @@
             },
             "style-de-combat": {
               "Katana": 2,
-              "Poison": 3
+              "Poison": 3,
+              "Arme perçante": 3
             },
             "caractere": {
               "Arrogant": 2,
@@ -14510,6 +14521,7 @@
               "Combat à mains nues",
               "Arts martiaux",
               "Poison",
+              "Arme perçante",
               "Super-vitesse"
             ],
             "caractere": [
@@ -14536,7 +14548,8 @@
               "Combat à mains nues": 2,
               "Arts martiaux": 3,
               "Poison": 2,
-              "Super-vitesse": 2
+              "Super-vitesse": 2,
+              "Arme perçante": 2
             },
             "caractere": {
               "Sérieux": 2,
@@ -14942,7 +14955,8 @@
               "Ennemi devenu allié"
             ],
             "style-de-combat": [
-              "Arme perçante"
+              "Arme perçante",
+              "Lance"
             ],
             "caractere": [
               "Courageux",
@@ -14963,7 +14977,8 @@
               "Soldat": 2
             },
             "style-de-combat": {
-              "Arme perçante": 3
+              "Arme perçante": 3,
+              "Lance": 3
             },
             "caractere": {
               "Courageux": 2,
@@ -15348,7 +15363,8 @@
             "style-de-combat": [
               "Transformation",
               "Arme perçante",
-              "Laser"
+              "Laser",
+              "Lance"
             ],
             "caractere": [
               "Joyeux",
@@ -15368,7 +15384,8 @@
             },
             "style-de-combat": {
               "Transformation": 2,
-              "Arme perçante": 3
+              "Arme perçante": 3,
+              "Lance": 2
             },
             "caractere": {
               "Naïf": 2,
@@ -16976,7 +16993,6 @@
             ],
             "style-de-combat": [
               "Manipulation mentale",
-              "Arme perçante",
               "Métamorphose",
               "Contrôle corporel",
               "Projectiles"
@@ -17003,7 +17019,6 @@
             },
             "style-de-combat": {
               "Manipulation mentale": 3,
-              "Arme perçante": 2,
               "Métamorphose": 2,
               "Contrôle corporel": 3,
               "Projectiles": 2

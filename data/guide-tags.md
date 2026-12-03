@@ -90,7 +90,7 @@ Raretés impossibles :
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
-- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples
+- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
 - UNIQUEMENT ⭐⭐ : Peau colorée, Costume, Cheveux colorés, Malade
 - UNIQUEMENT ⭐⭐ : Assassin, Esclave / Opprimé
@@ -767,9 +767,10 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : jamais.
   - ⭐⭐ : le perso ne peut contrôler que certaines parties du corps des autres.
   - ⭐⭐⭐ : le perso peut manipuler entièrement le corps de quelqu'un d'autre (ex. Doflamingo, Imu, Ino).
-- **Arme perçante** : le perso utilise une lance, un trident…
+- **Arme perçante** : le perso utilise une arme de corps à corps pointue (ex. trident). Les armes de lancer ne
+  comptent pas.
   - ⭐ : jamais.
-  - ⭐⭐ : une autre arme perçante (ex. Crocodile, Illumi).
+  - ⭐⭐ : une arme perçante qui n'a pas une apparence longue comme une lance ou un trident (ex. Crocodile).
   - ⭐⭐⭐ : une lance ou un trident.
 - **Pouvoir démoniaque** : le perso a un pouvoir qui vient d'un démon ou en a l'aspect.
   - ⭐ : jamais.
@@ -921,6 +922,10 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : jamais.
   - ⭐⭐ : le perso s'est déjà battu avec plusieurs lames (ex. Killer Bee).
   - ⭐⭐⭐ : se battre avec plusieurs lames est le style principal du perso (ex. Zoro, Jushiro Ukitake).
+- **Lance** : le perso utilise une lance.
+  - ⭐ : jamais.
+  - ⭐⭐ : le perso a déjà utilisé plusieurs fois une lance en combat.
+  - ⭐⭐⭐ : l'arme principale du perso est une lance (ex. Barbe Blanche, Weevil).
 
 ### Caractère
 
