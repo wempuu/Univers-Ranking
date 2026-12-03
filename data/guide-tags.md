@@ -789,9 +789,8 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Laser** : le perso tire des rayons laser.
   - ⭐ : le perso a déjà tiré des lasers grâce à une arme ou un pouvoir, mais n'est pas connu pour ça.
   - ⭐⭐ : le perso utilise régulièrement des lasers en combat.
-  - ⭐⭐⭐ : une technique iconique du perso est un laser, ou son pouvoir est lié au laser (ex. Kizaru).
-  - Cas particuliers : les rayons de ki comptent, mais seuls les utilisateurs du Kamehameha ont ⭐⭐⭐ pour
-    un rayon de ki (les autres ⭐⭐ au plus) ; les projectiles d'énergie (balles ou boules) ne comptent pas.
+  - ⭐⭐⭐ : son pouvoir est lié au laser (ex. Kizaru), hors ki et reiatsu, ou son arme principale génère des
+    lasers.
 - **Pouvoir musical** : le pouvoir principal du perso est lié à la musique (ex. Brook, Uta, Melody).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.

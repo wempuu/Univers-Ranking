@@ -6603,9 +6603,9 @@
               "Téléportation": 2,
               "Transformation": 3,
               "Vol": 2,
-              "Laser": 3,
               "Super-force": 2,
-              "Super-vitesse": 2
+              "Super-vitesse": 2,
+              "Laser": 2
             },
             "caractere": {
               "Joyeux": 3,
@@ -6749,7 +6749,7 @@
               "Arts martiaux": 2,
               "Transformation": 2,
               "Vol": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Timide": 2,
@@ -6885,7 +6885,7 @@
               "Arts martiaux": 2,
               "Arme Tranchante": 2,
               "Vol": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Joyeux": 2,
@@ -7005,7 +7005,7 @@
               "Arts martiaux": 2,
               "Transformation": 2,
               "Vol": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Joyeux": 2,
@@ -7120,7 +7120,7 @@
             "style-de-combat": {
               "Arts martiaux": 2,
               "Vol": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Romantique": 2
@@ -7463,7 +7463,7 @@
               "Arts martiaux": 3,
               "Scellement": 2,
               "Modification corporelle": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Excentrique": 2,
@@ -7842,7 +7842,7 @@
               "Absorption d'énergie": 3,
               "Clones": 2,
               "Copie": 3,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Arrogant": 2,
@@ -8678,7 +8678,7 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Transformation": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Arrogant": 2,
@@ -9134,12 +9134,12 @@
               "Antagoniste": 3
             },
             "style-de-combat": {
-              "Laser": 3,
               "Vol": 2,
               "Téléportation": 2,
               "Explosions": 2,
               "Régénération": 3,
-              "Modification corporelle": 2
+              "Modification corporelle": 2,
+              "Laser": 2
             },
             "caractere": {
               "Sadique": 3,
@@ -15211,7 +15211,7 @@
             "style-de-combat": {
               "Transformation": 2,
               "Régénération": 3,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Calme": 2,
