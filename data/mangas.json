@@ -2281,8 +2281,7 @@
             "role": {
               "Bras droit": 3,
               "Criminel": 2,
-              "Esclave / Opprimé": 2,
-              "Antagoniste": 2
+              "Esclave / Opprimé": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -2348,8 +2347,7 @@
             },
             "role": {
               "Criminel": 2,
-              "Scientifique": 3,
-              "Antagoniste": 2
+              "Scientifique": 3
             },
             "style-de-combat": {
               "Transformation": 2,
@@ -4136,7 +4134,6 @@
               "Moustachu": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Conseiller": 2,
               "Noble": 2
             },
@@ -4203,7 +4200,6 @@
               "Barbu": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Conseiller": 2,
               "Noble": 2
             },
@@ -4270,7 +4266,6 @@
               "Moustachu": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Conseiller": 2,
               "Noble": 2
             },
@@ -4339,7 +4334,6 @@
               "Moustachu": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Conseiller": 2,
               "Noble": 2
             },
@@ -4406,7 +4400,6 @@
               "Cheveux blonds": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Chef militaire": 2,
               "Conseiller": 2,
               "Parent": 2,
@@ -4470,7 +4463,6 @@
               "Cheveux rouges": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Chef militaire": 2,
               "Frère / Soeur": 2,
               "Noble": 2
@@ -5181,9 +5173,9 @@
               "Fumeur"
             ],
             "role": [
-              "Antagoniste",
               "Rival",
-              "Soldat"
+              "Soldat",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Arme contondante",
@@ -5208,7 +5200,8 @@
             },
             "role": {
               "Rival": 2,
-              "Soldat": 2
+              "Soldat": 2,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Bâton": 2,
@@ -5626,7 +5619,7 @@
               "Loyal": 2
             },
             "univers": {
-              "Logia": 2
+              "Logia": 3
             }
           }
         },
@@ -6403,7 +6396,7 @@
               "Sadique": 2
             },
             "univers": {
-              "Logia": 2
+              "Logia": 3
             }
           }
         },
@@ -7938,8 +7931,7 @@
               "Peau colorée"
             ],
             "role": [
-              "Antagoniste",
-              "Parent"
+              "Antagoniste"
             ],
             "style-de-combat": [
               "Magie",
@@ -8083,7 +8075,6 @@
               "Moustachu": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Soldat": 2,
               "Extraterrestre": 3
             },
@@ -8208,8 +8199,7 @@
             "role": {
               "Leader": 2,
               "Soldat": 2,
-              "Extraterrestre": 3,
-              "Antagoniste": 2
+              "Extraterrestre": 3
             },
             "style-de-combat": {
               "Métamorphose": 2,
@@ -12392,12 +12382,12 @@
               "Cheveux rouges": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Leader": 3,
               "Orphelin": 3,
               "Organisation": 3,
               "Ninja": 2,
-              "Criminel": 3
+              "Criminel": 3,
+              "Antagoniste": 3
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -12512,8 +12502,7 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2,
-              "Antagoniste": 2
+              "Ninja": 2
             },
             "style-de-combat": {
               "Épée": 3,
@@ -12566,8 +12555,7 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2,
-              "Antagoniste": 2
+              "Ninja": 2
             },
             "style-de-combat": {
               "Vol": 2,
@@ -12622,7 +12610,6 @@
               "Criminel": 2,
               "Organisation": 3,
               "Ninja": 2,
-              "Antagoniste": 2,
               "Orphelin": 2
             },
             "style-de-combat": {
@@ -12677,8 +12664,7 @@
               "Criminel": 2,
               "Religieux": 3,
               "Organisation": 3,
-              "Ninja": 2,
-              "Antagoniste": 2
+              "Ninja": 2
             },
             "style-de-combat": {
               "Arme Tranchante": 2,
@@ -12850,8 +12836,7 @@
             "role": {
               "Espion": 3,
               "Organisation": 3,
-              "Criminel": 2,
-              "Antagoniste": 2
+              "Criminel": 2
             },
             "style-de-combat": {
               "Clones": 2,
@@ -14922,7 +14907,6 @@
               "Tenue traditionnelle": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Traître": 3
             },
             "style-de-combat": {
@@ -15323,7 +15307,6 @@
               "Masque": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Organisation": 2
             },
             "style-de-combat": {
@@ -15425,7 +15408,6 @@
               "Non-humain": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Organisation": 2
             },
             "style-de-combat": {
@@ -15476,7 +15458,6 @@
               "Non-humain": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Scientifique": 3,
               "Organisation": 2
             },
@@ -15532,7 +15513,6 @@
               "Couvre-chef": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Roi / Reine": 3,
               "Organisation": 2
             },
@@ -15587,7 +15567,6 @@
               "Cheveux blonds": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Leader": 2,
               "Organisation": 2
             },
@@ -15641,7 +15620,6 @@
               "Non-humain": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Organisation": 2
             },
             "style-de-combat": {
@@ -15753,8 +15731,7 @@
             },
             "role": {
               "Bras droit": 3,
-              "Chef militaire": 2,
-              "Antagoniste": 2
+              "Chef militaire": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -17624,8 +17601,7 @@
             },
             "role": {
               "Criminel": 2,
-              "Organisation": 3,
-              "Antagoniste": 2
+              "Organisation": 3
             },
             "style-de-combat": {
               "Combat à mains nues": 3,
@@ -18042,7 +18018,6 @@
               "Cheveux blonds": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Garde du corps": 2
             },
             "style-de-combat": {
@@ -18096,7 +18071,6 @@
               "Musclé": 2
             },
             "role": {
-              "Antagoniste": 2,
               "Garde du corps": 2
             },
             "style-de-combat": {

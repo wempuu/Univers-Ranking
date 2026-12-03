@@ -107,6 +107,7 @@ Liens obligatoires :
 
 Univers :
 - UNIQUEMENT ⭐⭐⭐ : Nen : Renforcement, Nen : Émission, Nen : Transformation, Nen : Manipulation, Nen : Matérialisation, Nen : Spécialisation
+- UNIQUEMENT ⭐⭐⭐ : Logia
 - ⭐⭐⭐ RÉSERVÉ : Pirate → Monkey D. Luffy, Gol D. Roger, Marshall D. Teach (Barbe Noire), Baggy, Shiki
 
 Persos exclus :
@@ -342,13 +343,16 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : toujours.
 - **Antagoniste** : le perso est un ennemi du héros.
-  - ⭐ : le perso est l'antagoniste d'un arc mineur, sous les ordres d'un antagoniste plus important, ou
-    le héros ne l'a rencontré que peu de fois.
+  - ⭐ : le perso est l'antagoniste d'un arc mineur, ou le héros ne l'a rencontré que peu de fois, ou le
+    perso est sous les ordres d'un antagoniste plus important (sauf s'il a affronté le protagoniste dans
+    un combat plutôt important : voir ⭐⭐).
   - ⭐⭐ : le perso est l'antagoniste d'un arc majeur et a affronté le protagoniste, un deutéragoniste ou
-    un perso « gentil » important pour l'histoire (ex. Akainu, qui a affronté Barbe Blanche).
+    un perso « gentil » important pour l'histoire (ex. Akainu, qui a affronté Barbe Blanche) ; ou le perso
+    est sous les ordres d'un antagoniste plus important et a affronté le protagoniste dans un combat plutôt
+    important (ex. Katakuri).
   - ⭐⭐⭐ : le perso est un antagoniste principal de l'histoire (ex. Imu, Barbe Noire, Madara, Kaguya),
     ou l'un des plus iconiques pour la communauté (ex. Doflamingo, Orochimaru).
-  - Cas particuliers : un perso qui a Ennemi devenu allié ne garde pas Antagoniste.
+  - Cas particuliers : incompatible avec Ennemi devenu allié : garder celui des deux qui décrit le plus longtemps le perso (ex. Baggy, Crocodile, Grimmjow : Antagoniste).
 - **Allié** : le perso aide le héros sans être le héros.
   - ⭐ : cas général.
   - ⭐⭐ : le perso fait partie de l'équipe principale du héros (ex. l'équipage du Chapeau de paille,
@@ -494,7 +498,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐ : le perso a été un antagoniste, puis a aidé les héros d'une certaine manière.
   - ⭐⭐⭐ : le perso a été un antagoniste, puis a sauvé le héros ou est devenu l'un de ses meilleurs amis
     (ex. Vegeta, Bon Clay).
-  - Cas particuliers : le perso ne garde pas Antagoniste.
+  - Cas particuliers : incompatible avec Antagoniste : garder celui des deux qui décrit le plus longtemps le perso (ex. Vegeta, Smoker : Ennemi devenu allié, car ils ont passé plus de temps en allié qu'en antagoniste ; Baggy, Crocodile, Grimmjow : Antagoniste).
 - **Dieu / Divinité** : le perso est un dieu ou a des pouvoirs divins.
   - ⭐ : jamais.
   - ⭐⭐ : le perso est un dieu qui n'est pas tout en haut de la hiérarchie divine (ex. Beerus, Whis), ou
@@ -1027,7 +1031,7 @@ que les Alters, au plus One for All) ni de race.
 - **Corsaire** : ancien ou actuel Grand Corsaire.
 - **Amiral**
 - **Chevalier divin**
-- **Logia** : fruit du démon de type Logia (fruits canon seulement) ; ⭐⭐⭐ pour les maîtres d'un élément.
+- **Logia** : fruit du démon de type Logia (fruits canon seulement) ; toujours ⭐⭐⭐.
 - **Paramecia** : ⭐ en général.
 - **Zoan** : ⭐⭐.
 - **Zoan mythique** : ⭐⭐⭐. Les fruits non confirmés (formes des Doyens) ne sont pas tagués.
