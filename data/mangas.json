@@ -587,8 +587,8 @@
               "Allié": 2,
               "Criminel": 2,
               "Navigateur": 3,
-              "Orphelin": 3,
-              "Esclave / Opprimé": 2
+              "Esclave / Opprimé": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Illusion": 2,
@@ -868,9 +868,9 @@
             "role": {
               "Allié": 2,
               "Scientifique": 2,
-              "Orphelin": 3,
               "Esclave / Opprimé": 2,
-              "Fugitif": 3
+              "Fugitif": 3,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Clones": 2,
@@ -1793,7 +1793,7 @@
             "role": {
               "Leader": 2,
               "Médecin": 3,
-              "Orphelin": 3
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Katana": 2,
@@ -10939,9 +10939,9 @@
               "Protagoniste": 3,
               "Leader": 3,
               "Élève": 2,
-              "Orphelin": 3,
               "Parent": 2,
-              "Ninja": 2
+              "Ninja": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Transformation": 3,
@@ -12388,11 +12388,11 @@
             },
             "role": {
               "Leader": 3,
-              "Orphelin": 3,
               "Organisation": 3,
               "Ninja": 2,
               "Criminel": 3,
-              "Antagoniste": 3
+              "Antagoniste": 3,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -16304,9 +16304,9 @@
             },
             "role": {
               "Allié": 2,
-              "Orphelin": 3,
               "Garde du corps": 2,
-              "Mafia / Pègre": 2
+              "Mafia / Pègre": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Fils / Chaînes": 3,

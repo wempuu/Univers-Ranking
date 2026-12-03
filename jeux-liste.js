@@ -23,7 +23,7 @@ const GAMES = [
       "puis tout le monde vote pour démasquer l'imposteur. 3 joueurs minimum.",
     rules: [
       // valeurs = clés de SIMILARITY.difficulties (undercover.js), où sont réglées les fourchettes de points
-      { id: "difficulte", label: "Difficulté", type: "select", options: [["facile", "Facile (persos très proches)"], ["difficile", "Difficile (persos moins proches)"]], default: "facile" },
+      { id: "difficulte", label: "Difficulté", type: "select", options: [["facile", "Facile (persos très proches)"], ["normal", "Normal (persos proches)"], ["difficile", "Difficile (persos moins proches)"]], default: "normal" },
       // plusieurs mangas possibles ; les deux persos d'une paire peuvent venir de mangas différents
       { id: "univers", label: "Mangas", type: "multi", all: "tous", options: [["tous", "Tous"], ["one-piece", "One Piece"], ["dragon-ball", "Dragon Ball"], ["naruto", "Naruto"], ["bleach", "Bleach"], ["hunter-x-hunter", "Hunter x Hunter"]], default: ["tous"] },
       { id: "imposteurs", label: "Imposteurs", type: "select", options: [["auto", "Automatique"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], default: "auto" },

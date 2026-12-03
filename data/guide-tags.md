@@ -86,7 +86,7 @@ Incompatibilités :
 
 Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Non-humain, Uniforme militaire, Tenue traditionnelle
-- MAX ⭐⭐ : Allié, Soldat, Marchand
+- MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
@@ -478,8 +478,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Orphelin** : le perso a été vu enfant et n'a pas ou plus de parents.
   - ⭐ : le perso a perdu un seul parent, ou les deux mais l'a bien vécu, sans souffrance (ex. Luffy).
   - ⭐⭐ : le perso a un passé triste lié à l'absence de parents.
-  - ⭐⭐⭐ : le perso a un passé triste lié à l'absence de parents, et a été harcelé ou maltraité par
-    d'autres adultes.
+  - ⭐⭐⭐ : jamais.
   - Cas particuliers : pas pour un orphelin adulte dont on n'a pas vu le passé.
 - **Esclave / Opprimé** : le perso est ou a été esclave.
   - ⭐ et ⭐⭐⭐ : jamais.

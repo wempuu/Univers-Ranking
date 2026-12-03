@@ -8,20 +8,22 @@
 // ===================== BARÈME DE SIMILITUDE (à modifier ici) =====================
 const SIMILARITY = {
   // Points d'un tag commun aux deux persos, selon sa rareté (toutes catégories, Univers compris)
-  rarityPoints: { 1: 10, 2: 25, 3: 50 },
+  rarityPoints: { 1: 5, 2: 15, 3: 45 },
   // false (règle actuelle) : un tag commun compte même si sa rareté diffère entre les deux persos :
   // il rapporte les points de la PLUS BASSE des deux raretés
-  // (Feu ⭐⭐⭐ chez A et ⭐⭐ chez B : 25). La condition ⭐⭐⭐ ci-dessous exige toujours ⭐⭐⭐ chez les deux.
+  // (Feu ⭐⭐⭐ chez A et ⭐⭐ chez B : 15). La condition ⭐⭐⭐ ci-dessous exige toujours ⭐⭐⭐ chez les deux.
   // true : un tag commun ne compte que s'il a LA MÊME rareté chez les deux persos.
   requireSameRarity: false,
   // Condition obligatoire (toutes difficultés) : nombre minimum de tags communs ⭐⭐⭐ chez LES DEUX persos
   minSharedVeryRare: 1,
-  // Fourchettes de score par difficulté : min inclus, max exclu (null = pas de maximum)
+  // Fourchettes de score par difficulté : min inclus, max exclu (null = pas de maximum).
+  // Normal n'a pas de maximum : une paire Facile (200 et plus) peut aussi tomber en Normal.
   difficulties: {
-    facile: { label: "Facile", min: 230, max: null },
-    difficile: { label: "Difficile", min: 120, max: 230 },
+    facile: { label: "Facile", min: 200, max: null },
+    normal: { label: "Normal", min: 110, max: null },
+    difficile: { label: "Difficile", min: 75, max: 110 },
   },
-  defaultDifficulty: "facile",
+  defaultDifficulty: "normal",
 };
 // ==================================================================================
 
