@@ -7,16 +7,13 @@
 
 // ===================== BARÈME DE SIMILITUDE (à modifier ici) =====================
 const SIMILARITY = {
-  // Points de correspondance : chaque tag commun aux deux persos rapporte ces points, selon sa catégorie
-  matchPoints: { physique: 20, role: 20, "style-de-combat": 20, caractere: 20 },
-  defaultMatchPoints: 20, // catégorie ajoutée plus tard sans barème
+  // Points d'un tag commun aux deux persos, selon sa rareté (toutes catégories, Univers compris)
+  rarityPoints: { 1: 10, 2: 25, 3: 50 },
   // false (règle actuelle) : un tag commun compte même si sa rareté diffère entre les deux persos :
-  // points de correspondance + bonus de la PLUS BASSE des deux raretés
-  // (Feu ⭐⭐⭐ chez A et ⭐⭐ chez B : 20 + 10). La condition ⭐⭐⭐ ci-dessous exige toujours ⭐⭐⭐ chez les deux.
+  // il rapporte les points de la PLUS BASSE des deux raretés
+  // (Feu ⭐⭐⭐ chez A et ⭐⭐ chez B : 25). La condition ⭐⭐⭐ ci-dessous exige toujours ⭐⭐⭐ chez les deux.
   // true : un tag commun ne compte que s'il a LA MÊME rareté chez les deux persos.
   requireSameRarity: false,
-  // Bonus de rareté d'un tag commun compté (Feu ⭐⭐⭐ chez les deux = +25)
-  rarityBonus: { 1: 0, 2: 10, 3: 25 },
   // Condition obligatoire (toutes difficultés) : nombre minimum de tags communs ⭐⭐⭐ chez LES DEUX persos
   minSharedVeryRare: 1,
   // Fourchettes de score par difficulté : min inclus, max exclu (null = pas de maximum)
@@ -57,10 +54,10 @@ const Undercover = {
   },
 
   // Score de similitude entre deux persos, recalculé à chaque fois à partir des tags et raretés actuels.
-  // Renvoie { score, match, rarity, veryRare, common: [{ cat, value, rarity, a, b }] }
+  // Renvoie { score, veryRare, common: [{ cat, value, rarity, a, b, points }] }
   similarity(a, b) {
     const S = SIMILARITY;
-    let match = 0, rarity = 0, veryRare = 0;
+    let score = 0, veryRare = 0;
     const common = [];
     Object.keys(a.tags || {}).forEach((cat) => {
       const bVals = (b.tags || {})[cat] || [];
@@ -74,13 +71,13 @@ const Undercover = {
         const ra = tagRarity(a, cat, v), rb = tagRarity(b, cat, bv);
         if (S.requireSameRarity && ra !== rb) return; // même tag mais rareté différente : pas compté
         const r = Math.min(ra, rb);
-        match += S.matchPoints[cat] != null ? S.matchPoints[cat] : S.defaultMatchPoints;
-        rarity += S.rarityBonus[r] || 0;
+        const points = S.rarityPoints[r] || 0;
+        score += points;
         if (ra === 3 && rb === 3) veryRare++;
-        common.push({ cat, value: v, rarity: r, a: ra, b: rb });
+        common.push({ cat, value: v, rarity: r, a: ra, b: rb, points });
       });
     });
-    return { score: match + rarity, match, rarity, veryRare, common };
+    return { score, veryRare, common };
   },
 
   difficulty(id) {
