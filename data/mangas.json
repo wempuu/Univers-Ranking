@@ -362,6 +362,7 @@
               "Leader",
               "Élève",
               "Criminel",
+              "Prisonnier",
               "Orphelin",
               "Dieu / Divinité",
               "Frère / Soeur"
@@ -468,6 +469,7 @@
               "Bras droit",
               "Élève",
               "Criminel",
+              "Prisonnier",
               "Deutéragoniste"
             ],
             "style-de-combat": [
@@ -837,7 +839,9 @@
               "Scientifique",
               "Orphelin",
               "Esclave / Opprimé",
-              "Fugitif"
+              "Fugitif",
+              "Ennemi devenu allié",
+              "Organisation"
             ],
             "style-de-combat": [
               "Clones",
@@ -1042,6 +1046,7 @@
             "role": [
               "Allié",
               "Leader",
+              "Prisonnier",
               "Esclave / Opprimé"
             ],
             "style-de-combat": [
@@ -1180,6 +1185,7 @@
               "Cicatrice"
             ],
             "role": [
+              "Allié",
               "Bras droit",
               "Maître / Mentor",
               "Criminel"
@@ -1241,6 +1247,7 @@
               "Prothèse / Membre manquant"
             ],
             "role": [
+              "Allié",
               "Rival",
               "Leader",
               "Maître / Mentor",
@@ -1480,6 +1487,7 @@
               "Malade"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Criminel",
               "Parent"
@@ -1557,6 +1565,7 @@
               "Ailes"
             ],
             "role": [
+              "Allié",
               "Bras droit",
               "Médecin",
               "Criminel"
@@ -1625,6 +1634,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Criminel",
               "Prisonnier",
               "Orphelin",
@@ -1747,6 +1757,7 @@
               "Malade"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Médecin",
               "Criminel",
@@ -1881,6 +1892,7 @@
               "Maquillage"
             ],
             "role": [
+              "Allié",
               "Rival",
               "Leader",
               "Criminel"
@@ -2234,6 +2246,7 @@
               "Masque"
             ],
             "role": [
+              "Antagoniste",
               "Bras droit",
               "Criminel",
               "Esclave / Opprimé"
@@ -2268,7 +2281,8 @@
             "role": {
               "Bras droit": 3,
               "Criminel": 2,
-              "Esclave / Opprimé": 2
+              "Esclave / Opprimé": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -2306,6 +2320,7 @@
               "Cyborg / Robot"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Scientifique"
             ],
@@ -2333,7 +2348,8 @@
             },
             "role": {
               "Criminel": 2,
-              "Scientifique": 3
+              "Scientifique": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Transformation": 2,
@@ -2369,6 +2385,7 @@
               "Cornes"
             ],
             "role": [
+              "Antagoniste",
               "Criminel"
             ],
             "style-de-combat": [
@@ -2430,6 +2447,7 @@
               "Antagoniste",
               "Roi / Reine",
               "Criminel",
+              "Prisonnier",
               "Marchand",
               "Frère / Soeur",
               "Noble déchu",
@@ -2503,9 +2521,11 @@
               "Bijoux / Piercings"
             ],
             "role": [
+              "Allié",
               "Roi / Reine",
               "Criminel",
-              "Esclave / Opprimé"
+              "Esclave / Opprimé",
+              "Frère / Soeur"
             ],
             "style-de-combat": [
               "Manipulation mentale",
@@ -2625,7 +2645,9 @@
             "role": [
               "Antagoniste",
               "Leader",
-              "Criminel"
+              "Criminel",
+              "Prisonnier",
+              "Organisation"
             ],
             "style-de-combat": [
               "Poison",
@@ -2688,8 +2710,10 @@
               "Nez remarquable"
             ],
             "role": [
+              "Antagoniste",
               "Leader",
               "Criminel",
+              "Prisonnier",
               "Clown"
             ],
             "style-de-combat": [
@@ -2816,6 +2840,7 @@
               "Cheveux roses"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Criminel",
               "Fugitif"
@@ -2878,6 +2903,7 @@
               "Religieux",
               "Esclave / Opprimé",
               "Révolutionnaire",
+              "Ennemi devenu allié",
               "Parent"
             ],
             "style-de-combat": [
@@ -2908,7 +2934,8 @@
               "Religieux": 2,
               "Esclave / Opprimé": 2,
               "Révolutionnaire": 3,
-              "Parent": 2
+              "Parent": 2,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Téléportation": 3,
@@ -3003,7 +3030,8 @@
               "Couvre-chef"
             ],
             "role": [
-              "Allié"
+              "Allié",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Manipulation mentale",
@@ -3035,6 +3063,9 @@
             },
             "univers": {
               "Pirate": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2
             }
           }
         },
@@ -3174,6 +3205,7 @@
               "Bijoux / Piercings"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Criminel"
             ],
@@ -3476,6 +3508,7 @@
               "Cicatrice"
             ],
             "role": [
+              "Antagoniste",
               "Bras droit",
               "Criminel",
               "Frère / Soeur"
@@ -3506,7 +3539,8 @@
             },
             "role": {
               "Bras droit": 3,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Prémonition": 2,
@@ -3544,6 +3578,7 @@
             "role": [
               "Héritier / Héritière",
               "Criminel",
+              "Ennemi devenu allié",
               "Frère / Soeur"
             ],
             "style-de-combat": [
@@ -3598,6 +3633,7 @@
               "Nez remarquable"
             ],
             "role": [
+              "Antagoniste",
               "Héritier / Héritière",
               "Criminel",
               "Frère / Soeur"
@@ -3655,6 +3691,7 @@
               "Cheveux gris / blancs"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Frère / Soeur"
             ],
@@ -3710,6 +3747,7 @@
               "Cheveux violets"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Frère / Soeur"
             ],
@@ -3819,6 +3857,7 @@
               "Fumeur"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Prisonnier",
               "Traître"
@@ -3878,6 +3917,7 @@
               "Masque"
             ],
             "role": [
+              "Antagoniste",
               "Criminel"
             ],
             "style-de-combat": [
@@ -4710,6 +4750,7 @@
               "Prothèse / Membre manquant"
             ],
             "role": [
+              "Antagoniste",
               "Chef militaire",
               "Traître"
             ],
@@ -5140,6 +5181,7 @@
               "Fumeur"
             ],
             "role": [
+              "Antagoniste",
               "Rival",
               "Soldat"
             ],
@@ -5251,6 +5293,7 @@
               "Âgé"
             ],
             "role": [
+              "Allié",
               "Scientifique",
               "Fugitif"
             ],
@@ -5308,7 +5351,8 @@
             "role": [
               "Antagoniste",
               "Assassin",
-              "Espion"
+              "Espion",
+              "Organisation"
             ],
             "style-de-combat": [
               "Arts martiaux",
@@ -5430,6 +5474,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Antagoniste",
               "Chef militaire",
               "Gardien"
             ],
@@ -5452,7 +5497,8 @@
             },
             "role": {
               "Chef militaire": 3,
-              "Gardien": 3
+              "Gardien": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Poison": 3
@@ -5538,6 +5584,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Bras droit",
               "Révolutionnaire",
               "Frère / Soeur",
@@ -5600,6 +5647,7 @@
               "Maquillage"
             ],
             "role": [
+              "Allié",
               "Prisonnier",
               "Révolutionnaire"
             ],
@@ -5817,7 +5865,9 @@
             "role": [
               "Allié",
               "Roi / Reine",
-              "Héritier / Héritière"
+              "Héritier / Héritière",
+              "Orphelin",
+              "Frère / Soeur"
             ],
             "style-de-combat": [
               "Transformation",
@@ -5841,7 +5891,8 @@
             },
             "role": {
               "Roi / Reine": 2,
-              "Héritier / Héritière": 2
+              "Héritier / Héritière": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Pouvoir draconique": 3
@@ -6106,7 +6157,8 @@
               "Homme-poisson"
             ],
             "role": [
-              "Héritier / Héritière"
+              "Héritier / Héritière",
+              "Frère / Soeur"
             ],
             "style-de-combat": [
               "Contrôle des animaux"
@@ -6214,7 +6266,9 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Héritier / Héritière",
+              "Orphelin",
               "Esclave / Opprimé"
             ],
             "style-de-combat": [
@@ -6315,6 +6369,7 @@
             "role": [
               "Antagoniste",
               "Criminel",
+              "Prisonnier",
               "Scientifique",
               "Fugitif"
             ],
@@ -6660,6 +6715,7 @@
               "Queue"
             ],
             "role": [
+              "Allié",
               "Élève",
               "Scientifique",
               "Parent",
@@ -6688,7 +6744,8 @@
               "Élève": 2,
               "Scientifique": 2,
               "Parent": 2,
-              "Frère / Soeur": 2
+              "Frère / Soeur": 2,
+              "Allié": 2
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -6726,6 +6783,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Ennemi devenu allié",
               "Fusion"
@@ -6758,8 +6816,9 @@
             },
             "role": {
               "Maître / Mentor": 3,
-              "Ennemi devenu allié": 2,
-              "Fusion": 2
+              "Fusion": 2,
+              "Allié": 2,
+              "Ennemi devenu allié": 3
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -7087,7 +7146,8 @@
               "Maquillage"
             ],
             "role": [
-              "Allié"
+              "Allié",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Télékinésie",
@@ -7116,6 +7176,9 @@
             "caractere": {
               "Timide": 2,
               "Loyal": 2
+            },
+            "role": {
+              "Allié": 2
             }
           }
         },
@@ -7200,6 +7263,7 @@
               "Cyborg / Robot"
             ],
             "role": [
+              "Allié",
               "Gardien",
               "Ennemi devenu allié",
               "Frère / Soeur"
@@ -7367,6 +7431,7 @@
               "Lunettes"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Ermite / Sage"
             ],
@@ -7932,6 +7997,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Roi / Reine",
               "Garde du corps"
             ],
@@ -8114,6 +8180,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Leader",
               "Soldat",
               "Extraterrestre"
@@ -8141,7 +8208,8 @@
             "role": {
               "Leader": 2,
               "Soldat": 2,
-              "Extraterrestre": 3
+              "Extraterrestre": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Métamorphose": 2,
@@ -8173,6 +8241,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Bras droit",
               "Soldat",
               "Extraterrestre"
@@ -9105,6 +9174,8 @@
               "Animal anthropomorphe"
             ],
             "role": [
+              "Rival",
+              "Ennemi devenu allié",
               "Dieu / Divinité",
               "Frère / Soeur"
             ],
@@ -9130,7 +9201,9 @@
             },
             "role": {
               "Dieu / Divinité": 2,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 3,
+              "Ennemi devenu allié": 2,
+              "Rival": 2
             },
             "style-de-combat": {
               "Pouvoir divin": 3
@@ -9444,6 +9517,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Allié",
               "Dieu / Divinité",
               "Fusion"
             ],
@@ -9548,6 +9622,7 @@
               "Animal anthropomorphe"
             ],
             "role": [
+              "Rival",
               "Dieu / Divinité",
               "Frère / Soeur"
             ],
@@ -9571,7 +9646,8 @@
             },
             "role": {
               "Dieu / Divinité": 2,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 3,
+              "Rival": 2
             },
             "style-de-combat": {
               "Pouvoir divin": 3
@@ -9879,7 +9955,8 @@
               "Animal anthropomorphe"
             ],
             "role": [
-              "Allié"
+              "Allié",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Métamorphose"
@@ -9925,6 +10002,7 @@
             ],
             "role": [
               "Allié",
+              "Ennemi devenu allié",
               "Mascotte"
             ],
             "style-de-combat": [
@@ -10022,6 +10100,7 @@
               "Cheveux bleus"
             ],
             "role": [
+              "Allié",
               "Criminel"
             ],
             "style-de-combat": [
@@ -10192,6 +10271,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Gardien",
               "Extraterrestre"
             ],
@@ -10217,7 +10297,8 @@
               "Peau colorée": 2
             },
             "role": {
-              "Extraterrestre": 2
+              "Extraterrestre": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Super-force": 3,
@@ -10903,6 +10984,7 @@
               "Orphelin",
               "Fugitif",
               "Deutéragoniste",
+              "Parent",
               "Frère / Soeur",
               "Ninja"
             ],
@@ -10975,6 +11057,7 @@
               "Allié",
               "Élève",
               "Médecin",
+              "Parent",
               "Ninja"
             ],
             "style-de-combat": [
@@ -11027,8 +11110,11 @@
               "Yeux spéciaux"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Maître / Mentor",
+              "Élève",
+              "Orphelin",
               "Ninja"
             ],
             "style-de-combat": [
@@ -11061,7 +11147,9 @@
             "role": {
               "Leader": 3,
               "Maître / Mentor": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Allié": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Contrôle de la foudre": 2,
@@ -11095,6 +11183,8 @@
             "role": [
               "Allié",
               "Héritier / Héritière",
+              "Parent",
+              "Frère / Soeur",
               "Ninja"
             ],
             "style-de-combat": [
@@ -11187,6 +11277,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Allié",
               "Rival",
               "Maître / Mentor",
               "Ninja"
@@ -11232,8 +11323,10 @@
               "Yeux spéciaux"
             ],
             "role": [
+              "Allié",
               "Rival",
               "Orphelin",
+              "Ennemi devenu allié",
               "Ninja"
             ],
             "style-de-combat": [
@@ -11536,6 +11629,7 @@
               "Yeux spéciaux"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Médecin",
               "Héritier / Héritière",
@@ -11597,6 +11691,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Espion",
               "Ninja",
@@ -11654,6 +11749,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Orphelin",
               "Ninja"
@@ -11699,6 +11795,7 @@
             "role": [
               "Leader",
               "Maître / Mentor",
+              "Élève",
               "Parent",
               "Ninja"
             ],
@@ -11806,6 +11903,7 @@
             "role": [
               "Leader",
               "Maître / Mentor",
+              "Parent",
               "Ninja"
             ],
             "style-de-combat": [
@@ -11914,6 +12012,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Ninja"
             ],
@@ -11979,7 +12078,8 @@
           "tagRarity": {
             "role": {
               "Espion": 2,
-              "Ninja": 2
+              "Ninja": 2,
+              "Allié": 2
             },
             "style-de-combat": {
               "Invocation": 3
@@ -12002,6 +12102,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Élève",
               "Ninja"
             ],
@@ -12195,7 +12296,9 @@
             ],
             "role": [
               "Espion",
+              "Criminel",
               "Traître",
+              "Ennemi devenu allié",
               "Frère / Soeur",
               "Organisation",
               "Ninja"
@@ -12227,7 +12330,9 @@
               "Traître": 3,
               "Frère / Soeur": 3,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Criminel": 2,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Illusion": 3,
@@ -12259,6 +12364,7 @@
             "role": [
               "Antagoniste",
               "Leader",
+              "Criminel",
               "Orphelin",
               "Organisation",
               "Ninja"
@@ -12290,7 +12396,8 @@
               "Leader": 3,
               "Orphelin": 3,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Criminel": 3
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -12319,6 +12426,8 @@
               "Bijoux / Piercings"
             ],
             "role": [
+              "Antagoniste",
+              "Criminel",
               "Orphelin",
               "Organisation",
               "Ninja"
@@ -12347,7 +12456,8 @@
             "role": {
               "Orphelin": 2,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Criminel": 2
             },
             "style-de-combat": {
               "Clones": 2,
@@ -12374,6 +12484,7 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation",
               "Ninja"
@@ -12401,7 +12512,8 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Épée": 3,
@@ -12428,6 +12540,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation",
               "Ninja"
@@ -12453,7 +12566,8 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Vol": 2,
@@ -12479,7 +12593,9 @@
               "Cyborg / Robot"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
+              "Orphelin",
               "Organisation",
               "Ninja"
             ],
@@ -12505,7 +12621,9 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Antagoniste": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -12531,6 +12649,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Religieux",
               "Organisation",
@@ -12558,7 +12677,8 @@
               "Criminel": 2,
               "Religieux": 3,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Arme Tranchante": 2,
@@ -12586,6 +12706,7 @@
               "Masque"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation",
               "Ninja"
@@ -12612,7 +12733,8 @@
             "role": {
               "Criminel": 2,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Régénération": 2,
@@ -12640,6 +12762,7 @@
             "role": [
               "Antagoniste",
               "Leader",
+              "Criminel",
               "Traître",
               "Organisation",
               "Ninja"
@@ -12671,7 +12794,8 @@
               "Leader": 2,
               "Traître": 3,
               "Organisation": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Criminel": 3
             },
             "style-de-combat": {
               "Téléportation": 2,
@@ -12698,7 +12822,9 @@
               "Peau colorée"
             ],
             "role": [
+              "Antagoniste",
               "Espion",
+              "Criminel",
               "Organisation"
             ],
             "style-de-combat": [
@@ -12723,7 +12849,9 @@
             },
             "role": {
               "Espion": 3,
-              "Organisation": 3
+              "Organisation": 3,
+              "Criminel": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Clones": 2,
@@ -12894,6 +13022,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Musicien",
               "Frère / Soeur",
               "Ninja"
@@ -12948,6 +13077,7 @@
               "Tenue traditionnelle"
             ],
             "role": [
+              "Antagoniste",
               "Orphelin",
               "Garde du corps",
               "Ninja"
@@ -13098,6 +13228,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Criminel",
               "Scientifique",
               "Traître",
               "Organisation",
@@ -13130,7 +13261,8 @@
               "Antagoniste": 3,
               "Scientifique": 3,
               "Traître": 2,
-              "Ninja": 2
+              "Ninja": 2,
+              "Criminel": 2
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -13454,6 +13586,7 @@
             "role": [
               "Protagoniste",
               "Élève",
+              "Orphelin",
               "Frère / Soeur"
             ],
             "style-de-combat": [
@@ -13521,6 +13654,7 @@
               "Maître / Mentor",
               "Soldat",
               "Prisonnier",
+              "Orphelin",
               "Frère / Soeur",
               "Noble"
             ],
@@ -13551,7 +13685,8 @@
               "Soldat": 2,
               "Prisonnier": 2,
               "Frère / Soeur": 2,
-              "Noble": 2
+              "Noble": 2,
+              "Orphelin": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -13678,7 +13813,8 @@
               "Cheveux longs"
             ],
             "role": [
-              "Allié"
+              "Allié",
+              "Orphelin"
             ],
             "style-de-combat": [
               "Combat à mains nues",
@@ -13726,6 +13862,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Scientifique",
               "Marchand",
@@ -13786,6 +13923,7 @@
               "Cheveux violets"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Fugitif",
               "Noble déchu"
@@ -13980,6 +14118,7 @@
             "role": [
               "Rival",
               "Leader",
+              "Ennemi devenu allié",
               "Frère / Soeur",
               "Noble"
             ],
@@ -14008,7 +14147,8 @@
             "role": {
               "Leader": 2,
               "Frère / Soeur": 2,
-              "Noble": 3
+              "Noble": 3,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Épée": 3,
@@ -14040,7 +14180,8 @@
             "role": [
               "Allié",
               "Rival",
-              "Leader"
+              "Leader",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Épée",
@@ -14067,7 +14208,8 @@
             },
             "role": {
               "Rival": 2,
-              "Leader": 2
+              "Leader": 2,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Épée": 3,
@@ -14097,6 +14239,7 @@
               "Tenue traditionnelle"
             ],
             "role": [
+              "Allié",
               "Leader"
             ],
             "style-de-combat": [
@@ -14206,6 +14349,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Leader"
             ],
             "style-de-combat": [
@@ -14260,6 +14404,7 @@
               "Malade"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Maître / Mentor"
             ],
@@ -14529,7 +14674,8 @@
               "Allié",
               "Rival",
               "Bras droit",
-              "Orphelin"
+              "Orphelin",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Épée",
@@ -14556,7 +14702,8 @@
               "Allié": 2,
               "Rival": 2,
               "Bras droit": 3,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -14692,6 +14839,7 @@
             "role": [
               "Antagoniste",
               "Leader",
+              "Prisonnier",
               "Scientifique",
               "Traître"
             ],
@@ -14717,7 +14865,8 @@
               "Antagoniste": 3,
               "Leader": 3,
               "Scientifique": 2,
-              "Traître": 3
+              "Traître": 3,
+              "Prisonnier": 2
             },
             "style-de-combat": {
               "Katana": 2,
@@ -14800,7 +14949,8 @@
               "Maquillage"
             ],
             "role": [
-              "Soldat"
+              "Soldat",
+              "Ennemi devenu allié"
             ],
             "style-de-combat": [
               "Arme perçante"
@@ -15578,6 +15728,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Antagoniste",
               "Bras droit",
               "Chef militaire"
             ],
@@ -15602,7 +15753,8 @@
             },
             "role": {
               "Bras droit": 3,
-              "Chef militaire": 2
+              "Chef militaire": 2,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -15868,6 +16020,7 @@
               "Tenue traditionnelle"
             ],
             "role": [
+              "Allié",
               "Leader",
               "Fugitif"
             ],
@@ -15920,6 +16073,7 @@
               "Prothèse / Membre manquant"
             ],
             "role": [
+              "Allié",
               "Frère / Soeur",
               "Noble déchu"
             ],
@@ -16363,6 +16517,7 @@
               "Cheveux blonds"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor"
             ],
             "style-de-combat": [
@@ -16530,6 +16685,7 @@
               "Fumeur"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor"
             ],
             "style-de-combat": [
@@ -16579,6 +16735,7 @@
               "Couvre-chef"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor"
             ],
             "style-de-combat": [
@@ -17077,6 +17234,7 @@
             ],
             "role": [
               "Assassin",
+              "Criminel",
               "Frère / Soeur",
               "Organisation"
             ],
@@ -17101,7 +17259,8 @@
             "role": {
               "Assassin": 2,
               "Frère / Soeur": 2,
-              "Organisation": 3
+              "Organisation": 3,
+              "Criminel": 2
             },
             "style-de-combat": {
               "Contrôle du vent": 2
@@ -17169,6 +17328,7 @@
               "Bijoux / Piercings"
             ],
             "role": [
+              "Antagoniste",
               "Leader",
               "Criminel",
               "Orphelin",
@@ -17197,7 +17357,8 @@
               "Leader": 3,
               "Criminel": 3,
               "Orphelin": 2,
-              "Organisation": 3
+              "Organisation": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Battle IQ": 3,
@@ -17280,6 +17441,7 @@
               "Masque"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17332,6 +17494,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17382,6 +17545,7 @@
               "Tenue traditionnelle"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Samouraï",
               "Organisation"
@@ -17433,6 +17597,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17459,7 +17624,8 @@
             },
             "role": {
               "Criminel": 2,
-              "Organisation": 3
+              "Organisation": 3,
+              "Antagoniste": 2
             },
             "style-de-combat": {
               "Combat à mains nues": 3,
@@ -17487,6 +17653,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17538,6 +17705,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17587,6 +17755,7 @@
               "Costume"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17638,6 +17807,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
@@ -17686,6 +17856,7 @@
               "Tatoué"
             ],
             "role": [
+              "Antagoniste",
               "Criminel",
               "Organisation"
             ],
