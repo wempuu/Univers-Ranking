@@ -11,7 +11,16 @@ function slugify(text) {
     .replace(/^-+|-+$/g, "");
 }
 
-// Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, cover, characters } } }
+// Nom de chaque manga en katakana et sa couleur néon : décor du site (aucune image de manga).
+const MANGA_STYLE = {
+  "one-piece": { kana: "ワンピース", color: "#ff2d55" },
+  "dragon-ball": { kana: "ドラゴンボール", color: "#ff8a1f" },
+  "naruto": { kana: "ナルト", color: "#ffc21a" },
+  "bleach": { kana: "ブリーチ", color: "#00e5ff" },
+  "hunter-x-hunter": { kana: "ハンター×ハンター", color: "#3dff8f" },
+};
+
+// Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }
 // Un personnage : { name, tags: { <tag-slug>: [valeurs] } }
 async function loadData() {
   const res = await fetch(DATA_URL, { cache: "no-store" });

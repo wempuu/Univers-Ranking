@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Univers Ranking</title>
-  <meta name="description" content="Mini-jeux pop culture : films, séries, jeux vidéo, mangas.">
+  <meta name="description" content="Mini-jeux manga à jouer entre amis ou avec la communauté, classements et tier lists.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=79">
-  <script src="anim.js?v=79"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Share+Tech+Mono&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=80">
+  <script src="anim.js?v=80"></script>
 </head>
 <body class="fp">
   <header class="wrap site">
@@ -25,52 +25,113 @@
     <button type="button" data-go="1">02</button>
   </div>
 
-  <!-- Page 1 : accueil -->
+  <!-- Page 1 : présentation du site -->
   <section class="fp-panel fp-home is-active" id="accueil" aria-label="Accueil">
+    <!-- Ville néon en fond (décor, sans image) -->
+    <div class="city" aria-hidden="true">
+      <div class="rain"></div>
+      <svg class="skyline" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <pattern id="win" width="14" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="5" height="7" fill="rgba(255,255,255,.06)"/></pattern>
+          <pattern id="win-lit" width="56" height="72" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="5" height="7" fill="#ff2d55" opacity=".6"/><rect x="32" y="41" width="5" height="7" fill="#00e5ff" opacity=".45"/></pattern>
+          <g id="back">
+            <rect x="20" y="110" width="70" height="210"/><rect x="110" y="60" width="50" height="260"/><rect x="175" y="140" width="90" height="180"/>
+            <rect x="290" y="30" width="60" height="290"/><rect x="370" y="100" width="110" height="220"/><rect x="500" y="70" width="70" height="250"/>
+            <rect x="600" y="130" width="90" height="190"/><rect x="720" y="20" width="60" height="300"/><rect x="800" y="110" width="120" height="210"/>
+            <rect x="950" y="50" width="70" height="270"/><rect x="1040" y="120" width="90" height="200"/><rect x="1150" y="40" width="60" height="280"/>
+            <rect x="1230" y="90" width="100" height="230"/><rect x="1350" y="60" width="90" height="260"/>
+          </g>
+          <g id="front">
+            <rect x="0" y="180" width="120" height="140"/><rect x="130" y="150" width="80" height="170"/><rect x="225" y="200" width="140" height="120"/>
+            <rect x="380" y="160" width="90" height="160"/><rect x="485" y="210" width="130" height="110"/><rect x="630" y="170" width="100" height="150"/>
+            <rect x="745" y="195" width="150" height="125"/><rect x="910" y="145" width="90" height="175"/><rect x="1015" y="205" width="130" height="115"/>
+            <rect x="1160" y="165" width="110" height="155"/><rect x="1285" y="190" width="155" height="130"/>
+          </g>
+        </defs>
+        <use href="#back" fill="#121624"/><use href="#back" fill="url(#win)"/><use href="#back" fill="url(#win-lit)"/>
+        <g stroke="#2a3048" stroke-width="2"><line x1="320" y1="30" x2="320" y2="0"/><line x1="750" y1="20" x2="750" y2="-10"/><line x1="1180" y1="40" x2="1180" y2="8"/></g>
+        <use href="#front" fill="#090b12"/><use href="#front" fill="url(#win)"/>
+        <g fill="#ff2d55"><rect x="196" y="165" width="8" height="46"/><rect x="890" y="160" width="8" height="38"/></g>
+        <g fill="#00e5ff"><rect x="452" y="176" width="8" height="34"/><rect x="1252" y="180" width="8" height="40"/></g>
+      </svg>
+      <div class="ground"></div>
+    </div>
+
     <div class="fp-scroll">
       <div class="wrap fp-inner">
-        <div class="collage" aria-hidden="true">
-          <figure class="c-main bw"><img src="images/accueil/accueil-one-piece.jpg" alt=""></figure>
-          <figure class="c-side bw"><img src="images/accueil/accueil-hunter-x-hunter.jpg" alt=""></figure>
-          <figure class="c-small bw"><img src="images/accueil/accueil-dragon-ball.jpg" alt=""></figure>
-        </div>
         <div class="fp-text">
-          <p class="eyebrow-line reveal" style="--d:1">Mini-jeux pop culture</p>
-          <h1 class="reveal" style="--d:2">Univers<br>Ranking</h1>
-          <span class="rule reveal" style="--d:3"></span>
-          <p class="reveal" style="--d:4">Des mini-jeux entre amis autour de la pop culture : mangas, films, séries, jeux vidéo… Choisis ton univers et affronte ta bande.</p>
-          <div class="fp-actions reveal" style="--d:5">
+          <p class="hud-line reveal" style="--d:0"><span>// 01</span><span>Mini-jeux manga</span></p>
+          <h1 class="reveal" style="--d:1"><span class="g" data-text="Univers">Univers</span><br><span class="g accent" data-text="Ranking">Ranking</span></h1>
+          <p class="jp-sub reveal" style="--d:2" aria-hidden="true">ユニバース・ランキング</p>
+          <p class="lead reveal" style="--d:3">Des mini-jeux à jouer entre amis ou avec la communauté manga, des classements et des tier lists à créer, et d'autres défis populaires du web.</p>
+          <div class="fp-actions reveal" style="--d:4">
             <a class="btn solid btn-play" href="jouer.html">Jouer</a>
           </div>
+          <ul class="features reveal" style="--d:5">
+            <li><b aria-hidden="true">遊</b><span>Entre amis</span></li>
+            <li><b aria-hidden="true">番付</b><span>Tier lists</span></li>
+            <li><b aria-hidden="true">仲間</b><span>Communauté</span></li>
+          </ul>
+        </div>
+        <div class="neon-art reveal" style="--d:3" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="sign sign-main">番付遊戯</div>
+          <div class="sign sign-small">ランキング</div>
+          <div class="sign-tag">対戦中</div>
+          <div class="hud-box"><i></i><span>SYS // <b>ONLINE</b></span><span>ネットワーク接続</span></div>
         </div>
       </div>
       <button class="scroll-hint" type="button" data-go="1">
-        <span>Scrolle vers le bas pour découvrir les jeux</span>
+        <span>Scrolle pour découvrir les jeux</span>
         <span class="scroll-mouse"></span>
         <span class="scroll-arrow"></span>
       </button>
     </div>
   </section>
 
-  <!-- Page 2 : premier jeu, Undercover -->
-  <section class="fp-panel fp-game is-below" id="undercover" aria-label="Undercover">
+  <!-- Page 2 : les jeux en général -->
+  <section class="fp-panel fp-games is-below" id="jeux" aria-label="Les jeux">
+    <div class="games-bg" aria-hidden="true">
+      <div class="bg-kanji">遊戯</div>
+      <div class="ticker"><span>ミニゲーム ・ ランキング ・ ティアリスト ・ 友達と対戦 ・ コミュニティ ・ 番付 ・ 潜入 ・ 挑戦 ・ </span><span>ミニゲーム ・ ランキング ・ ティアリスト ・ 友達と対戦 ・ コミュニティ ・ 番付 ・ 潜入 ・ 挑戦 ・ </span></div>
+    </div>
     <div class="fp-scroll">
-      <div class="wrap fp-inner">
-        <div class="fp-text">
-          <p class="eyebrow-line reveal" style="--d:0">Jeu 01 · 3 à 12 joueurs</p>
-          <h2 class="reveal" style="--d:1">Undercover</h2>
-          <span class="rule reveal" style="--d:2"></span>
-          <p class="reveal" style="--d:3">Chacun reçoit un personnage secret. Les innocents ont tous le même, les imposteurs un personnage qui lui ressemble. Personne ne connaît son rôle.</p>
-          <ol class="how reveal" style="--d:4">
-            <li><span><b>Un mot chacun son tour</b> pour décrire ton personnage, sans te trahir.</span></li>
-            <li><span><b>Tout le monde vote</b> pour éliminer le joueur le plus suspect.</span></li>
-            <li><span><b>Démasquez l'imposteur</b> : les innocents gagnent seulement s'il est éliminé.</span></li>
-          </ol>
+      <div class="wrap fp-inner games-inner">
+        <div class="games-head">
+          <p class="hud-line reveal" style="--d:0"><span>// 02</span><span>Les jeux</span></p>
+          <h2 class="reveal" style="--d:1">Joue<br><span class="g accent" data-text="ensemble">ensemble</span></h2>
+          <p class="jp-sub reveal" style="--d:2" aria-hidden="true">ゲーム ・ 友達と対戦</p>
+          <p class="lead reveal" style="--d:3">Crée un groupe, envoie le code à tes amis et lancez une partie. D'autres modes arrivent pour jouer avec toute la communauté.</p>
+          <div class="fp-actions reveal" style="--d:4">
+            <a class="btn solid" href="jeux.html">Voir le catalogue des jeux</a>
+          </div>
         </div>
-        <div class="collage collage-game" aria-hidden="true">
-          <figure class="c-main"><img src="images/accueil/undercover-naruto.jpg" alt=""><p class="poster-label"><b>Imposteur</b></p></figure>
-          <figure class="c-side"><img src="images/accueil/undercover-luffy.jpg" alt=""><p class="poster-label"><b>Innocent</b></p></figure>
-          <figure class="c-small"><img src="images/accueil/undercover-ichigo.jpg" alt=""><p class="poster-label"><b>Mr. White</b></p></figure>
+        <div class="modes">
+          <a class="mode reveal" style="--d:2" href="jouer.html?jeu=undercover">
+            <span class="mode-kanji" aria-hidden="true">潜</span>
+            <span class="mode-status on">Disponible</span>
+            <h3>Undercover</h3>
+            <p>Un perso secret par joueur, des imposteurs parmi vous : démasquez-les en un mot.</p>
+            <span class="mode-meta">3 à 12 joueurs</span>
+          </a>
+          <div class="mode soon reveal" style="--d:3">
+            <span class="mode-kanji" aria-hidden="true">番付</span>
+            <span class="mode-status">Bientôt</span>
+            <h3>Tier lists</h3>
+            <p>Classe tes persos préférés et compare ta liste avec celles des autres.</p>
+          </div>
+          <div class="mode soon reveal" style="--d:4">
+            <span class="mode-kanji" aria-hidden="true">順位</span>
+            <span class="mode-status">Bientôt</span>
+            <h3>Classements</h3>
+            <p>Les votes de la communauté désignent les persos les plus populaires.</p>
+          </div>
+          <div class="mode soon reveal" style="--d:5">
+            <span class="mode-kanji" aria-hidden="true">挑戦</span>
+            <span class="mode-status">Bientôt</span>
+            <h3>Autres défis</h3>
+            <p>D'autres jeux et activités populaires sur internet, autour des mangas.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -80,7 +141,7 @@
   <section class="fp-panel fp-footer is-below" id="bas" aria-label="Pied de page">
     <footer class="site-footer">
       <a class="footer-logo" href="./">Univers <span class="grad">Ranking</span></a>
-      <p class="footer-tag">Des mini-jeux pour les fans de pop culture</p>
+      <p class="footer-tag">Des mini-jeux pour les fans de manga</p>
       <nav class="footer-nav">
         <a href="./">Accueil</a>
         <a href="catalogue.html">Catalogue</a>
@@ -89,6 +150,6 @@
     </footer>
   </section>
 
-  <script src="accueil.js?v=79"></script>
+  <script src="accueil.js?v=80"></script>
 </body>
 </html>

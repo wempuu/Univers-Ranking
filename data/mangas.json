@@ -321,7 +321,6 @@
   "mangas": {
     "one-piece": {
       "title": "One Piece",
-      "cover": "images/catalogue/one-piece.webp",
       "groups": [
         {
           "id": "pirates",
@@ -5850,7 +5849,6 @@
     },
     "dragon-ball": {
       "title": "Dragon Ball",
-      "cover": "images/catalogue/dragon-ball.webp",
       "groups": [
         {
           "id": "guerriers",
@@ -9688,7 +9686,6 @@
     },
     "naruto": {
       "title": "Naruto",
-      "cover": "images/catalogue/naruto.jpg",
       "groups": [
         {
           "id": "konoha",
@@ -12364,7 +12361,6 @@
     },
     "bleach": {
       "title": "Bleach",
-      "cover": "images/catalogue/bleach.webp",
       "groups": [
         {
           "id": "karakura",
@@ -15020,7 +15016,6 @@
     },
     "hunter-x-hunter": {
       "title": "Hunter x Hunter",
-      "cover": "images/catalogue/hunter-x-hunter.webp",
       "groups": [
         {
           "id": "hunters",

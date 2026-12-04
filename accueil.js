@@ -35,8 +35,8 @@
     });
     const shown = onFooter ? current - 1 : current;
     dots.forEach((d) => d.classList.toggle("on", Number(d.dataset.go) === shown));
-    // Le bouton « revenir en haut » n'apparaît que sur la page Undercover et au niveau du pied de page.
-    document.body.classList.toggle("fp-on-undercover", panels[current].id === "undercover" || onFooter);
+    // Le bouton « revenir en haut » apparaît sur la page des jeux et au niveau du pied de page.
+    document.body.classList.toggle("fp-show-top", current > 0);
     if (instant) requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove("fp-instant")));
   }
 
@@ -105,7 +105,7 @@
     b.addEventListener("click", () => goTo(Number(b.dataset.go)));
   });
 
-  // Bouton en bas à droite, visible seulement sur la page Undercover : revient à la première page.
+  // Bouton en bas à droite (page des jeux et pied de page) : revient à la première page.
   const toTop = document.createElement("button");
   toTop.type = "button";
   toTop.className = "to-top";
@@ -122,6 +122,6 @@
   window.addEventListener("hashchange", () => fromHash(false));
   render(true);
   fromHash(true);
-  // Le navigateur peut faire défiler vers l'ancre #undercover au chargement : on repart du haut.
+  // Le navigateur peut faire défiler vers l'ancre (#jeux, #bas) au chargement : on repart du haut.
   window.addEventListener("load", () => { const el = scroller(current); if (el) el.scrollTop = 0; });
 })();
