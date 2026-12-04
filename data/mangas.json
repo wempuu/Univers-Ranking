@@ -6651,7 +6651,8 @@
               "Héritier / Héritière",
               "Ennemi devenu allié",
               "Parent",
-              "Extraterrestre"
+              "Extraterrestre",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Arts martiaux",
@@ -6681,7 +6682,8 @@
               "Héritier / Héritière": 3,
               "Ennemi devenu allié": 3,
               "Parent": 2,
-              "Extraterrestre": 2
+              "Extraterrestre": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -13766,7 +13768,8 @@
               "Allié",
               "Rival",
               "Traître",
-              "Sniper"
+              "Sniper",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Épée",
@@ -13788,7 +13791,8 @@
             "role": {
               "Allié": 2,
               "Rival": 2,
-              "Sniper": 3
+              "Sniper": 3,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Épée": 2,
@@ -14680,7 +14684,8 @@
               "Rival",
               "Bras droit",
               "Orphelin",
-              "Ennemi devenu allié"
+              "Ennemi devenu allié",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Épée",
@@ -14708,7 +14713,8 @@
               "Rival": 2,
               "Bras droit": 3,
               "Orphelin": 2,
-              "Ennemi devenu allié": 2
+              "Ennemi devenu allié": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Épée": 2,
