@@ -1,7 +1,8 @@
 // Animations communes à toutes les pages (chargé dans <head>, après style.css) :
 // - clic sur n'importe quel bouton ou lien : petit enfoncement + balayage de couleur ;
-// - bouton ou lien qui mène à une autre page du site : volet vert puis sombre qui recouvre l'écran,
-//   et la page suivante se dévoile en le faisant remonter (comme le passage accueil → Undercover).
+// - volet rouge puis noir qui recouvre l'écran, et la page suivante se dévoile en le faisant
+//   remonter : SEULEMENT pour revenir à l'accueil en cliquant sur le titre en haut à gauche
+//   (choix de l'utilisateur) ; les autres liens changent de page sans animation.
 (function () {
   const root = document.documentElement;
   const KEY = "ur-wipe";
@@ -20,12 +21,12 @@
     else go();
   }
 
-  // Départ vers une autre page avec le volet. Utilisable aussi depuis le code des pages.
+  // Changer de page depuis le code des pages. Sans animation, sauf leavePage(url, true) (volet).
   let leaving = false;
   let gone = false;
   window.addEventListener("pagehide", () => { gone = true; });
-  window.leavePage = function (url) {
-    if (reduced()) { location.href = url; return; }
+  window.leavePage = function (url, wipe = false) {
+    if (!wipe || reduced()) { location.href = url; return; }
     if (leaving) return;
     leaving = true;
     try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
@@ -83,13 +84,15 @@
     if (!el) return;
     press(el, e);
 
-    // Lien vers une autre page du site : on joue le volet avant de partir.
-    if (el.tagName !== "A" || el.hasAttribute("download") || el.hasAttribute("data-no-wipe") || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    // Titre en haut à gauche (retour à l'accueil) : on joue le volet avant de partir.
+    // Tous les autres liens changent de page normalement, sans animation.
+    if (!el.matches("header.site .logo")) return;
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     if (el.target && el.target !== "_self") return;
     const url = new URL(el.href, location.href);
     if (url.origin !== location.origin) return;
     if (url.pathname === location.pathname && url.search === location.search) return; // simple ancre
     e.preventDefault();
-    window.leavePage(url.href);
+    window.leavePage(url.href, true);
   });
 })();
