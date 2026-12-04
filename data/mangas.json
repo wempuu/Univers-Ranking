@@ -11296,6 +11296,335 @@
           }
         },
         {
+          "name": "Shisui Uchiha",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22893-j0SxfY656SKv.jpg",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Illusion",
+              "Super-vitesse",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Calme",
+              "Altruiste",
+              "Loyal"
+            ],
+            "univers": [
+              "Uchiha"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Illusion": 2,
+              "Manipulation mentale": 3,
+              "Super-vitesse": 3,
+              "Pouvoir oculaire": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Altruiste": 3,
+              "Loyal": 2
+            },
+            "univers": {
+              "Uchiha": 3
+            }
+          }
+        },
+        {
+          "name": "Fugaku Uchiha",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n16973-xTr9vfvx8QBR.png",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Leader",
+              "Chef militaire",
+              "Révolutionnaire",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Contrôle du feu",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Loyal",
+              "Froid"
+            ],
+            "univers": [
+              "Uchiha"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Chef militaire": 2,
+              "Révolutionnaire": 2,
+              "Parent": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Uchiha": 3
+            }
+          }
+        },
+        {
+          "name": "Kurenai Yuhi",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4773-mfDggINe9pMD.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Illusion"
+            ],
+            "caractere": [
+              "Calme",
+              "Protecteur",
+              "Romantique"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Illusion": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Protecteur": 2
+            }
+          }
+        },
+        {
+          "name": "Genma Shiranui",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3735-IRx14wSYNVSE.png",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Téléportation",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Nonchalant"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Téléportation": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Nonchalant": 3
+            }
+          }
+        },
+        {
+          "name": "Ibiki Morino",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n22923-oevCrDnszrEa.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cicatrice",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Chef militaire",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Peur"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Intelligent",
+              "Sadique"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Cicatrice": 3,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Chef militaire": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 2,
+              "Peur": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Sadique": 2
+            }
+          }
+        },
+        {
+          "name": "Torune Aburame",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23647.jpg",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Masque"
+            ],
+            "role": [
+              "Garde du corps",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Poison",
+              "Contrôle des animaux"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Froid"
+            ],
+            "univers": [
+              "ANBU"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 3
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Poison": 3,
+              "Contrôle des animaux": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "ANBU": 2
+            }
+          }
+        },
+        {
+          "name": "Teuchi",
+          "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/17312.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Marchand",
+              "Cuisinier",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Altruiste"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 2,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Marchand": 2,
+              "Cuisinier": 3
+            },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Altruiste": 2
+            }
+          }
+        },
+        {
           "name": "Itachi Uchiha",
           "group": "akatsuki",
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
@@ -12245,6 +12574,1141 @@
           }
         },
         {
+          "name": "Mei Terumi",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23478-U7n8YUe2gFDW.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roux",
+              "Maquillage"
+            ],
+            "role": [
+              "Leader",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Poison",
+              "Contrôle du feu",
+              "Contrôle de l'eau",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Colérique",
+              "Protecteur",
+              "Romantique"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux roux": 2,
+              "Maquillage": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Poison": 2,
+              "Contrôle du feu": 2,
+              "Contrôle de l'eau": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Romantique": 3
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "Onoki",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23475-OXJU3W3rmDQZ.png",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Petit",
+              "Cheveux gris / blancs",
+              "Moustachu",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Leader",
+              "Maître / Mentor",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Vol",
+              "Contrôle de la gravité",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Stratège"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 3,
+              "Petit": 3,
+              "Moustachu": 2,
+              "Nez remarquable": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Vol": 2,
+              "Contrôle de la gravité": 2,
+              "Contrôle de la terre": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Courageux": 2
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "Gengetsu Hozuki",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65135-JTxvGf0rj4a8.png",
+          "tags": {
+            "physique": [],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Leader",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Illusion",
+              "Contrôle de l'eau",
+              "Modification corporelle"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Provocateur",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Rival": 2,
+              "Leader": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Illusion": 3,
+              "Contrôle de l'eau": 2,
+              "Modification corporelle": 2
+            },
+            "caractere": {
+              "Provocateur": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "A (Troisième Raikage)",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/65133.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cicatrice",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle de la foudre",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Protecteur"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Musclé": 3,
+              "Cicatrice": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Contrôle de la foudre": 3,
+              "Super-force": 2,
+              "Durabilité": 3
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "Rasa",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n22920-MZPUrxk6WQ8V.png",
+          "tags": {
+            "physique": [
+              "Cheveux roux",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Magnétisme"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Protecteur",
+              "Froid"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roux": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Parent": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Magnétisme": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "Mu",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/64453.jpg",
+          "tags": {
+            "physique": [
+              "Masque"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Leader",
+              "Maître / Mentor",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Vol",
+              "Invisibilité",
+              "Clones",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Mystérieux"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 3,
+              "Maître / Mentor": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Vol": 2,
+              "Invisibilité": 3,
+              "Clones": 2,
+              "Contrôle de la terre": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2
+            },
+            "univers": {
+              "Kage": 3
+            }
+          }
+        },
+        {
+          "name": "Yagura",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23222-SVk7rDZKcEA5.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle de l'eau",
+              "Bâton"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Froid"
+            ],
+            "univers": [
+              "Kage",
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 2,
+              "Cheveux gris / blancs": 2,
+              "Cicatrice": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Contrôle de l'eau": 2,
+              "Bâton": 2
+            },
+            "caractere": {
+              "Froid": 2
+            },
+            "univers": {
+              "Kage": 3,
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
+          "name": "Baki",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n15081-Lu1emOxDIBl3.png",
+          "tags": {
+            "physique": [
+              "Tatoué",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Maître / Mentor",
+              "Conseiller",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Contrôle du vent"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Loyal",
+              "Froid"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Conseiller": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Contrôle du vent": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Froid": 2
+            }
+          }
+        },
+        {
+          "name": "Darui",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23476-f71q8pESrKjk.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Tatoué",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Peau colorée"
+            ],
+            "role": [
+              "Leader",
+              "Bras droit",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Contrôle de l'eau",
+              "Contrôle de la foudre",
+              "Laser"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Tatoué": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Bras droit": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Contrôle de la foudre": 2,
+              "Laser": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Nonchalant": 3
+            }
+          }
+        },
+        {
+          "name": "Omoi",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22872-Yrgn2o1Esb4V.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Peau colorée"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Contrôle de la foudre"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Pessimiste"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Élève": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Contrôle de la foudre": 2
+            },
+            "caractere": {
+              "Pessimiste": 3
+            }
+          }
+        },
+        {
+          "name": "Samui",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22873-xiuMAVpFZqrH.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Frère / Soeur",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Froid"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Frère / Soeur": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Froid": 3
+            }
+          }
+        },
+        {
+          "name": "Karui",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22874-JTJz5TbuwIiA.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux rouges",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Peau colorée"
+            ],
+            "role": [
+              "Allié",
+              "Parent",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Impulsif"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux rouges": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Impulsif": 2
+            }
+          }
+        },
+        {
+          "name": "Shii",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23477.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Contrôle de la foudre"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Contrôle de la foudre": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3
+            }
+          }
+        },
+        {
+          "name": "Chojuro",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23418.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux bleus",
+              "Lunettes",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Leader",
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Calme",
+              "Timide",
+              "Loyal"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Lunettes": 3
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 3
+            },
+            "caractere": {
+              "Timide": 3,
+              "Calme": 2,
+              "Loyal": 2
+            }
+          }
+        },
+        {
+          "name": "Ao",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23420-WdZBZUbtfp64.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Cheveux bleus",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Bras droit",
+              "Conseiller",
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Protecteur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Bras droit": 2,
+              "Conseiller": 2,
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Pouvoir oculaire": 3
+            },
+            "caractere": {
+              "Sérieux": 2
+            }
+          }
+        },
+        {
+          "name": "Akatsuchi",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23473-l6TMcki5yyF9.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Corpulent",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Super-force",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Loyal"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Corpulent": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Contrôle de la terre": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Loyal": 2
+            }
+          }
+        },
+        {
+          "name": "Kurotsuchi",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23474-A2jtQe3eCGYF.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Leader",
+              "Héritier / Héritière",
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Contrôle du feu",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Courageux",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Kage"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Héritier / Héritière": 2,
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Contrôle de la terre": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Provocateur": 3
+            }
+          }
+        },
+        {
+          "name": "Hanzo (Salamandre)",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23055.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Cheveux longs",
+              "Masque"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Chef militaire",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Invocation",
+              "Poison"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Manipulateur",
+              "Froid"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Chef militaire": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Invocation": 2,
+              "Poison": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Manipulateur": 2,
+              "Froid": 2
+            }
+          }
+        },
+        {
+          "name": "Yugito Nii",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/15362.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle du feu",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux"
+            ],
+            "univers": [
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 3,
+              "Contrôle du feu": 2,
+              "Pouvoir animal": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Courageux": 2
+            },
+            "univers": {
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
+          "name": "Roshi",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23221-VR3i2c0aDOfk.png",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Cheveux roux",
+              "Barbu",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle du feu",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Solitaire"
+            ],
+            "univers": [
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 2,
+              "Cheveux roux": 2,
+              "Barbu": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 3,
+              "Contrôle du feu": 2,
+              "Contrôle de la terre": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Solitaire": 2
+            },
+            "univers": {
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
+          "name": "Han",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23223-XdbDbvsVkbfd.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Couvre-chef",
+              "Masque"
+            ],
+            "role": [
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle de l'eau",
+              "Combat aux jambes",
+              "Super-force"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Mystérieux"
+            ],
+            "univers": [
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Couvre-chef": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 3,
+              "Super-force": 2,
+              "Combat aux jambes": 2
+            },
+            "caractere": {
+              "Calme": 2
+            },
+            "univers": {
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
+          "name": "Utakata",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23219-eEWDh3idJwit.jpg",
+          "tags": {
+            "physique": [
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Fugitif",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle de l'eau",
+              "Explosions"
+            ],
+            "caractere": [
+              "Calme",
+              "Solitaire",
+              "Pessimiste",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Fugitif": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 3,
+              "Contrôle de l'eau": 2,
+              "Explosions": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Solitaire": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
+          "name": "Fu",
+          "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23220.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux verts",
+              "Ailes",
+              "Peau colorée"
+            ],
+            "role": [
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Vol"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Optimiste"
+            ],
+            "univers": [
+              "Jinchuriki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux verts": 3,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 3,
+              "Vol": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Optimiste": 2
+            },
+            "univers": {
+              "Jinchuriki": 3
+            }
+          }
+        },
+        {
           "name": "Orochimaru",
           "group": "autres",
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2455-V9tLMS3TIgJW.png",
@@ -12577,6 +14041,515 @@
             },
             "univers": {
               "Otsutsuki": 3
+            }
+          }
+        },
+        {
+          "name": "Suigetsu Hozuki",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1903.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs"
+            ],
+            "role": [
+              "Criminel",
+              "Prisonnier",
+              "Frère / Soeur",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Contrôle de l'eau",
+              "Modification corporelle"
+            ],
+            "caractere": [
+              "Provocateur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2
+            },
+            "role": {
+              "Prisonnier": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Contrôle de l'eau": 2,
+              "Modification corporelle": 3
+            },
+            "caractere": {
+              "Provocateur": 2,
+              "Nonchalant": 2
+            }
+          }
+        },
+        {
+          "name": "Karin",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3151-HDcp9mHbUvS7.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux rouges",
+              "Lunettes"
+            ],
+            "role": [
+              "Criminel",
+              "Prisonnier",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Fils / Chaînes",
+              "Soin"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Romantique"
+            ],
+            "univers": [
+              "Uzumaki"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux rouges": 3,
+              "Lunettes": 3
+            },
+            "role": {
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Fils / Chaînes": 2,
+              "Soin": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Uzumaki": 2
+            }
+          }
+        },
+        {
+          "name": "Jugo",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3152-h84OgoJk7oSi.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux roux"
+            ],
+            "role": [
+              "Prisonnier",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle des animaux",
+              "Modification corporelle",
+              "Super-force"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Loyal"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Musclé": 2,
+              "Cheveux roux": 2
+            },
+            "role": {
+              "Prisonnier": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Contrôle des animaux": 2,
+              "Modification corporelle": 3,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Colérique": 2,
+              "Loyal": 2
+            }
+          }
+        },
+        {
+          "name": "Kimimaro",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3438-h1fxTDdwew0h.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Tatoué",
+              "Malade"
+            ],
+            "role": [
+              "Antagoniste",
+              "Orphelin",
+              "Garde du corps",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Modification corporelle",
+              "Arme perçante",
+              "Lance"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Fanatique"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Malade": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Orphelin": 2,
+              "Garde du corps": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Modification corporelle": 3,
+              "Arme perçante": 3,
+              "Lance": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 3,
+              "Fanatique": 2
+            }
+          }
+        },
+        {
+          "name": "Tayuya",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3052-1V7iclO45tia.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux rouges",
+              "Cornes",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Antagoniste",
+              "Garde du corps",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Illusion",
+              "Invocation",
+              "Transformation",
+              "Pouvoir musical"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Provocateur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux rouges": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Illusion": 2,
+              "Invocation": 2,
+              "Transformation": 2,
+              "Pouvoir musical": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Provocateur": 2
+            }
+          }
+        },
+        {
+          "name": "Sakon et Ukon",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n8760-q4mTvHasjDud.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Cornes",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Frère / Soeur",
+              "Garde du corps",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Transformation",
+              "Modification corporelle"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Sadique",
+              "Provocateur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Frère / Soeur": 3,
+              "Garde du corps": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Transformation": 2,
+              "Modification corporelle": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Sadique": 2
+            }
+          }
+        },
+        {
+          "name": "Kidomaru",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/8497.jpg",
+          "tags": {
+            "physique": [
+              "Yeux spéciaux",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Garde du corps",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Armes à distance",
+              "Invocation",
+              "Contrôle des animaux",
+              "Fils / Chaînes"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Sadique",
+              "Provocateur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Peau colorée": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Armes à distance": 3,
+              "Invocation": 2,
+              "Contrôle des animaux": 2,
+              "Fils / Chaînes": 3
+            },
+            "caractere": {
+              "Sadique": 2,
+              "Provocateur": 2
+            }
+          }
+        },
+        {
+          "name": "Jirobo",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n8495-i2hdXDIiMbhn.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Corpulent",
+              "Cheveux roux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Garde du corps",
+              "Organisation",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Barrière / Bouclier",
+              "Absorption d'énergie",
+              "Super-force",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Gourmand"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Corpulent": 3,
+              "Cheveux roux": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Organisation": 2,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Barrière / Bouclier": 2,
+              "Absorption d'énergie": 3,
+              "Super-force": 3,
+              "Contrôle de la terre": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Gourmand": 2
+            }
+          }
+        },
+        {
+          "name": "Izuna Uchiha",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/16406.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Rival",
+              "Frère / Soeur",
+              "Ninja"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Illusion",
+              "Contrôle du feu",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Uchiha"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Frère / Soeur": 3,
+              "Ninja": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Illusion": 2,
+              "Contrôle du feu": 2,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Loyal": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Uchiha": 3
+            }
+          }
+        },
+        {
+          "name": "Gamabunta",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/4223.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cicatrice",
+              "Non-humain",
+              "Fumeur"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Contrôle de l'eau",
+              "Super-force"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Provocateur"
+            ],
+            "univers": []
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 3,
+              "Cicatrice": 2,
+              "Non-humain": 2,
+              "Fumeur": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Contrôle de l'eau": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Colérique": 2
             }
           }
         }
