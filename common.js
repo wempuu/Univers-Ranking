@@ -13,11 +13,11 @@ function slugify(text) {
 
 // Nom de chaque manga en katakana, sa couleur néon et sa couverture AniList (lien direct vers le CDN d'AniList).
 const MANGA_STYLE = {
-  "one-piece": { kana: "ワンピース", color: "#ff2d55", cover: "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30013-BeslEMqiPhlk.jpg" },
+  "one-piece": { kana: "ワンピース", color: "#ff2d55", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg" },
   "dragon-ball": { kana: "ドラゴンボール", color: "#ff8a1f", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx813-ZhnFNOeCU5dQ.png" }, // affiche de Dragon Ball Z
-  "naruto": { kana: "ナルト", color: "#ffc21a", cover: "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx30011-9yUF1dXWgDOx.jpg" },
-  "bleach": { kana: "ブリーチ", color: "#00e5ff", cover: "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30012-1epmVfTSv2rr.png" },
-  "hunter-x-hunter": { kana: "ハンター×ハンター", color: "#3dff8f", cover: "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg" },
+  "naruto": { kana: "ナルト", color: "#ffc21a", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1735-kGfVm0YqCPcu.png" }, // affiche de Naruto: Shippuuden
+  "bleach": { kana: "ブリーチ", color: "#00e5ff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png" },
+  "hunter-x-hunter": { kana: "ハンター×ハンター", color: "#3dff8f", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png" }, // affiche de HUNTER×HUNTER (2011)
 };
 
 // Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }
