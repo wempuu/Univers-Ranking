@@ -7033,7 +7033,7 @@
               "Majin": 2
             },
             "physique": {
-              "Peau mate": 2
+              "Peau mate": 3
             }
           }
         },
@@ -14864,7 +14864,7 @@
             "physique": {
               "Grand": 2,
               "Musclé": 2,
-              "Peau mate": 3
+              "Peau mate": 2
             },
             "role": {
               "Allié": 2
@@ -15979,7 +15979,7 @@
             "physique": {
               "Aveugle": 3,
               "Tenue traditionnelle": 2,
-              "Peau mate": 2
+              "Peau mate": 3
             },
             "role": {
               "Traître": 3
