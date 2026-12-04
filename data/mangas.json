@@ -556,7 +556,8 @@
               "Criminel",
               "Navigateur",
               "Orphelin",
-              "Esclave / Opprimé"
+              "Esclave / Opprimé",
+              "Tritagoniste"
             ],
             "style-de-combat": [
               "Arme contondante",
@@ -589,7 +590,8 @@
               "Criminel": 2,
               "Navigateur": 3,
               "Esclave / Opprimé": 2,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Tritagoniste": 3
             },
             "style-de-combat": {
               "Illusion": 2,
@@ -7384,7 +7386,8 @@
               "Allié",
               "Héritier / Héritière",
               "Scientifique",
-              "Parent"
+              "Parent",
+              "Tritagoniste"
             ],
             "caractere": [
               "Colérique",
@@ -7408,7 +7411,8 @@
               "Allié": 2,
               "Héritier / Héritière": 2,
               "Scientifique": 3,
-              "Parent": 2
+              "Parent": 2,
+              "Tritagoniste": 3
             },
             "caractere": {
               "Colérique": 2,
@@ -11062,7 +11066,8 @@
               "Élève",
               "Médecin",
               "Parent",
-              "Ninja"
+              "Ninja",
+              "Tritagoniste"
             ],
             "style-de-combat": [
               "Combat à mains nues",
@@ -11086,7 +11091,8 @@
               "Allié": 2,
               "Élève": 2,
               "Médecin": 3,
-              "Ninja": 2
+              "Ninja": 2,
+              "Tritagoniste": 3
             },
             "style-de-combat": {
               "Combat à mains nues": 3,
@@ -13659,7 +13665,8 @@
               "Prisonnier",
               "Orphelin",
               "Frère / Soeur",
-              "Noble"
+              "Noble",
+              "Tritagoniste"
             ],
             "style-de-combat": [
               "Épée",
@@ -13689,7 +13696,8 @@
               "Prisonnier": 2,
               "Frère / Soeur": 2,
               "Noble": 2,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Tritagoniste": 3
             },
             "style-de-combat": {
               "Épée": 2,
@@ -13720,7 +13728,8 @@
             "role": [
               "Allié",
               "Prisonnier",
-              "Orphelin"
+              "Orphelin",
+              "Tritagoniste"
             ],
             "style-de-combat": [
               "Barrière / Bouclier",
@@ -13742,7 +13751,8 @@
             "role": {
               "Allié": 2,
               "Prisonnier": 2,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Tritagoniste": 3
             },
             "style-de-combat": {
               "Barrière / Bouclier": 3,
