@@ -956,3 +956,15 @@ body.fp-show-top .to-top { opacity: 1; transform: none; pointer-events: auto; }
 }
 /* le grand kanji des cartes de jeux n'est plus mangé par le coin coupé */
 .mode-kanji { top: 14px; right: 18px; }
+
+/* ---------- Images AniList (couvertures et persos, liens directs vers le CDN d'AniList) ---------- */
+/* Couvertures : format affiche 2:3, sans rognage du titre */
+img.cover { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; margin-bottom: 14px; border-bottom: 1px solid var(--line); background: #08100e; }
+.manga-head-cover {
+  width: 96px; aspect-ratio: 2 / 3; object-fit: cover; flex-shrink: 0;
+  border: 1px solid var(--line-strong); background: #08100e;
+}
+/* Portraits : les images AniList sont des portraits en hauteur avec la tête en haut,
+   on cadre donc le carré vers le haut de l'image pour garder le visage au centre. */
+img.avatar { object-fit: cover; object-position: 50% 16%; background: #08100e; }
+@media (max-width: 560px) { .manga-head-cover { width: 72px; } }

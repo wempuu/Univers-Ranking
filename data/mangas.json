@@ -343,6 +343,7 @@
         {
           "name": "Monkey D. Luffy",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -440,6 +441,7 @@
         {
           "name": "Roronoa Zoro",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -523,6 +525,7 @@
         {
           "name": "Nami",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png",
           "tags": {
             "physique": [
               "Femme",
@@ -593,6 +596,7 @@
         {
           "name": "Usopp",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -653,6 +657,7 @@
         {
           "name": "Sanji",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -719,6 +724,7 @@
         {
           "name": "Tony Tony Chopper",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -780,6 +786,7 @@
         {
           "name": "Nico Robin",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
           "tags": {
             "physique": [
               "Femme",
@@ -845,6 +852,7 @@
         {
           "name": "Franky",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png",
           "tags": {
             "physique": [
               "Grand",
@@ -905,6 +913,7 @@
         {
           "name": "Brook",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png",
           "tags": {
             "physique": [
               "Grand",
@@ -968,6 +977,7 @@
         {
           "name": "Jinbe",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18938-yZANEfjsVhW4.png",
           "tags": {
             "physique": [
               "Grand",
@@ -1030,6 +1040,7 @@
         {
           "name": "Gol D. Roger",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4883-0t76xH00sehO.png",
           "tags": {
             "physique": [
               "Grand",
@@ -1093,6 +1104,7 @@
         {
           "name": "Silvers Rayleigh",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17142-OXOpztWZIE2A.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -1150,6 +1162,7 @@
         {
           "name": "Shanks",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -1218,6 +1231,7 @@
         {
           "name": "Benn Beckman",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4882-2zsLPjqUeOJ4.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -1268,6 +1282,7 @@
         {
           "name": "Lucky Roux",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4885-wabOwg3GFpfK.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -1312,6 +1327,7 @@
         {
           "name": "Yasopp",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9562-spNkmlnOZf7C.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -1360,6 +1376,7 @@
         {
           "name": "Edward Newgate (Barbe Blanche)",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -1436,6 +1453,7 @@
         {
           "name": "Marco",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9323-tGArly93xBZv.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -1498,6 +1516,7 @@
         {
           "name": "Portgas D. Ace",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg",
           "tags": {
             "physique": [
               "Tatoué",
@@ -1558,6 +1577,7 @@
         {
           "name": "Jozu",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/21559.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -1606,6 +1626,7 @@
         {
           "name": "Trafalgar Law",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg",
           "tags": {
             "physique": [
               "Tatoué",
@@ -1675,6 +1696,7 @@
         {
           "name": "Bepo",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17492-PCFNvded635o.png",
           "tags": {
             "physique": [
               "Grand",
@@ -1728,6 +1750,7 @@
         {
           "name": "Eustass Kid",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14989-uykLqnBTdAc2.jpg",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -1788,6 +1811,7 @@
         {
           "name": "Killer",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18827-uvYXjeffe0gW.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -1837,6 +1861,7 @@
         {
           "name": "Marshall D. Teach (Barbe Noire)",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3331-7ZJDc4BNv9Yp.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -1906,6 +1931,7 @@
         {
           "name": "Kaido",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46109-MT7Hm4Bk93In.png",
           "tags": {
             "physique": [
               "Grand",
@@ -1981,6 +2007,7 @@
         {
           "name": "Yamato",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176840-8KRqXXLJeLOg.png",
           "tags": {
             "physique": [
               "Femme",
@@ -2047,6 +2074,7 @@
         {
           "name": "King",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130416-viDCE52yqITx.png",
           "tags": {
             "physique": [
               "Grand",
@@ -2115,6 +2143,7 @@
         {
           "name": "Queen",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b131427-nQfM4dHqP6Qw.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -2172,6 +2201,7 @@
         {
           "name": "Jack",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135949-CpN2RP72jA20.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -2224,6 +2254,7 @@
         {
           "name": "Donquixote Doflamingo",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -2294,6 +2325,7 @@
         {
           "name": "Boa Hancock",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png",
           "tags": {
             "physique": [
               "Femme",
@@ -2353,6 +2385,7 @@
         {
           "name": "Dracule Mihawk",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
           "tags": {
             "physique": [
               "Moustachu",
@@ -2402,6 +2435,7 @@
         {
           "name": "Crocodile",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -2462,6 +2496,7 @@
         {
           "name": "Baggy",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png",
           "tags": {
             "physique": [
               "Cheveux bleus",
@@ -2527,6 +2562,7 @@
         {
           "name": "Rocks D. Xebec",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b146411-1cWXsUjauDEU.png",
           "tags": {
             "physique": [
               "Grand",
@@ -2578,6 +2614,7 @@
         {
           "name": "Jewelry Bonney",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png",
           "tags": {
             "physique": [
               "Femme",
@@ -2630,6 +2667,7 @@
         {
           "name": "Bartholomew Kuma",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7453-c3MArieFBs9w.png",
           "tags": {
             "physique": [
               "Grand",
@@ -2693,6 +2731,7 @@
         {
           "name": "Gecko Moria",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7454-WN77wNFvGtp8.png",
           "tags": {
             "physique": [
               "Grand",
@@ -2747,6 +2786,7 @@
         {
           "name": "Perona",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7467-0xxnaxQGfhkY.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -2796,6 +2836,7 @@
         {
           "name": "Arlong",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4887-hMOqSSpR5jFc.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -2845,6 +2886,7 @@
         {
           "name": "Shiki",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23677.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -2901,6 +2943,7 @@
         {
           "name": "Bartolomeo",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n85647-WfwG1ixb2qZL.png",
           "tags": {
             "physique": [
               "Cheveux verts",
@@ -2949,6 +2992,7 @@
         {
           "name": "Zeff",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/10444.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -2995,6 +3039,7 @@
         {
           "name": "Hody Jones",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40266-TlrcPrnszeIu.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -3096,6 +3141,7 @@
         {
           "name": "Charlotte Linlin (Big Mom)",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b54495-3x1TzSzPEOLd.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -3172,6 +3218,7 @@
         {
           "name": "Charlotte Katakuri",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124077-TODX2ThCdyx2.png",
           "tags": {
             "physique": [
               "Grand",
@@ -3235,6 +3282,7 @@
         {
           "name": "Charlotte Pudding",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n134006-ZmzLQ5FrdtnL.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -3284,6 +3332,7 @@
         {
           "name": "Charlotte Perospero",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b181760-5H6hsVxrOSZk.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -3335,6 +3384,7 @@
         {
           "name": "Charlotte Smoothie",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136036-hWdz3OAupfri.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -3385,6 +3435,7 @@
         {
           "name": "Charlotte Cracker",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136035-OWcGohs8YDwH.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -3435,6 +3486,7 @@
         {
           "name": "Bellamy",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2748-vnCKira7yjrp.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -3480,6 +3532,7 @@
         {
           "name": "Shiryu",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22620-90G4LJUY2u5V.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -3533,6 +3586,7 @@
         {
           "name": "Jesus Burgess",
           "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9324-ZmlGx1pxRtYP.png",
           "tags": {
             "physique": [
               "Grand",
@@ -3582,6 +3636,7 @@
         {
           "name": "Imu",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128130-X9N46ajhSMOi.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -3639,6 +3694,7 @@
         {
           "name": "Saint Jaygarcia Saturn",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b299038-H3xhQUX5Xv1p.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -3703,6 +3759,7 @@
         {
           "name": "Saint Marcus Mars",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354400-BvIWQjE0TtW6.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -3761,6 +3818,7 @@
         {
           "name": "Saint Topman Warcury",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354403-AJA00QvO5Z0O.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -3821,6 +3879,7 @@
         {
           "name": "Saint Ethanbaron V. Nusjuro",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354401-sz8LCWQdl8kk.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -3883,6 +3942,7 @@
         {
           "name": "Saint Shepherd Ju Peter",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354402-YPwEh3mS3DiG.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -3943,6 +4003,7 @@
         {
           "name": "Saint Figarland Garling",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354399-l0XaDjKqAUP6.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -4004,6 +4065,7 @@
         {
           "name": "Saint Figarland Shamrock",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354397-vjgu7bd2w9np.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -4060,6 +4122,7 @@
         {
           "name": "Saint Shepherd Sommers",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b358881-5qntkHwHiSxY.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -4113,6 +4176,7 @@
         {
           "name": "Saint Rimoshifu Killingham",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b412256-60345A8CDljR.png",
           "tags": {
             "physique": [
               "Corpulent",
@@ -4166,6 +4230,7 @@
         {
           "name": "Saint Manmayer Gunko",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354398-KNlht35S0bm0.png",
           "tags": {
             "physique": [
               "Femme",
@@ -4214,6 +4279,7 @@
         {
           "name": "Sakazuki (Akainu)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22687-tCQVpj6wZhRk.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -4273,6 +4339,7 @@
         {
           "name": "Kuzan (Aokiji)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2752-0ENS2a39muDz.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4328,6 +4395,7 @@
         {
           "name": "Borsalino (Kizaru)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21093-Pc4kOjUn3ZkZ.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4387,6 +4455,7 @@
         {
           "name": "Aramaki (Ryokugyu)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b271788-IkVQTycoaNPY.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4440,6 +4509,7 @@
         {
           "name": "Issho (Fujitora)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b82259-NFdvvcSHup7Z.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -4495,6 +4565,7 @@
         {
           "name": "Sengoku",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13018-kJjHsIg6Zw7Q.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -4549,6 +4620,7 @@
         {
           "name": "Monkey D. Garp",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8064-dPltKaZ8RAsj.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -4608,6 +4680,7 @@
         {
           "name": "Koby",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12361-H0SmgKxZ9T61.png",
           "tags": {
             "physique": [
               "Cheveux roses",
@@ -4655,6 +4728,7 @@
         {
           "name": "Smoker",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -4711,6 +4785,7 @@
         {
           "name": "Tashigi",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2750-j3Rf9SC37ehT.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -4757,6 +4832,7 @@
         {
           "name": "Dr. Vegapunk",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b282077-sPmt79g4douV.jpg",
           "tags": {
             "physique": [
               "Âgé"
@@ -4803,6 +4879,7 @@
         {
           "name": "Rob Lucci",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5677-ZrZunVe7Kq5P.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4857,6 +4934,7 @@
         {
           "name": "Donquixote Rosinante (Corazón)",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b120536-PxdNxEhQwE8d.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4915,6 +4993,7 @@
         {
           "name": "Magellan",
           "group": "marine",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22618-ki6mxLc2f9Tm.png",
           "tags": {
             "physique": [
               "Grand",
@@ -4960,6 +5039,7 @@
         {
           "name": "Monkey D. Dragon",
           "group": "revolutionnaires",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4884-iBn6FzQ2ESLC.png",
           "tags": {
             "physique": [
               "Grand",
@@ -5011,6 +5091,7 @@
         {
           "name": "Sabo",
           "group": "revolutionnaires",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32893-3weZS61cdwLD.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -5067,6 +5148,7 @@
         {
           "name": "Emporio Ivankov",
           "group": "revolutionnaires",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/22646.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -5114,6 +5196,7 @@
         {
           "name": "Karasu",
           "group": "revolutionnaires",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126145-J8CvqhgL7SRG.png",
           "tags": {
             "physique": [
               "Masque",
@@ -5153,6 +5236,7 @@
         {
           "name": "Nefertari Vivi",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b726-DqAIpscMuYYx.png",
           "tags": {
             "physique": [
               "Femme",
@@ -5195,6 +5279,7 @@
         {
           "name": "Kozuki Oden",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b149797-UmdR7up3kgoK.png",
           "tags": {
             "physique": [
               "Grand",
@@ -5256,6 +5341,7 @@
         {
           "name": "Kozuki Momonosuke",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126184-QZ8JNecT5wQc.png",
           "tags": {
             "physique": [
               "Enfant",
@@ -5309,6 +5395,7 @@
         {
           "name": "Enel",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1541-6c8RouunoL88.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -5361,6 +5448,7 @@
         {
           "name": "Uta",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b270493-pviD8gBS5BXW.png",
           "tags": {
             "physique": [
               "Femme",
@@ -5411,6 +5499,7 @@
         {
           "name": "Carrot",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/21223.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -5458,6 +5547,7 @@
         {
           "name": "Kin'emon",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b67345-YYWagqYcgghY.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -5513,6 +5603,7 @@
         {
           "name": "Shirahoshi",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/40273.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -5556,6 +5647,7 @@
         {
           "name": "Loki",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b348142-r9kiSatCqKTC.png",
           "tags": {
             "physique": [
               "Grand",
@@ -5609,6 +5701,7 @@
         {
           "name": "Rebecca",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85651-4Xxt9NtEWjju.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -5651,6 +5744,7 @@
         {
           "name": "Dr. Hiriluk",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b19271-AqWZCtTJieBx.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -5696,6 +5790,7 @@
         {
           "name": "Caesar Clown",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b61603-x8RTOk7DIFIZ.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -5746,6 +5841,7 @@
         {
           "name": "Wapol",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5422-QfzPleyyng7n.jpg",
           "tags": {
             "physique": [
               "Corpulent",
@@ -5792,6 +5888,7 @@
         {
           "name": "Bon Clay",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4875-Ga2TVjP70R6r.png",
           "tags": {
             "physique": [
               "Cape",
@@ -5871,6 +5968,7 @@
         {
           "name": "Son Goku",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -5947,6 +6045,7 @@
         {
           "name": "Vegeta",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -6017,6 +6116,7 @@
         {
           "name": "Son Gohan",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -6076,6 +6176,7 @@
         {
           "name": "Piccolo",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -6143,6 +6244,7 @@
         {
           "name": "Krilin",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2159-qtEuMYyOUkwY.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -6194,6 +6296,7 @@
         {
           "name": "Trunks",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -6251,6 +6354,7 @@
         {
           "name": "Son Goten",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2551.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -6302,6 +6406,7 @@
         {
           "name": "Ten Shin Han",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5499-Cn9kTD2J9dU5.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -6353,6 +6458,7 @@
         {
           "name": "Yamcha",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4014-of2ONLvA7T8p.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -6399,6 +6505,7 @@
         {
           "name": "Chaozu",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2151.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -6445,6 +6552,7 @@
         {
           "name": "C-18",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4318-HfIy9rOIOZXM.png",
           "tags": {
             "physique": [
               "Femme",
@@ -6502,6 +6610,7 @@
         {
           "name": "C-17",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2147-AQ0iJ9QEmwPf.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -6556,6 +6665,7 @@
         {
           "name": "Videl",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2111-9XqkV0tpjRPB.png",
           "tags": {
             "physique": [
               "Femme"
@@ -6600,6 +6710,7 @@
         {
           "name": "Bulma",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -6650,6 +6761,7 @@
         {
           "name": "Tortue Géniale",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6167-aMPt1bHf5YbV.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -6703,6 +6815,7 @@
         {
           "name": "Chichi",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2102.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -6744,6 +6857,7 @@
         {
           "name": "Yajirobe",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2097.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -6784,6 +6898,7 @@
         {
           "name": "Hercule (Mr. Satan)",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/9377.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -6829,6 +6944,7 @@
         {
           "name": "Pan",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3168-z2Iy2r5zVUTe.png",
           "tags": {
             "physique": [
               "Femme",
@@ -6869,6 +6985,7 @@
         {
           "name": "Uub",
           "group": "guerriers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/9392.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -6913,6 +7030,7 @@
         {
           "name": "Freezer",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3694-bDfOdSSdFfPv.png",
           "tags": {
             "physique": [
               "Cornes",
@@ -6976,6 +7094,7 @@
         {
           "name": "Cell",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/3908.jpg",
           "tags": {
             "physique": [
               "Ailes",
@@ -7038,6 +7157,7 @@
         {
           "name": "Majin Boo",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1012.jpg",
           "tags": {
             "physique": [
               "Corpulent",
@@ -7095,6 +7215,7 @@
         {
           "name": "Babidi",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6130.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -7145,6 +7266,7 @@
         {
           "name": "Dabra",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6132.jpg",
           "tags": {
             "physique": [
               "Cornes",
@@ -7197,6 +7319,7 @@
         {
           "name": "Nappa",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5224.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -7253,6 +7376,7 @@
         {
           "name": "Raditz",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6155.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -7307,6 +7431,7 @@
         {
           "name": "Capitaine Ginyu",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6134.jpg",
           "tags": {
             "physique": [
               "Cornes",
@@ -7360,6 +7485,7 @@
         {
           "name": "Zarbon",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5225.jpg",
           "tags": {
             "physique": [
               "Cheveux verts",
@@ -7413,6 +7539,7 @@
         {
           "name": "C-16",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2099.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -7461,6 +7588,7 @@
         {
           "name": "Dr Gero",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2146.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -7514,6 +7642,7 @@
         {
           "name": "Broly",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4945-iE59qIP7TxPu.png",
           "tags": {
             "physique": [
               "Grand",
@@ -7569,6 +7698,7 @@
         {
           "name": "Zamasu",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/126882-NQ14AE5TZCCr.jpg",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -7624,6 +7754,7 @@
         {
           "name": "Tao Pai Pai",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2131.jpg",
           "tags": {
             "physique": [
               "Moustachu",
@@ -7675,6 +7806,7 @@
         {
           "name": "Pilaf",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2141.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -7720,6 +7852,7 @@
         {
           "name": "Black Goku",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126199-SKYF7o73fQtX.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -7778,6 +7911,7 @@
         {
           "name": "Moro",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b181305-868RORHbk70Y.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -7828,6 +7962,7 @@
         {
           "name": "Gas",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b267066-mNmSnrQuv3Sr.png",
           "tags": {
             "physique": [
               "Grand",
@@ -7877,6 +8012,7 @@
         {
           "name": "Gamma 1",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b252132-T00yirW1GXOD.png",
           "tags": {
             "physique": [
               "Cyborg / Robot",
@@ -7928,6 +8064,7 @@
         {
           "name": "Gamma 2",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b252133-Ysk9bi9WLyZB.png",
           "tags": {
             "physique": [
               "Cyborg / Robot",
@@ -7979,6 +8116,7 @@
         {
           "name": "Janemba",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/9776.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -8024,6 +8162,7 @@
         {
           "name": "Cooler",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6304-KolzUtGZ7uF7.png",
           "tags": {
             "physique": [
               "Cornes",
@@ -8078,6 +8217,7 @@
         {
           "name": "Frost",
           "group": "mechants",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126256-QXVseVRvvmgS.png",
           "tags": {
             "physique": [
               "Queue",
@@ -8188,6 +8328,7 @@
         {
           "name": "Beerus",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76348-pGWrznfxgPIV.png",
           "tags": {
             "physique": [
               "Bijoux / Piercings",
@@ -8243,6 +8384,7 @@
         {
           "name": "Whis",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76346-BNh2DE5Rh2IW.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -8300,6 +8442,7 @@
         {
           "name": "Kaio du Nord",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/4850.jpg",
           "tags": {
             "physique": [
               "Lunettes",
@@ -8344,6 +8487,7 @@
         {
           "name": "Dendé",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6273.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -8393,6 +8537,7 @@
         {
           "name": "Tout-Puissant",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6108.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -8443,6 +8588,7 @@
         {
           "name": "Mr. Popo",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6106.jpg",
           "tags": {
             "physique": [
               "Non-humain",
@@ -8488,6 +8634,7 @@
         {
           "name": "Shin (Kaio Shin)",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6133-yyWJ58Eo0iye.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -8580,6 +8727,7 @@
         {
           "name": "Champa",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/127220-yWeW7rlEJP4V.jpg",
           "tags": {
             "physique": [
               "Corpulent",
@@ -8631,6 +8779,7 @@
         {
           "name": "Vados",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/127218-JwMt8dLYwdRr.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -8684,6 +8833,7 @@
         {
           "name": "Vermoud",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b180809-GsT9sHOBl65v.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -8727,6 +8877,7 @@
         {
           "name": "Grand Prêtre (Daishinkan)",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/127217-c4K0tjHvgL8x.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -8775,6 +8926,7 @@
         {
           "name": "Assistant de Zeno",
           "group": "dieux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b237874-rO3xlNKolqw4.png",
           "tags": {
             "physique": [
               "Non-humain",
@@ -8815,6 +8967,7 @@
         {
           "name": "Baddack",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6122-N8XCxV2YPd1r.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -8871,6 +9024,7 @@
         {
           "name": "Oolong",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2108.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -8910,6 +9064,7 @@
         {
           "name": "Plume",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b677-PTNZaPeuV1Dx.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -8952,6 +9107,7 @@
         {
           "name": "Maître Karin",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/7309.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -8995,6 +9151,7 @@
         {
           "name": "Lunch",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2105-u5dq4fBpSho9.png",
           "tags": {
             "physique": [
               "Femme",
@@ -9144,6 +9301,7 @@
         {
           "name": "Jiren",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126257-nGjgbsnxZkUB.png",
           "tags": {
             "physique": [
               "Grand",
@@ -9199,6 +9357,7 @@
         {
           "name": "Hit",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126883-TeOFpUuzgqgW.png",
           "tags": {
             "physique": [
               "Grand",
@@ -9295,6 +9454,7 @@
         {
           "name": "Cabba",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127219-K9EvieXhNYzg.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -9345,6 +9505,7 @@
         {
           "name": "Caulifla",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/126822-yhQlVdPAIAhi.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -9398,6 +9559,7 @@
         {
           "name": "Kale",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162508-Zv2hTgwLsy7W.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -9504,6 +9666,7 @@
         {
           "name": "Toppo",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n130282-DyPDybbJKEAc.png",
           "tags": {
             "physique": [
               "Grand",
@@ -9557,6 +9720,7 @@
         {
           "name": "Granolah",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b217819-bNGzIXFt1IRt.png",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -9599,6 +9763,7 @@
         {
           "name": "Shenron",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/6127.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -9641,6 +9806,7 @@
         {
           "name": "Dyspo",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b180807-XDidT8dZUXUZ.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -9707,6 +9873,7 @@
       "characters": [
         {
           "name": "Naruto Uzumaki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -9781,6 +9948,7 @@
         },
         {
           "name": "Sasuke Uchiha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png",
           "tags": {
             "physique": [
               "Cape",
@@ -9857,6 +10025,7 @@
         },
         {
           "name": "Sakura Haruno",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png",
           "tags": {
             "physique": [
               "Femme",
@@ -9912,6 +10081,7 @@
         },
         {
           "name": "Kakashi Hatake",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -9985,6 +10155,7 @@
         {
           "name": "Hinata Hyuga",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1555-Q41GLTV3FvYF.png",
           "tags": {
             "physique": [
               "Femme",
@@ -10040,6 +10211,7 @@
         {
           "name": "Rock Lee",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -10083,6 +10255,7 @@
         {
           "name": "Might Guy",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -10128,6 +10301,7 @@
         {
           "name": "Neji Hyuga",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1694-TL4obouDwJ7k.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -10182,6 +10356,7 @@
         {
           "name": "Shikamaru Nara",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -10229,6 +10404,7 @@
         {
           "name": "Choji Akimichi",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2008-j1oCafEGZucg.png",
           "tags": {
             "physique": [
               "Corpulent",
@@ -10269,6 +10445,7 @@
         {
           "name": "Ino Yamanaka",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2009-H7n38Ns1fr0Y.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -10313,6 +10490,7 @@
         {
           "name": "Kiba Inuzuka",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3495-dtw0gHa5SOo6.png",
           "tags": {
             "physique": [
               "Tatoué",
@@ -10355,6 +10533,7 @@
         {
           "name": "Shino Aburame",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3428-KVeHMgx0xMqO.png",
           "tags": {
             "physique": [
               "Lunettes",
@@ -10396,6 +10575,7 @@
         {
           "name": "Tenten",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3710-OmDNYKi0Xfjk.png",
           "tags": {
             "physique": [
               "Femme",
@@ -10434,6 +10614,7 @@
         {
           "name": "Tsunade",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2767-r61Cj9v8I0wl.png",
           "tags": {
             "physique": [
               "Femme",
@@ -10495,6 +10676,7 @@
         {
           "name": "Jiraiya",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png",
           "tags": {
             "physique": [
               "Grand",
@@ -10554,6 +10736,7 @@
         {
           "name": "Iruka Umino",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2011-WUBm7wMCA6cE.png",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -10597,6 +10780,7 @@
         {
           "name": "Minato Namikaze",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -10655,6 +10839,7 @@
         {
           "name": "Kushina Uzumaki",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7302-KQ6ddZtOkvUf.png",
           "tags": {
             "physique": [
               "Femme",
@@ -10705,6 +10890,7 @@
         {
           "name": "Hiruzen Sarutobi",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n7571-fKldLuBWUtCO.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -10762,6 +10948,7 @@
         {
           "name": "Danzo Shimura",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23424-JKRQwUL4qSWN.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -10817,6 +11004,7 @@
         {
           "name": "Yamato",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2006-FTCz2Eu3cXsI.png",
           "tags": {
             "physique": [
               "Couvre-chef",
@@ -10863,6 +11051,7 @@
         {
           "name": "Sai",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1901-vJRGRONNpaiG.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -10908,6 +11097,7 @@
         {
           "name": "Konohamaru Sarutobi",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3889-gCUewPsRY2kD.png",
           "tags": {
             "physique": [
               "Enfant",
@@ -10949,6 +11139,7 @@
         {
           "name": "Asuma Sarutobi",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4775-skviHvjIQHiE.png",
           "tags": {
             "physique": [
               "Barbu",
@@ -10992,6 +11183,7 @@
         {
           "name": "Hashirama Senju",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n12464-fcgqkCPZoREw.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -11047,6 +11239,7 @@
         {
           "name": "Tobirama Senju",
           "group": "konoha",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n12465-y8ByDAvzC5cA.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -11098,6 +11291,7 @@
         {
           "name": "Itachi Uchiha",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -11166,6 +11360,7 @@
         {
           "name": "Pain (Nagato)",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -11231,6 +11426,7 @@
         {
           "name": "Konan",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/3179-YVD5zJSYrnPg.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -11287,6 +11483,7 @@
         {
           "name": "Kisame Hoshigaki",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/2672-oxbHx8n3N7WY.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -11343,6 +11540,7 @@
         {
           "name": "Deidara",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1902-JsEFRFwjmtZJ.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -11396,6 +11594,7 @@
         {
           "name": "Sasori",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1900-Dpd9wVWtlvIx.png",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -11451,6 +11650,7 @@
         {
           "name": "Hidan",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2792-lyvtbiT4COp0.jpg",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -11510,6 +11710,7 @@
         {
           "name": "Kakuzu",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3178-fCqs5wyV0dlJ.jpg",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -11565,6 +11766,7 @@
         {
           "name": "Obito Uchiha (Tobi)",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -11627,6 +11829,7 @@
         {
           "name": "Zetsu",
           "group": "akatsuki",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/3150.jpg",
           "tags": {
             "physique": [
               "Cheveux verts",
@@ -11682,6 +11885,7 @@
         {
           "name": "Gaara",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -11740,6 +11944,7 @@
         {
           "name": "Temari",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2174-XTX0TtzkZCnO.png",
           "tags": {
             "physique": [
               "Femme",
@@ -11781,6 +11986,7 @@
         {
           "name": "Kankuro",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n4694-2brvNKpdqARU.png",
           "tags": {
             "physique": [
               "Couvre-chef",
@@ -11824,6 +12030,7 @@
         {
           "name": "Killer Bee",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18473-AiI3mk28a1Nm.png",
           "tags": {
             "physique": [
               "Grand",
@@ -11881,6 +12088,7 @@
         {
           "name": "Haku",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2039-9NXBvh6H15LD.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -11929,6 +12137,7 @@
         {
           "name": "Zabuza Momochi",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b728-zHw77BzLzQKT.jpg",
           "tags": {
             "physique": [
               "Musclé",
@@ -11973,6 +12182,7 @@
         {
           "name": "A (Raikage)",
           "group": "villages",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22894-KZQFgbnqUFrZ.png",
           "tags": {
             "physique": [
               "Grand",
@@ -12030,6 +12240,7 @@
         {
           "name": "Orochimaru",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2455-V9tLMS3TIgJW.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -12094,6 +12305,7 @@
         {
           "name": "Kabuto Yakushi",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2405-CqbcGW2tfaMV.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -12145,6 +12357,7 @@
         {
           "name": "Madara Uchiha",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -12205,6 +12418,7 @@
         {
           "name": "Kaguya Otsutsuki",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126069-CYxn8C4AHwiD.png",
           "tags": {
             "physique": [
               "Femme",
@@ -12263,6 +12477,7 @@
         {
           "name": "Kurama (Kyubi)",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7407-D8MYzhbuy8zu.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -12305,6 +12520,7 @@
         {
           "name": "Hagoromo Otsutsuki",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b57883-TrjcL1LU7qnj.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -12387,6 +12603,7 @@
         {
           "name": "Ichigo Kurosaki",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
           "tags": {
             "physique": [
               "Cheveux roux",
@@ -12453,6 +12670,7 @@
         {
           "name": "Rukia Kuchiki",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png",
           "tags": {
             "physique": [
               "Femme",
@@ -12520,6 +12738,7 @@
         {
           "name": "Orihime Inoue",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7-JdR4betokDjR.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -12569,6 +12788,7 @@
         {
           "name": "Uryu Ishida",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b564-a6LJitrjSfKC.jpg",
           "tags": {
             "physique": [
               "Lunettes",
@@ -12622,6 +12842,7 @@
         {
           "name": "Yasutora Sado (Chad)",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/575.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -12671,6 +12892,7 @@
         {
           "name": "Kisuke Urahara",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -12733,6 +12955,7 @@
         {
           "name": "Yoruichi Shihoin",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png",
           "tags": {
             "physique": [
               "Femme",
@@ -12788,6 +13011,7 @@
         {
           "name": "Isshin Kurosaki",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2553-tDUlab4F0lFJ.png",
           "tags": {
             "physique": [
               "Barbu",
@@ -12839,6 +13063,7 @@
         {
           "name": "Ryuken Ishida",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1083-NnfsmUxq9493.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -12886,6 +13111,7 @@
         {
           "name": "Kon",
           "group": "karakura",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1089.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -12925,6 +13151,7 @@
         {
           "name": "Byakuya Kuchiki",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b907-kgnDKeMtEN5y.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -12986,6 +13213,7 @@
         {
           "name": "Kenpachi Zaraki",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -13047,6 +13275,7 @@
         {
           "name": "Toshiro Hitsugaya",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b245-buy3Cfn6IFSB.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -13100,6 +13329,7 @@
         {
           "name": "Genryusai Yamamoto",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5726-mO7kc8Abka9J.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -13158,6 +13388,7 @@
         {
           "name": "Shunsui Kyoraku",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1088-6oO10CmxZ1lP.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -13213,6 +13444,7 @@
         {
           "name": "Jushiro Ukitake",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2682-4BB6qdB296iG.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -13267,6 +13499,7 @@
         {
           "name": "Mayuri Kurotsuchi",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1168-y2jsGtlJVv4z.png",
           "tags": {
             "physique": [
               "Cheveux bleus",
@@ -13323,6 +13556,7 @@
         {
           "name": "Soi Fon",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b905-zKwCoIRiYJSr.png",
           "tags": {
             "physique": [
               "Femme",
@@ -13381,6 +13615,7 @@
         {
           "name": "Retsu Unohana",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3845-B0r5OCEkdJOR.png",
           "tags": {
             "physique": [
               "Femme",
@@ -13432,6 +13667,7 @@
         {
           "name": "Sajin Komamura",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4298-nuazBlSaHL7y.png",
           "tags": {
             "physique": [
               "Grand",
@@ -13483,6 +13719,7 @@
         {
           "name": "Renji Abarai",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b906-ImRjx5HFM8X6.png",
           "tags": {
             "physique": [
               "Cheveux rouges",
@@ -13546,6 +13783,7 @@
         {
           "name": "Rangiku Matsumoto",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b904-bdfi2xqHicCj.png",
           "tags": {
             "physique": [
               "Femme",
@@ -13598,6 +13836,7 @@
         {
           "name": "Gin Ichimaru",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1087-wMTny26FezYB.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -13652,6 +13891,7 @@
         {
           "name": "Sosuke Aizen",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -13714,6 +13954,7 @@
         {
           "name": "Kaname Tosen",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1085.jpg",
           "tags": {
             "physique": [
               "Lunettes",
@@ -13763,6 +14004,7 @@
         {
           "name": "Ikkaku Madarame",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1151-izBrO6oWMvDv.png",
           "tags": {
             "physique": [
               "Chauve",
@@ -13811,6 +14053,7 @@
         {
           "name": "Yachiru Kusajishi",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b910-cAC9g4i208Ou.png",
           "tags": {
             "physique": [
               "Femme",
@@ -13858,6 +14101,7 @@
         {
           "name": "Shuhei Hisagi",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1095-0vUC9qW8qXey.png",
           "tags": {
             "physique": [
               "Cicatrice",
@@ -13909,6 +14153,7 @@
         {
           "name": "Momo Hinamori",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1092.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -13957,6 +14202,7 @@
         {
           "name": "Nemu Kurotsuchi",
           "group": "gotei",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3100-RTZLrbclOLRh.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -14005,6 +14251,7 @@
         {
           "name": "Ulquiorra Cifer",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png",
           "tags": {
             "physique": [
               "Tatoué",
@@ -14059,6 +14306,7 @@
         {
           "name": "Grimmjow Jaegerjaquez",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg",
           "tags": {
             "physique": [
               "Cheveux bleus",
@@ -14114,6 +14362,7 @@
         {
           "name": "Coyote Starrk",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3212-F5qZe4NWlZq9.png",
           "tags": {
             "physique": [
               "Barbu",
@@ -14167,6 +14416,7 @@
         {
           "name": "Nelliel Tu Odelschwanck",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4730-zvzowqOHaQL2.png",
           "tags": {
             "physique": [
               "Femme",
@@ -14218,6 +14468,7 @@
         {
           "name": "Nnoitra Gilga",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3210-QlxtHKmXjFk0.png",
           "tags": {
             "physique": [
               "Grand",
@@ -14267,6 +14518,7 @@
         {
           "name": "Szayelaporro Granz",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3211-zqoObUuMBvul.png",
           "tags": {
             "physique": [
               "Cheveux roses",
@@ -14319,6 +14571,7 @@
         {
           "name": "Barragan Louisenbairn",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/10507.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -14373,6 +14626,7 @@
         {
           "name": "Tier Harribel",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3217-WahxtOqdRxJq.png",
           "tags": {
             "physique": [
               "Femme",
@@ -14429,6 +14683,7 @@
         {
           "name": "Yammy Llargo",
           "group": "arrancar",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1159.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -14480,6 +14735,7 @@
         {
           "name": "Yhwach",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b68537-iUYuTUyHRJpf.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -14540,6 +14796,7 @@
         {
           "name": "Jugram Haschwalth",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71949-wcakVhS04k9t.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -14592,6 +14849,7 @@
         {
           "name": "Bambietta Basterbine",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64511-zr1ivnK8qPF2.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -14637,6 +14895,7 @@
         {
           "name": "Askin Nakk Le Vaar",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87085-Palc4QziNCjO.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -14679,6 +14938,7 @@
         {
           "name": "Quilge Opie",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60535-L30Mu5HzErKv.png",
           "tags": {
             "physique": [
               "Lunettes",
@@ -14730,6 +14990,7 @@
         {
           "name": "As Nodt",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64663-jwXgeNNZgRgQ.jpg",
           "tags": {
             "physique": [
               "Couvre-chef",
@@ -14777,6 +15038,7 @@
         {
           "name": "Gerard Valkyrie",
           "group": "quincy",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135187-W88g77Uq7ufv.png",
           "tags": {
             "physique": [
               "Grand",
@@ -14831,6 +15093,7 @@
         {
           "name": "Shinji Hirako",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1084-36qzqGdvxVLI.jpg",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -14885,6 +15148,7 @@
         {
           "name": "Kukaku Shiba",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/1090.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -14928,6 +15192,7 @@
         {
           "name": "Ganju Shiba",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1091-yuxA8VXns4ui.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -14966,6 +15231,7 @@
         {
           "name": "Kugo Ginjo",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b38471-hakxlfbUxEQO.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -15042,6 +15308,7 @@
         {
           "name": "Gon Freecss",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -15099,6 +15366,7 @@
         {
           "name": "Kurapika",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -15165,6 +15433,7 @@
         {
           "name": "Leorio Paradinight",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -15217,6 +15486,7 @@
         {
           "name": "Ging Freecss",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/26-VpZXIwOdcz8p.jpg",
           "tags": {
             "physique": [
               "Barbu",
@@ -15267,6 +15537,7 @@
         {
           "name": "Isaac Netero",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
           "tags": {
             "physique": [
               "Âgé",
@@ -15327,6 +15598,7 @@
         {
           "name": "Biscuit Krueger",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13898-nHq3fRmp9uPD.png",
           "tags": {
             "physique": [
               "Femme",
@@ -15379,6 +15651,7 @@
         {
           "name": "Wing",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22521-lW31xQRGKQm8.jpg",
           "tags": {
             "physique": [
               "Lunettes"
@@ -15417,6 +15690,7 @@
         {
           "name": "Zushi",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b43931-7ork3ZzLbGe6.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -15452,6 +15726,7 @@
         {
           "name": "Knuckle Bine",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
           "tags": {
             "physique": [
               "Musclé"
@@ -15494,6 +15769,7 @@
         {
           "name": "Morel Mackernasey",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29806-49vvaQbvx7Ag.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -15545,6 +15821,7 @@
         {
           "name": "Kite",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20594-QQJBR3LYobbv.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -15594,6 +15871,7 @@
         {
           "name": "Knov",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/82925.jpg",
           "tags": {
             "physique": [
               "Lunettes",
@@ -15638,6 +15916,7 @@
         {
           "name": "Cheadle Yorkshire",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/55069-QeIrBVdEt0aW.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -15687,6 +15966,7 @@
         {
           "name": "Pariston Hill",
           "group": "hunters",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b55071-rUsNSPYGF7Y5.png",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -15737,6 +16017,7 @@
         {
           "name": "Killua Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -15798,6 +16079,7 @@
         {
           "name": "Illumi Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b57-pTFguojSOQZW.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -15855,6 +16137,7 @@
         {
           "name": "Silva Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/60.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -15904,6 +16187,7 @@
         {
           "name": "Zeno Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n59-6mnrlhnGe2mw.png",
           "tags": {
             "physique": [
               "Âgé",
@@ -15953,6 +16237,7 @@
         {
           "name": "Alluka Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b52425-0doIaKgpDbds.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -15998,6 +16283,7 @@
         {
           "name": "Milluki Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b33375-uyAQDvo1lZc2.jpg",
           "tags": {
             "physique": [
               "Corpulent"
@@ -16042,6 +16328,7 @@
         {
           "name": "Kalluto Zoldyck",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n6089-ro8HdSKvlycB.jpg",
           "tags": {
             "physique": [
               "Enfant",
@@ -16093,6 +16380,7 @@
         {
           "name": "Gotoh",
           "group": "zoldyck",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
           "tags": {
             "physique": [
               "Lunettes",
@@ -16137,6 +16425,7 @@
         {
           "name": "Chrollo Lucilfer",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
           "tags": {
             "physique": [
               "Tatoué",
@@ -16193,6 +16482,7 @@
         {
           "name": "Hisoka Morow",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -16249,6 +16539,7 @@
         {
           "name": "Feitan Portor",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -16302,6 +16593,7 @@
         {
           "name": "Phinks Magcub",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5834-s3A4bR8IX01p.png",
           "tags": {
             "physique": [
               "Musclé",
@@ -16353,6 +16645,7 @@
         {
           "name": "Nobunaga Hazama",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5831-COYqtVagw99J.png",
           "tags": {
             "physique": [
               "Cheveux longs",
@@ -16405,6 +16698,7 @@
         {
           "name": "Uvogin",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5836.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -16460,6 +16754,7 @@
         {
           "name": "Machi Komacine",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5830-IEl8BCasHZvG.png",
           "tags": {
             "physique": [
               "Femme",
@@ -16512,6 +16807,7 @@
         {
           "name": "Shizuku Murasaki",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5833.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -16562,6 +16858,7 @@
         {
           "name": "Pakunoda",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5835-cbomgYG3LWrP.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -16614,6 +16911,7 @@
         {
           "name": "Franklin Bordeau",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5828-cMOh5ifgAEW1.png",
           "tags": {
             "physique": [
               "Grand",
@@ -16664,6 +16962,7 @@
         {
           "name": "Shalnark",
           "group": "brigade",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5832.jpg",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -16713,6 +17012,7 @@
         {
           "name": "Meruem",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png",
           "tags": {
             "physique": [
               "Queue",
@@ -16768,6 +17068,7 @@
         {
           "name": "Neferpitou",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12300-kYzopQUTLa9A.png",
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
@@ -16823,6 +17124,7 @@
         {
           "name": "Shaiapouf",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n41135-tTO36i1YAA5L.jpg",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -16876,6 +17178,7 @@
         {
           "name": "Menthuthuyoupi",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/43953.jpg",
           "tags": {
             "physique": [
               "Grand",
@@ -16928,6 +17231,7 @@
         {
           "name": "Komugi",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/14313-J4CtnaAZidUe.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -16963,6 +17267,7 @@
         {
           "name": "Meleoron",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/29808.jpg",
           "tags": {
             "physique": [
               "Queue",
@@ -17007,6 +17312,7 @@
         {
           "name": "Colt",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/83199.jpg",
           "tags": {
             "physique": [
               "Ailes",
@@ -17047,6 +17353,7 @@
         {
           "name": "Ikalgo",
           "group": "fourmis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/29805-YicEgIbxmSkv.jpg",
           "tags": {
             "physique": [
               "Animal anthropomorphe"
@@ -17090,6 +17397,7 @@
         {
           "name": "Tonpa",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22522-a0LOc6iIj2LU.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -17127,6 +17435,7 @@
         {
           "name": "Genthru",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/33300.jpg",
           "tags": {
             "physique": [
               "Cicatrice"
@@ -17171,6 +17480,7 @@
         {
           "name": "Mito Freecss",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20678-srslmpp3o4yK.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -17208,6 +17518,7 @@
         {
           "name": "Palm Siberia",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b34054-QJaRVZMUmZNs.png",
           "tags": {
             "physique": [
               "Femme",
@@ -17251,6 +17562,7 @@
         {
           "name": "Satotz",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22519-8eXaBryPSRL5.jpg",
           "tags": {
             "physique": [
               "Moustachu",
@@ -17291,6 +17603,7 @@
         {
           "name": "Neon Nostrade",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17564-tJHe64LxFqm1.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -17338,6 +17651,7 @@
         {
           "name": "Melody",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12515-Jgj0kBXgBmhf.jpg",
           "tags": {
             "physique": [
               "Femme",
@@ -17377,6 +17691,7 @@
         {
           "name": "Hanzo",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20677-I7bchq2Ema7S.jpg",
           "tags": {
             "physique": [
               "Chauve",
@@ -17424,6 +17739,7 @@
         {
           "name": "Kastro",
           "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b63099-9W2TXlY0ewX3.jpg",
           "tags": {
             "physique": [
               "Cheveux longs",

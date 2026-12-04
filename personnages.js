@@ -24,9 +24,15 @@
 
   document.title = `${manga.title} · Personnages · Univers Ranking`;
   document.getElementById("title").textContent = manga.title;
-  // Bloc décoratif : le nom du manga en katakana (plus d'image de couverture)
+  // Couverture AniList du manga ; à défaut, bloc décoratif avec le nom en katakana
   const look = MANGA_STYLE[slug];
-  if (look) {
+  if (look && look.cover) {
+    const img = document.createElement("img");
+    img.className = "manga-head-cover";
+    img.src = look.cover;
+    img.alt = `Couverture de ${manga.title}`;
+    cover.replaceWith(img);
+  } else if (look) {
     cover.textContent = look.kana;
     cover.style.setProperty("--n", [...look.kana].length);
     cover.style.setProperty("--c1", look.color);
