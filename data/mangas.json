@@ -3089,6 +3089,8 @@
         {
           "name": "Edward Weevil",
           "group": "pirates",
+          "image": "images/persos/one-piece/edward-weevil.jpg",
+          "imageSource": "images/persos/one-piece/originaux/edward-weevil.webp",
           "tags": {
             "physique": [
               "Grand",
@@ -5499,7 +5501,8 @@
         {
           "name": "Carrot",
           "group": "autres",
-          "image": "https://s4.anilist.co/file/anilistcdn/character/large/21223.jpg",
+          "image": "images/persos/one-piece/carrot.jpg",
+          "imageSource": "images/persos/one-piece/originaux/carrot.webp",
           "tags": {
             "physique": [
               "Femme",
@@ -8270,6 +8273,8 @@
         {
           "name": "Kid Boo",
           "group": "mechants",
+          "image": "images/persos/dragon-ball/kid-boo.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/kid-boo.jpg",
           "tags": {
             "physique": [
               "Petit",
@@ -8685,6 +8690,8 @@
         {
           "name": "Zeno",
           "group": "dieux",
+          "image": "images/persos/dragon-ball/zeno.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/zeno.webp",
           "tags": {
             "physique": [
               "Petit",
@@ -9196,6 +9203,8 @@
         {
           "name": "Gotenks",
           "group": "autres",
+          "image": "images/persos/dragon-ball/gotenks.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/gotenks.webp",
           "tags": {
             "physique": [
               "Enfant",
@@ -9247,6 +9256,8 @@
         {
           "name": "Vegeto",
           "group": "autres",
+          "image": "images/persos/dragon-ball/vegeto.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/vegeto.jpg",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -9404,6 +9415,8 @@
         {
           "name": "Gogeta",
           "group": "autres",
+          "image": "images/persos/dragon-ball/gogeta.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/gogeta.jpg",
           "tags": {
             "physique": [
               "Cheveux blonds",
@@ -9612,6 +9625,8 @@
         {
           "name": "Kefla",
           "group": "autres",
+          "image": "images/persos/dragon-ball/kefla.jpg",
+          "imageSource": "images/persos/dragon-ball/originaux/kefla.webp",
           "tags": {
             "physique": [
               "Femme",
