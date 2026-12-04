@@ -930,3 +930,29 @@ body.fp-show-top .to-top { opacity: 1; transform: none; pointer-events: auto; }
 @keyframes ticker { to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: reduce) { .ticker span { animation: none; } }
 @media (max-width: 880px) { .ticker { display: none; } }
+
+/* ---------- Coins coupés : bordure tracée le long des pans coupés ----------
+   Le clip-path coupe les coins haut droit et bas gauche, mais la bordure de 1px ne suit pas la
+   coupe : les bords s'arrêtaient net et les coins paraissaient cassés. Deux traits en diagonale
+   (::before / ::after) reprennent la couleur de bordure de l'élément (inherit), survol compris.
+   --cut doit valoir la taille de la coupe : 7px pour --chamfer-s, 12px pour --chamfer. */
+.btn, .chip, .char-list a, .mode, .to-top, .manga-head-mark { --cut: 7px; }
+.mode { --cut: 12px; }
+.chip, .char-list a, .manga-head-mark { position: relative; }
+.btn::before, .chip::before, .char-list a::before, .mode::before, .to-top::before, .manga-head-mark::before,
+.btn::after, .chip::after, .char-list a::after, .mode::after, .to-top::after, .manga-head-mark::after {
+  content: ""; position: absolute; z-index: 1; pointer-events: none;
+  width: calc(var(--cut) * 1.4142 + 1px); height: 0;
+  border-top: 1px solid; border-top-color: inherit;
+  transform-origin: 0 0;
+}
+/* coin haut droit : de (largeur - coupe, 0) vers (largeur, coupe) */
+.btn::before, .chip::before, .char-list a::before, .mode::before, .to-top::before, .manga-head-mark::before {
+  left: calc(100% - var(--cut) + 1px); top: -1px; transform: rotate(45deg);
+}
+/* coin bas gauche : de (coupe, hauteur) vers (0, hauteur - coupe) */
+.btn::after, .chip::after, .char-list a::after, .mode::after, .to-top::after, .manga-head-mark::after {
+  left: calc(var(--cut) - 1px); top: calc(100% + 1px); transform: rotate(225deg);
+}
+/* le grand kanji des cartes de jeux n'est plus mangé par le coin coupé */
+.mode-kanji { top: 14px; right: 18px; }
