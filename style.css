@@ -968,3 +968,33 @@ img.cover { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;
    on cadre donc le carré vers le haut de l'image pour garder le visage au centre. */
 img.avatar { object-fit: cover; object-position: 50% 16%; background: #08100e; }
 @media (max-width: 560px) { .manga-head-cover { width: 72px; } }
+
+/* ---------- Gérer les tags : lignes de persos au format des cases persos ---------- */
+.tm-persos li:not(.muted-small) {
+  position: relative; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 8px 0 0; overflow: hidden;
+  background: linear-gradient(90deg, rgba(255,255,255,.035), transparent), var(--card); border: 1px solid var(--line);
+  border-radius: 0; clip-path: var(--chamfer-s); --cut: 7px;
+}
+.tm-persos li:not(.muted-small) .avatar {
+  width: 52px; height: 52px; border-radius: 0; border: 0; flex-shrink: 0; align-self: stretch; height: auto; min-height: 52px;
+  -webkit-mask-image: linear-gradient(90deg, #000 55%, transparent); mask-image: linear-gradient(90deg, #000 55%, transparent);
+}
+.tm-persos li:not(.muted-small) .tm-name strong { font-family: var(--display); font-weight: 600; }
+.tm-persos li:not(.muted-small):hover { border-color: var(--line-strong); }
+/* bordure le long des coins coupés (même principe que « Coins coupés ») */
+.tm-persos li:not(.muted-small)::before, .tm-persos li:not(.muted-small)::after {
+  content: ""; position: absolute; z-index: 1; pointer-events: none;
+  width: calc(var(--cut) * 1.4142 + 1px); height: 0; border-top: 1px solid; border-top-color: inherit; transform-origin: 0 0;
+}
+.tm-persos li:not(.muted-small)::before { left: calc(100% - var(--cut) + 1px); top: -1px; transform: rotate(45deg); }
+.tm-persos li:not(.muted-small)::after { left: calc(var(--cut) - 1px); top: calc(100% + 1px); transform: rotate(225deg); }
+
+/* ---------- Fiche perso : image complète du perso (pas de recadrage rond) ---------- */
+.avatar-edit.has-full { border-radius: 0; align-self: flex-start; }
+.perso-full {
+  display: block; width: clamp(140px, 20vw, 210px); height: auto; max-height: 340px; object-fit: contain;
+  background: #08100e; border: 1px solid var(--line-strong);
+}
+.avatar-edit.has-full:hover .perso-full { border-color: var(--accent); }
+.avatar-edit.has-full .avatar-edit-hint { right: 6px; bottom: 6px; }
+@media (max-width: 560px) { .perso-full { width: 120px; } }

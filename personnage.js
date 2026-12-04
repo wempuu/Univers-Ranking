@@ -70,7 +70,19 @@ function render() {
   avatarBtn.className = "avatar-edit";
   avatarBtn.dataset.act = "edit-image";
   avatarBtn.title = "Changer l'image";
-  avatarBtn.appendChild(persoAvatar(perso, "avatar avatar-big"));
+  // Image complète du perso (image d'origine si elle existe, sinon l'image AniList), sans recadrage ;
+  // initiales s'il n'a pas d'image.
+  const fullSrc = perso.imageSource || perso.image;
+  if (fullSrc) {
+    const full = document.createElement("img");
+    full.className = "perso-full";
+    full.src = fullSrc;
+    full.alt = perso.name;
+    avatarBtn.classList.add("has-full");
+    avatarBtn.appendChild(full);
+  } else {
+    avatarBtn.appendChild(persoAvatar(perso, "avatar avatar-big"));
+  }
   const hint = document.createElement("span");
   hint.className = "avatar-edit-hint";
   hint.textContent = "✏️";
