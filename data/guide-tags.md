@@ -79,6 +79,7 @@ Incompatibilités :
 - INTERDIT : Femme + Cheveux longs
 - INTERDIT : Animal anthropomorphe + Non-humain
 - INTERDIT : Animal anthropomorphe + Nez remarquable
+- INTERDIT : Peau mate + Peau colorée
 - INTERDIT : Ennemi devenu allié + Antagoniste
 - INTERDIT : Protagoniste + Allié
 - INTERDIT : Akatsuki + Cape
@@ -88,7 +89,7 @@ Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Non-humain, Uniforme militaire, Tenue traditionnelle
 - MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
 - MAX ⭐⭐ : Vol, Projectiles
-- MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage
+- MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
 - MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
@@ -303,6 +304,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Peau colorée** : le perso a une peau d'une couleur non humaine (bleue, verte, violette…).
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.
+  - Cas particuliers : une peau noire ou métisse n'est pas une couleur non humaine (voir Peau mate).
 - **Fumeur** : le perso fume la cigarette, le cigare ou la pipe.
   - ⭐ : le perso a fumé très rarement.
   - ⭐⭐ : le perso est connu pour fumer régulièrement.
@@ -329,6 +331,12 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.
   - Cas particuliers : pas pour le protagoniste.
+- **Peau mate** : le perso est noir ou métisse.
+  - ⭐ : jamais.
+  - ⭐⭐ : le perso a la peau mate mais ses origines sont inconnues (ex. Usopp, Barbe Noire).
+  - ⭐⭐⭐ : le perso a la peau mate et ses origines sont connues (ex. la plupart des persos de Kumo dans
+    Naruto, les Lunariens dans One Piece).
+  - Cas particuliers : incompatible avec Peau colorée.
 
 ### Rôle
 
