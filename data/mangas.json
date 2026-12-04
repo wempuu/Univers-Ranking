@@ -1969,7 +1969,8 @@
             ],
             "style-de-combat": [
               "Arme Tranchante",
-              "Super-vitesse"
+              "Super-vitesse",
+              "Lames multiples"
             ],
             "caractere": [
               "Calme",
@@ -1990,10 +1991,11 @@
               "Criminel": 2
             },
             "style-de-combat": {
-              "Arme Tranchante": 2
+              "Arme Tranchante": 2,
+              "Lames multiples": 2
             },
             "caractere": {
-              "Loyal": 2
+              "Loyal": 3
             },
             "univers": {
               "Pirate": 2,
@@ -6901,7 +6903,7 @@
             "caractere": {
               "Joyeux": 2,
               "Peureux": 2,
-              "Loyal": 2
+              "Loyal": 3
             }
           }
         },
@@ -7184,7 +7186,7 @@
             },
             "caractere": {
               "Timide": 2,
-              "Loyal": 2
+              "Loyal": 3
             },
             "role": {
               "Allié": 2
@@ -7721,8 +7723,8 @@
               "Arts martiaux": 2
             },
             "caractere": {
-              "Timide": 2,
-              "Naïf": 2
+              "Naïf": 2,
+              "Timide": 3
             },
             "univers": {
               "Majin": 2
@@ -8041,7 +8043,7 @@
             },
             "caractere": {
               "Loyal": 2,
-              "Froid": 2
+              "Froid": 3
             },
             "univers": {
               "Majin": 2
@@ -10823,8 +10825,8 @@
               "Magie": 3
             },
             "caractere": {
-              "Sérieux": 2,
-              "Calme": 2
+              "Calme": 2,
+              "Sérieux": 3
             }
           }
         },
@@ -12051,7 +12053,7 @@
               "Contrôle des plantes": 3
             },
             "caractere": {
-              "Sérieux": 2
+              "Sérieux": 3
             },
             "univers": {
               "ANBU": 3
@@ -12183,7 +12185,7 @@
             },
             "caractere": {
               "Calme": 2,
-              "Protecteur": 2
+              "Protecteur": 3
             }
           }
         },
@@ -12972,7 +12974,7 @@
               "Contrôle du vent": 3
             },
             "caractere": {
-              "Sérieux": 2
+              "Sérieux": 3
             }
           }
         },
@@ -15917,8 +15919,8 @@
               "Scellement": 3
             },
             "caractere": {
-              "Arrogant": 2,
-              "Froid": 2
+              "Froid": 2,
+              "Arrogant": 3
             },
             "univers": {
               "Quincy": 2,
@@ -18151,9 +18153,9 @@
               "Aveugle": 3
             },
             "caractere": {
-              "Timide": 2,
               "Naïf": 2,
-              "Altruiste": 2
+              "Altruiste": 2,
+              "Timide": 3
             },
             "style-de-combat": {
               "Non combattant": 2
@@ -18361,7 +18363,7 @@
             },
             "caractere": {
               "Manipulateur": 2,
-              "Sadique": 2
+              "Sadique": 3
             },
             "univers": {
               "Nen : Matérialisation": 3
@@ -18528,7 +18530,7 @@
             },
             "caractere": {
               "Naïf": 2,
-              "Égoïste": 2
+              "Égoïste": 3
             },
             "univers": {
               "Nen : Spécialisation": 3
@@ -18612,8 +18614,8 @@
               "Clones": 2
             },
             "caractere": {
-              "Excentrique": 2,
-              "Provocateur": 2
+              "Provocateur": 2,
+              "Excentrique": 3
             },
             "univers": {
               "Hunter": 2,
@@ -18651,7 +18653,7 @@
               "Clones": 3
             },
             "caractere": {
-              "Arrogant": 2
+              "Arrogant": 3
             },
             "univers": {
               "Nen : Renforcement": 3
