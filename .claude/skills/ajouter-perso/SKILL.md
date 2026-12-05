@@ -125,6 +125,9 @@ Puis :
      titres, métier, rangs, famille, ennemi ou allié du héros, emprisonnement), **Caractère**.
    - Enregistre ces résumés dans un fichier de ton scratchpad, un bloc par perso avec l'URL lue :
      `wiki-<manga>.md`. Le relecteur le lira aussi : il n'a pas le navigateur.
+   - Le wiki ne fournit que des **faits**. Le choix des tags et de leurs raretés suit toujours le guide :
+     ses définitions et ses lignes ⭐ / ⭐⭐ / ⭐⭐⭐, ses règles fixes, et toutes les règles de l'étape 4.
+     Un fait du wiki qui ne correspond à aucune définition ne donne pas de tag.
    - Compare le premier jet au résumé, tag par tag, et corrige le fichier d'ajouts :
      - un tag que le wiki contredit : retire-le ou change sa rareté ;
      - un trait que le wiki montre et qui a un tag dans les listes : ajoute-le, selon le guide ;
