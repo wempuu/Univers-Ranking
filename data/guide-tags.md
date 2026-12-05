@@ -256,7 +256,8 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : jamais.
   - ⭐⭐ : on ne reconnaît pas l'animal dont le perso est inspiré (ex. Dyspo, Plume).
   - ⭐⭐⭐ : on reconnaît facilement l'animal (ex. Chopper, Carrot, Beerus).
-  - Cas particuliers : pas de Non-humain ni de Nez remarquable avec ce tag.
+  - Cas particuliers : pas de Non-humain ni de Nez remarquable avec ce tag. Les Fourmis-chimères de Hunter x
+    Hunter = ⭐⭐.
 - **Démon** : le perso est un démon ou une créature démoniaque.
   - ⭐ : jamais.
   - ⭐⭐ : le perso a un pouvoir de transformation en démon, ou il est à moitié démon ou oni.

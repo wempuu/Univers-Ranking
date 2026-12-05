@@ -3390,9 +3390,9 @@
               "Cicatrice": 2
             },
             "role": {
+              "Antagoniste": 2,
               "Bras droit": 3,
-              "Frère / Soeur": 3,
-              "Antagoniste": 2
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Prémonition": 2,
@@ -12240,12 +12240,12 @@
             },
             "role": {
               "Espion": 3,
-              "Traître": 3,
-              "Frère / Soeur": 3,
-              "Organisation": 3,
-              "Ninja": 2,
               "Criminel": 2,
-              "Ennemi devenu allié": 2
+              "Traître": 3,
+              "Ennemi devenu allié": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3,
+              "Ninja": 2
             },
             "style-de-combat": {
               "Illusion": 3,
@@ -14948,7 +14948,7 @@
               "Maquillage": 2
             },
             "role": {
-              "Frère / Soeur": 3,
+              "Frère / Soeur": 2,
               "Garde du corps": 2,
               "Organisation": 2,
               "Ninja": 2
@@ -15101,7 +15101,7 @@
             },
             "role": {
               "Rival": 2,
-              "Frère / Soeur": 3,
+              "Frère / Soeur": 2,
               "Ninja": 2
             },
             "style-de-combat": {
@@ -18728,7 +18728,7 @@
               "Assassin": 2,
               "Héritier / Héritière": 2,
               "Deutéragoniste": 3,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Combat à mains nues": 2,
@@ -19720,7 +19720,7 @@
           "tags": {
             "physique": [
               "Queue",
-              "Non-humain",
+              "Animal anthropomorphe",
               "Peau colorée"
             ],
             "role": [
@@ -19746,7 +19746,7 @@
           "tagRarity": {
             "physique": {
               "Queue": 3,
-              "Non-humain": 2,
+              "Animal anthropomorphe": 2,
               "Peau colorée": 2
             },
             "role": {
@@ -19801,9 +19801,9 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux gris / blancs": 2,
               "Queue": 2,
-              "Animal anthropomorphe": 3,
-              "Cheveux gris / blancs": 2
+              "Animal anthropomorphe": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -19833,7 +19833,7 @@
             "physique": [
               "Cheveux blonds",
               "Ailes",
-              "Non-humain",
+              "Animal anthropomorphe",
               "Peau colorée"
             ],
             "role": [
@@ -19860,7 +19860,7 @@
             "physique": {
               "Cheveux blonds": 2,
               "Ailes": 3,
-              "Non-humain": 2,
+              "Animal anthropomorphe": 2,
               "Peau colorée": 2
             },
             "role": {
@@ -19891,7 +19891,7 @@
             "physique": [
               "Grand",
               "Musclé",
-              "Non-humain",
+              "Animal anthropomorphe",
               "Peau colorée"
             ],
             "role": [
@@ -19917,7 +19917,7 @@
             "physique": {
               "Grand": 2,
               "Musclé": 2,
-              "Non-humain": 2,
+              "Animal anthropomorphe": 2,
               "Peau colorée": 2
             },
             "role": {
@@ -20008,7 +20008,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 2
             },
             "role": {
               "Ennemi devenu allié": 2
@@ -20052,7 +20052,7 @@
           "tagRarity": {
             "physique": {
               "Ailes": 3,
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 2
             },
             "role": {
               "Ennemi devenu allié": 2
@@ -20095,7 +20095,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 2
             },
             "role": {
               "Ennemi devenu allié": 2
