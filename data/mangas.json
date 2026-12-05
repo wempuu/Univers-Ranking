@@ -6157,9 +6157,10 @@
             },
             "role": {
               "Protagoniste": 3,
-              "Maître / Mentor": 3,
+              "Maître / Mentor": 2,
               "Élève": 2,
-              "Parent": 3
+              "Parent": 3,
+              "Frère / Soeur": 3
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -6292,11 +6293,10 @@
           },
           "tagRarity": {
             "role": {
-              "Élève": 2,
+              "Allié": 2,
               "Scientifique": 2,
               "Parent": 2,
-              "Frère / Soeur": 2,
-              "Allié": 2
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -6360,10 +6360,10 @@
               "Peau colorée": 2
             },
             "role": {
-              "Maître / Mentor": 3,
-              "Fusion": 2,
               "Allié": 2,
-              "Ennemi devenu allié": 3
+              "Maître / Mentor": 2,
+              "Ennemi devenu allié": 3,
+              "Fusion": 2
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -6564,7 +6564,8 @@
               "Arts martiaux",
               "Vol",
               "Clones",
-              "Laser"
+              "Laser",
+              "Pouvoir oculaire"
             ],
             "caractere": [
               "Sérieux",
@@ -6582,7 +6583,7 @@
             },
             "role": {
               "Allié": 2,
-              "Élève": 2
+              "Ennemi devenu allié": 2
             },
             "style-de-combat": {
               "Arts martiaux": 3,
@@ -6620,6 +6621,7 @@
             ],
             "caractere": [
               "Arrogant",
+              "Timide",
               "Peureux",
               "Romantique"
             ],
@@ -6699,6 +6701,7 @@
             "physique": [
               "Femme",
               "Cheveux blonds",
+              "Bijoux / Piercings",
               "Cyborg / Robot"
             ],
             "role": [
@@ -6836,11 +6839,9 @@
             "physique": {
               "Femme": 2
             },
-            "role": {
-              "Élève": 2
-            },
             "style-de-combat": {
-              "Arts martiaux": 2
+              "Arts martiaux": 2,
+              "Vol": 2
             },
             "caractere": {
               "Colérique": 2,
@@ -6909,6 +6910,7 @@
               "Âgé",
               "Chauve",
               "Barbu",
+              "Moustachu",
               "Lunettes"
             ],
             "role": [
@@ -6936,6 +6938,7 @@
               "Âgé": 3,
               "Chauve": 2,
               "Barbu": 2,
+              "Moustachu": 2,
               "Lunettes": 2
             },
             "role": {
@@ -7007,7 +7010,8 @@
               "Tenue traditionnelle"
             ],
             "role": [
-              "Allié"
+              "Allié",
+              "Samouraï"
             ],
             "style-de-combat": [
               "Épée",
@@ -7025,6 +7029,9 @@
           "tagRarity": {
             "physique": {
               "Corpulent": 3
+            },
+            "role": {
+              "Samouraï": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -7241,8 +7248,7 @@
             "physique": [
               "Ailes",
               "Queue",
-              "Non-humain",
-              "Cyborg / Robot"
+              "Non-humain"
             ],
             "role": [
               "Antagoniste",
@@ -7251,6 +7257,7 @@
             "style-de-combat": [
               "Transformation",
               "Régénération",
+              "Vol",
               "Absorption d'énergie",
               "Clones",
               "Laser",
@@ -7270,9 +7277,8 @@
           "tagRarity": {
             "physique": {
               "Ailes": 3,
-              "Queue": 2,
-              "Non-humain": 2,
-              "Cyborg / Robot": 2
+              "Queue": 3,
+              "Non-humain": 2
             },
             "role": {
               "Antagoniste": 3
@@ -7280,10 +7286,11 @@
             "style-de-combat": {
               "Transformation": 2,
               "Régénération": 3,
+              "Vol": 2,
               "Absorption d'énergie": 3,
               "Clones": 2,
-              "Copie": 3,
-              "Laser": 2
+              "Laser": 2,
+              "Copie": 3
             },
             "caractere": {
               "Arrogant": 2,
@@ -7312,6 +7319,7 @@
             ],
             "style-de-combat": [
               "Régénération",
+              "Vol",
               "Absorption d'énergie",
               "Modification corporelle",
               "Métamorphose",
@@ -7334,8 +7342,12 @@
               "Démon": 2,
               "Peau colorée": 2
             },
+            "role": {
+              "Ennemi devenu allié": 2
+            },
             "style-de-combat": {
               "Régénération": 3,
+              "Vol": 2,
               "Absorption d'énergie": 3,
               "Modification corporelle": 2,
               "Métamorphose": 3,
@@ -7348,9 +7360,6 @@
             },
             "univers": {
               "Majin": 3
-            },
-            "role": {
-              "Ennemi devenu allié": 2
             }
           }
         },
@@ -7370,7 +7379,8 @@
             "style-de-combat": [
               "Magie",
               "Manipulation mentale",
-              "Télékinésie"
+              "Télékinésie",
+              "Vol"
             ],
             "caractere": [
               "Peureux",
@@ -7393,7 +7403,8 @@
             },
             "style-de-combat": {
               "Magie": 3,
-              "Manipulation mentale": 3
+              "Manipulation mentale": 3,
+              "Vol": 2
             },
             "caractere": {
               "Peureux": 2,
@@ -7423,6 +7434,7 @@
             ],
             "style-de-combat": [
               "Magie",
+              "Vol",
               "Pétrification"
             ],
             "caractere": [
@@ -7437,6 +7449,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Cornes": 2,
               "Démon": 3,
               "Cape": 2,
               "Peau colorée": 2
@@ -7447,6 +7460,7 @@
             },
             "style-de-combat": {
               "Magie": 2,
+              "Vol": 2,
               "Pétrification": 3
             },
             "caractere": {
@@ -7587,6 +7601,7 @@
               "Extraterrestre"
             ],
             "style-de-combat": [
+              "Vol",
               "Métamorphose",
               "Contrôle corporel"
             ],
@@ -7612,6 +7627,7 @@
               "Extraterrestre": 3
             },
             "style-de-combat": {
+              "Vol": 2,
               "Métamorphose": 2,
               "Contrôle corporel": 2
             },
@@ -7666,7 +7682,6 @@
               "Extraterrestre": 3
             },
             "style-de-combat": {
-              "Transformation": 2,
               "Vol": 2
             },
             "caractere": {
@@ -7692,6 +7707,7 @@
               "Allié"
             ],
             "style-de-combat": [
+              "Vol",
               "Explosions",
               "Laser",
               "Super-force"
@@ -7714,6 +7730,7 @@
               "Cheveux rouges": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Explosions": 2,
               "Super-force": 2
             },
@@ -7744,6 +7761,7 @@
               "Organisation"
             ],
             "style-de-combat": [
+              "Vol",
               "Absorption d'énergie"
             ],
             "caractere": [
@@ -7768,6 +7786,7 @@
               "Organisation": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Absorption d'énergie": 2
             },
             "caractere": {
@@ -7798,6 +7817,7 @@
             ],
             "style-de-combat": [
               "Transformation",
+              "Vol",
               "Super-force",
               "Durabilité"
             ],
@@ -7823,6 +7843,7 @@
             },
             "style-de-combat": {
               "Transformation": 2,
+              "Vol": 2,
               "Super-force": 3,
               "Durabilité": 2
             },
@@ -7855,6 +7876,7 @@
             ],
             "style-de-combat": [
               "Régénération",
+              "Vol",
               "Laser"
             ],
             "caractere": [
@@ -7880,7 +7902,8 @@
               "Fusion": 2
             },
             "style-de-combat": {
-              "Régénération": 3
+              "Régénération": 3,
+              "Vol": 2
             },
             "caractere": {
               "Arrogant": 3,
@@ -8009,6 +8032,7 @@
             "style-de-combat": [
               "Arme Tranchante",
               "Transformation",
+              "Vol",
               "Laser"
             ],
             "caractere": [
@@ -8035,6 +8059,7 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Transformation": 2,
+              "Vol": 2,
               "Laser": 2
             },
             "caractere": {
@@ -8067,6 +8092,7 @@
             ],
             "style-de-combat": [
               "Magie",
+              "Vol",
               "Absorption d'énergie",
               "Copie"
             ],
@@ -8092,6 +8118,7 @@
             },
             "style-de-combat": {
               "Magie": 2,
+              "Vol": 2,
               "Absorption d'énergie": 3,
               "Copie": 3
             },
@@ -8119,6 +8146,7 @@
             ],
             "style-de-combat": [
               "Transformation",
+              "Vol",
               "Super-force"
             ],
             "caractere": [
@@ -8143,6 +8171,7 @@
               "Extraterrestre": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Super-force": 3
             },
             "caractere": {
@@ -8271,6 +8300,8 @@
             "style-de-combat": [
               "Arme Tranchante",
               "Téléportation",
+              "Transformation",
+              "Vol",
               "Contrôle de l'espace"
             ],
             "caractere": [
@@ -8293,6 +8324,7 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Téléportation": 2,
+              "Vol": 2,
               "Contrôle de l'espace": 2
             },
             "caractere": {
@@ -8373,6 +8405,7 @@
             ],
             "style-de-combat": [
               "Transformation",
+              "Vol",
               "Poison"
             ],
             "caractere": [
@@ -8396,7 +8429,7 @@
               "Extraterrestre": 2
             },
             "style-de-combat": {
-              "Transformation": 2,
+              "Vol": 2,
               "Poison": 3
             },
             "caractere": {
@@ -8502,6 +8535,7 @@
           "tagRarity": {
             "physique": {
               "Bijoux / Piercings": 2,
+              "Queue": 2,
               "Animal anthropomorphe": 3
             },
             "role": {
@@ -8548,6 +8582,7 @@
             "caractere": [
               "Calme",
               "Gourmand",
+              "Excentrique",
               "Blagueur"
             ],
             "univers": [
@@ -8588,6 +8623,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/4850.jpg",
           "tags": {
             "physique": [
+              "Petit",
               "Lunettes",
               "Non-humain",
               "Peau colorée"
@@ -8596,6 +8632,9 @@
               "Maître / Mentor",
               "Dieu / Divinité"
             ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
             "caractere": [
               "Joyeux",
               "Excentrique",
@@ -8603,27 +8642,24 @@
             ],
             "univers": [
               "Univers 7"
-            ],
-            "style-de-combat": [
-              "Non combattant"
             ]
           },
           "tagRarity": {
             "physique": {
               "Lunettes": 2,
-              "Peau colorée": 2,
-              "Non-humain": 2
+              "Non-humain": 2,
+              "Peau colorée": 2
             },
             "role": {
               "Maître / Mentor": 3,
               "Dieu / Divinité": 2
             },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
             "caractere": {
               "Excentrique": 2,
               "Blagueur": 3
-            },
-            "style-de-combat": {
-              "Non combattant": 2
             }
           }
         },
@@ -8639,11 +8675,13 @@
             ],
             "role": [
               "Allié",
+              "Gardien",
               "Dieu / Divinité",
               "Extraterrestre"
             ],
             "style-de-combat": [
-              "Soin"
+              "Soin",
+              "Non combattant"
             ],
             "caractere": [
               "Timide",
@@ -8662,11 +8700,13 @@
               "Peau colorée": 2
             },
             "role": {
+              "Gardien": 2,
               "Dieu / Divinité": 2,
               "Extraterrestre": 2
             },
             "style-de-combat": {
-              "Soin": 3
+              "Soin": 3,
+              "Non combattant": 2
             },
             "caractere": {
               "Timide": 2,
@@ -8689,11 +8729,13 @@
               "Peau colorée"
             ],
             "role": [
+              "Gardien",
               "Dieu / Divinité",
               "Extraterrestre",
               "Fusion"
             ],
             "style-de-combat": [
+              "Arts martiaux",
               "Magie"
             ],
             "caractere": [
@@ -8714,9 +8756,11 @@
               "Peau colorée": 2
             },
             "role": {
+              "Gardien": 2,
               "Dieu / Divinité": 3
             },
             "style-de-combat": {
+              "Arts martiaux": 2,
               "Magie": 2
             },
             "caractere": {
@@ -8734,6 +8778,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/6106.jpg",
           "tags": {
             "physique": [
+              "Petit",
+              "Corpulent",
               "Non-humain",
               "Couvre-chef",
               "Peau colorée"
@@ -8756,9 +8802,9 @@
           },
           "tagRarity": {
             "physique": {
+              "Non-humain": 2,
               "Couvre-chef": 2,
-              "Peau colorée": 2,
-              "Non-humain": 2
+              "Peau colorée": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -8875,6 +8921,7 @@
           "tags": {
             "physique": [
               "Corpulent",
+              "Bijoux / Piercings",
               "Queue",
               "Animal anthropomorphe"
             ],
@@ -8889,6 +8936,7 @@
             "caractere": [
               "Colérique",
               "Égoïste",
+              "Paresseux",
               "Gourmand"
             ],
             "univers": [
@@ -8899,6 +8947,8 @@
           "tagRarity": {
             "physique": {
               "Corpulent": 2,
+              "Bijoux / Piercings": 2,
+              "Queue": 2,
               "Animal anthropomorphe": 3
             },
             "role": {
@@ -8912,6 +8962,7 @@
             "caractere": {
               "Colérique": 2,
               "Égoïste": 2,
+              "Paresseux": 2,
               "Gourmand": 3
             },
             "univers": {
@@ -8981,10 +9032,12 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Moustachu"
+              "Cheveux roux",
+              "Nez remarquable"
             ],
             "role": [
-              "Dieu / Divinité"
+              "Dieu / Divinité",
+              "Clown"
             ],
             "style-de-combat": [
               "Pouvoir divin"
@@ -9001,10 +9054,12 @@
           },
           "tagRarity": {
             "physique": {
-              "Moustachu": 3
+              "Cheveux roux": 2,
+              "Nez remarquable": 2
             },
             "role": {
-              "Dieu / Divinité": 2
+              "Dieu / Divinité": 2,
+              "Clown": 3
             },
             "style-de-combat": {
               "Pouvoir divin": 3
@@ -9081,6 +9136,7 @@
               "Garde du corps"
             ],
             "style-de-combat": [
+              "Téléportation",
               "Pouvoir divin"
             ],
             "caractere": [
@@ -9099,6 +9155,7 @@
               "Garde du corps": 3
             },
             "style-de-combat": {
+              "Téléportation": 2,
               "Pouvoir divin": 2
             },
             "caractere": {
@@ -9116,7 +9173,8 @@
             "physique": [
               "Musclé",
               "Cicatrice",
-              "Queue"
+              "Queue",
+              "Couvre-chef"
             ],
             "role": [
               "Soldat",
@@ -9221,6 +9279,7 @@
               "Mascotte"
             ],
             "style-de-combat": [
+              "Vol",
               "Métamorphose"
             ],
             "caractere": [
@@ -9240,6 +9299,7 @@
               "Mascotte": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Métamorphose": 3
             },
             "caractere": {
@@ -9263,6 +9323,7 @@
               "Ermite / Sage"
             ],
             "style-de-combat": [
+              "Arts martiaux",
               "Bâton",
               "Soin"
             ],
@@ -9284,6 +9345,7 @@
               "Ermite / Sage": 3
             },
             "style-de-combat": {
+              "Arts martiaux": 2,
               "Bâton": 2,
               "Soin": 2
             },
@@ -9461,6 +9523,7 @@
               "Extraterrestre"
             ],
             "style-de-combat": [
+              "Vol",
               "Super-force",
               "Super-vitesse",
               "Durabilité"
@@ -9486,6 +9549,7 @@
               "Antagoniste": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Super-force": 3,
               "Super-vitesse": 2,
               "Durabilité": 3
@@ -9515,6 +9579,7 @@
               "Extraterrestre"
             ],
             "style-de-combat": [
+              "Vol",
               "Contrôle du temps"
             ],
             "caractere": [
@@ -9536,6 +9601,7 @@
               "Extraterrestre": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Contrôle du temps": 3
             },
             "caractere": {
@@ -9583,7 +9649,7 @@
             },
             "style-de-combat": {
               "Arts martiaux": 2,
-              "Transformation": 3,
+              "Transformation": 2,
               "Vol": 2,
               "Laser": 2
             },
@@ -9719,6 +9785,7 @@
             ],
             "style-de-combat": [
               "Transformation",
+              "Vol",
               "Super-force"
             ],
             "caractere": [
@@ -9741,7 +9808,8 @@
               "Extraterrestre": 2
             },
             "style-de-combat": {
-              "Transformation": 3,
+              "Transformation": 2,
+              "Vol": 2,
               "Super-force": 2
             },
             "caractere": {
@@ -9823,11 +9891,13 @@
               "Non-humain"
             ],
             "role": [
+              "Leader",
               "Gardien",
               "Dieu / Divinité",
               "Extraterrestre"
             ],
             "style-de-combat": [
+              "Vol",
               "Pouvoir divin",
               "Durabilité"
             ],
@@ -9849,10 +9919,12 @@
               "Non-humain": 2
             },
             "role": {
+              "Leader": 2,
               "Dieu / Divinité": 2,
               "Extraterrestre": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Pouvoir divin": 3,
               "Durabilité": 2
             },
@@ -9872,7 +9944,8 @@
           "tags": {
             "physique": [
               "Cicatrice",
-              "Non-humain"
+              "Non-humain",
+              "Yeux spéciaux"
             ],
             "role": [
               "Antagoniste",
@@ -9880,7 +9953,9 @@
               "Extraterrestre"
             ],
             "style-de-combat": [
-              "Armes à feu"
+              "Armes à feu",
+              "Vol",
+              "Pouvoir oculaire"
             ],
             "caractere": [
               "Solitaire",
@@ -9893,14 +9968,17 @@
           },
           "tagRarity": {
             "physique": {
-              "Non-humain": 2
+              "Non-humain": 2,
+              "Yeux spéciaux": 2
             },
             "role": {
               "Sniper": 3,
               "Extraterrestre": 3
             },
             "style-de-combat": {
-              "Armes à feu": 3
+              "Armes à feu": 3,
+              "Vol": 2,
+              "Pouvoir oculaire": 2
             },
             "caractere": {
               "Vengeur": 3,
@@ -9966,6 +10044,7 @@
               "Extraterrestre"
             ],
             "style-de-combat": [
+              "Vol",
               "Super-vitesse"
             ],
             "caractere": [
@@ -9985,6 +10064,7 @@
               "Extraterrestre": 2
             },
             "style-de-combat": {
+              "Vol": 2,
               "Super-vitesse": 3
             },
             "caractere": {
