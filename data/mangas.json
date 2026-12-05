@@ -5665,7 +5665,8 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Barbu"
+              "Barbu",
+              "Cornes"
             ],
             "role": [
               "Antagoniste",
@@ -5689,7 +5690,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 3
+              "Grand": 3,
+              "Cornes": 3
             },
             "role": {
               "Héritier / Héritière": 2,
@@ -5963,13 +5965,18 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Barbu"
+              "Chauve",
+              "Barbu",
+              "Moustachu",
+              "Cornes"
             ],
             "role": [
+              "Leader",
               "Roi / Reine",
               "Parent"
             ],
             "style-de-combat": [
+              "Épée",
               "Super-force"
             ],
             "caractere": [
@@ -5984,11 +5991,18 @@
           "tagRarity": {
             "physique": {
               "Grand": 3,
-              "Barbu": 2
+              "Chauve": 2,
+              "Barbu": 2,
+              "Moustachu": 2,
+              "Cornes": 3
             },
             "role": {
+              "Leader": 3,
               "Roi / Reine": 2,
               "Parent": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
             },
             "caractere": {
               "Altruiste": 2,
