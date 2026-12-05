@@ -546,8 +546,8 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Frère / Soeur** : le perso a un frère ou une sœur.
   - ⭐ : le perso est connu pour avoir un frère ou une sœur, sans que ce soit important pour l'histoire.
   - ⭐⭐ : le perso ou sa fratrie sont importants pour l'histoire.
-  - ⭐⭐⭐ : le perso est un protagoniste qui a un frère ou une sœur, ou le frère ou la sœur du
-    protagoniste, du deutéragoniste ou du tritagoniste (ex. Itachi, Illumi).
+  - ⭐⭐⭐ : le perso est le frère ou la sœur du protagoniste, du deutéragoniste ou du tritagoniste
+    (ex. Ace, Itachi, Illumi). Le protagoniste et le deutéragoniste eux-mêmes n'ont pas ⭐⭐⭐.
   - Cas particuliers : si deux membres d'une même fratrie ne peuvent pas tomber ensemble dans Undercover,
     leur donner ⭐⭐⭐ (ex. Champa et Beerus).
 - **Sniper** : le perso est un tireur d'élite.

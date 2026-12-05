@@ -407,7 +407,7 @@
               "Leader": 2,
               "Élève": 2,
               "Dieu / Divinité": 2,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Combat à mains nues": 2,
@@ -6526,7 +6526,7 @@
               "Maître / Mentor": 2,
               "Élève": 2,
               "Parent": 3,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Arts martiaux": 2,
@@ -15241,7 +15241,7 @@
             "role": {
               "Protagoniste": 3,
               "Élève": 2,
-              "Frère / Soeur": 3
+              "Frère / Soeur": 2
             },
             "style-de-combat": {
               "Épée": 3,
