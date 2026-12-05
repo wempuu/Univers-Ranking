@@ -691,7 +691,8 @@
             ],
             "univers": [
               "Pirate",
-              "Équipage du Chapeau de paille"
+              "Équipage du Chapeau de paille",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -720,7 +721,8 @@
             },
             "univers": {
               "Pirate": 2,
-              "Équipage du Chapeau de paille": 3
+              "Équipage du Chapeau de paille": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -3672,7 +3674,8 @@
               "Froid"
             ],
             "univers": [
-              "Dragon céleste"
+              "Dragon céleste",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -3698,7 +3701,8 @@
               "Froid": 2
             },
             "univers": {
-              "Dragon céleste": 2
+              "Dragon céleste": 2,
+              "Haki des rois": 2
             }
           }
         },
@@ -3734,7 +3738,8 @@
             ],
             "univers": [
               "Dragon céleste",
-              "Gorosei"
+              "Gorosei",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -3763,7 +3768,8 @@
             },
             "univers": {
               "Dragon céleste": 2,
-              "Gorosei": 3
+              "Gorosei": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -3797,7 +3803,8 @@
             ],
             "univers": [
               "Dragon céleste",
-              "Gorosei"
+              "Gorosei",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -3822,7 +3829,8 @@
             },
             "univers": {
               "Dragon céleste": 2,
-              "Gorosei": 3
+              "Gorosei": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -3857,7 +3865,8 @@
             ],
             "univers": [
               "Dragon céleste",
-              "Gorosei"
+              "Gorosei",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -3883,7 +3892,8 @@
             },
             "univers": {
               "Dragon céleste": 2,
-              "Gorosei": 3
+              "Gorosei": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -3919,7 +3929,8 @@
             ],
             "univers": [
               "Dragon céleste",
-              "Gorosei"
+              "Gorosei",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -3946,7 +3957,8 @@
             },
             "univers": {
               "Dragon céleste": 2,
-              "Gorosei": 3
+              "Gorosei": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -3980,7 +3992,8 @@
             ],
             "univers": [
               "Dragon céleste",
-              "Gorosei"
+              "Gorosei",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -4007,7 +4020,8 @@
             },
             "univers": {
               "Dragon céleste": 2,
-              "Gorosei": 3
+              "Gorosei": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -4603,7 +4617,8 @@
             ],
             "univers": [
               "Zoan mythique",
-              "Marine"
+              "Marine",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -4626,7 +4641,8 @@
             },
             "univers": {
               "Zoan mythique": 2,
-              "Marine": 3
+              "Marine": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -4661,7 +4677,8 @@
             ],
             "univers": [
               "Volonté du D.",
-              "Marine"
+              "Marine",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -4686,7 +4703,8 @@
             },
             "univers": {
               "Volonté du D.": 2,
-              "Marine": 3
+              "Marine": 3,
+              "Haki des rois": 2
             }
           }
         },
@@ -5984,7 +6002,8 @@
               "Protecteur"
             ],
             "univers": [
-              "Géant"
+              "Géant",
+              "Haki des rois"
             ]
           },
           "tagRarity": {
@@ -6009,7 +6028,8 @@
               "Protecteur": 2
             },
             "univers": {
-              "Géant": 3
+              "Géant": 3,
+              "Haki des rois": 2
             }
           }
         }
