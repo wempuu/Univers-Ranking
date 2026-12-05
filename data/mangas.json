@@ -5954,6 +5954,51 @@
               "Baroque Works": 3
             }
           }
+        },
+        {
+          "name": "Harald",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b368366-0j6HIBfyAT0k.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cheveux longs",
+              "Barbu"
+            ],
+            "role": [
+              "Roi / Reine",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Super-force"
+            ],
+            "caractere": [
+              "Altruiste",
+              "Mystérieux",
+              "Protecteur"
+            ],
+            "univers": [
+              "Géant"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 3,
+              "Barbu": 2
+            },
+            "role": {
+              "Roi / Reine": 2,
+              "Parent": 2
+            },
+            "caractere": {
+              "Altruiste": 2,
+              "Mystérieux": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Géant": 3
+            }
+          }
         }
       ]
     },
