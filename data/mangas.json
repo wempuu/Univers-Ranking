@@ -12243,7 +12243,7 @@
               "Criminel": 2,
               "Traître": 3,
               "Ennemi devenu allié": 2,
-              "Frère / Soeur": 2,
+              "Frère / Soeur": 3,
               "Organisation": 3,
               "Ninja": 2
             },
@@ -15791,9 +15791,9 @@
             },
             "role": {
               "Leader": 2,
-              "Frère / Soeur": 2,
-              "Noble": 3,
-              "Ennemi devenu allié": 2
+              "Ennemi devenu allié": 2,
+              "Frère / Soeur": 3,
+              "Noble": 3
             },
             "style-de-combat": {
               "Épée": 3,
@@ -18794,7 +18794,7 @@
               "Antagoniste": 2,
               "Assassin": 2,
               "Criminel": 2,
-              "Frère / Soeur": 2,
+              "Frère / Soeur": 3,
               "Organisation": 2
             },
             "style-de-combat": {
@@ -18954,7 +18954,7 @@
             },
             "role": {
               "Prisonnier": 2,
-              "Frère / Soeur": 2
+              "Frère / Soeur": 3
             },
             "style-de-combat": {
               "Magie": 3
@@ -19002,7 +19002,7 @@
             "role": {
               "Assassin": 2,
               "Scientifique": 2,
-              "Frère / Soeur": 2
+              "Frère / Soeur": 3
             },
             "style-de-combat": {
               "Armes à feu": 2
@@ -19056,9 +19056,9 @@
             },
             "role": {
               "Assassin": 2,
-              "Frère / Soeur": 2,
-              "Organisation": 3,
-              "Criminel": 2
+              "Criminel": 2,
+              "Frère / Soeur": 3,
+              "Organisation": 3
             },
             "style-de-combat": {
               "Contrôle du vent": 2
