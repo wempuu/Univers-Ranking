@@ -12699,7 +12699,11 @@
           "group": "villages",
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65135-JTxvGf0rj4a8.png",
           "tags": {
-            "physique": [],
+            "physique": [
+              "Cheveux blonds",
+              "Barbu",
+              "Moustachu"
+            ],
             "role": [
               "Antagoniste",
               "Rival",
@@ -12737,6 +12741,10 @@
             },
             "univers": {
               "Kage": 3
+            },
+            "physique": {
+              "Moustachu": 2,
+              "Cheveux blonds": 2
             }
           }
         },
@@ -13046,7 +13054,7 @@
             "style-de-combat": {
               "Épée": 2,
               "Contrôle de la foudre": 2,
-              "Laser": 3
+              "Laser": 2
             },
             "caractere": {
               "Calme": 2,
@@ -13701,14 +13709,14 @@
             "physique": {
               "Femme": 2,
               "Cheveux verts": 3,
-              "Peau mate": 2
+              "Peau mate": 2,
+              "Ailes": 2
             },
             "role": {
               "Ninja": 2
             },
             "style-de-combat": {
-              "Transformation": 3,
-              "Vol": 2
+              "Transformation": 3
             },
             "caractere": {
               "Joyeux": 2,
@@ -14406,7 +14414,8 @@
               "Provocateur": 2
             },
             "physique": {
-              "Peau mate": 2
+              "Peau mate": 2,
+              "Yeux spéciaux": 2
             }
           }
         },
