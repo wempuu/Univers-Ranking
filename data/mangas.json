@@ -17684,6 +17684,7 @@
             "physique": [
               "Âgé",
               "Chauve",
+              "Cheveux gris / blancs",
               "Barbu",
               "Moustachu",
               "Tenue traditionnelle"
@@ -17753,6 +17754,7 @@
             ],
             "style-de-combat": [
               "Combat à mains nues",
+              "Arts martiaux",
               "Transformation",
               "Super-force"
             ],
@@ -17777,6 +17779,7 @@
             },
             "style-de-combat": {
               "Combat à mains nues": 2,
+              "Arts martiaux": 2,
               "Transformation": 2,
               "Super-force": 2
             },
@@ -17810,7 +17813,8 @@
               "Altruiste"
             ],
             "univers": [
-              "Hunter"
+              "Hunter",
+              "Nen : Renforcement"
             ]
           },
           "tagRarity": {
@@ -17826,6 +17830,9 @@
             "caractere": {
               "Sérieux": 2,
               "Calme": 2
+            },
+            "univers": {
+              "Nen : Renforcement": 3
             }
           }
         },
@@ -17848,6 +17855,9 @@
               "Timide",
               "Naïf",
               "Travailleur"
+            ],
+            "univers": [
+              "Nen : Manipulation"
             ]
           },
           "tagRarity": {
@@ -17862,6 +17872,9 @@
             },
             "caractere": {
               "Travailleur": 3
+            },
+            "univers": {
+              "Nen : Manipulation": 3
             }
           }
         },
@@ -17871,7 +17884,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
           "tags": {
             "physique": [
-              "Musclé"
+              "Musclé",
+              "Cheveux verts"
             ],
             "role": [
               "Ennemi devenu allié"
@@ -17887,10 +17901,13 @@
             ],
             "univers": [
               "Hunter",
-              "Nen : Émission"
+              "Nen : Matérialisation"
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Cheveux verts": 2
+            },
             "role": {
               "Ennemi devenu allié": 2
             },
@@ -17904,7 +17921,7 @@
             },
             "univers": {
               "Hunter": 2,
-              "Nen : Émission": 3
+              "Nen : Matérialisation": 3
             }
           }
         },
@@ -17916,6 +17933,7 @@
             "physique": [
               "Grand",
               "Musclé",
+              "Cheveux gris / blancs",
               "Lunettes",
               "Fumeur"
             ],
@@ -17941,6 +17959,7 @@
             "physique": {
               "Grand": 2,
               "Musclé": 2,
+              "Cheveux gris / blancs": 2,
               "Fumeur": 3
             },
             "role": {
@@ -17985,6 +18004,7 @@
             ],
             "univers": [
               "Hunter",
+              "Fourmi-chimère",
               "Nen : Matérialisation"
             ]
           },
@@ -18033,7 +18053,7 @@
             ],
             "univers": [
               "Hunter",
-              "Nen : Matérialisation"
+              "Nen : Émission"
             ]
           },
           "tagRarity": {
@@ -18051,7 +18071,7 @@
             },
             "univers": {
               "Hunter": 2,
-              "Nen : Matérialisation": 3
+              "Nen : Émission": 3
             }
           }
         },
@@ -18089,7 +18109,7 @@
               "Lunettes": 2
             },
             "role": {
-              "Leader": 2,
+              "Leader": 3,
               "Médecin": 2
             },
             "style-de-combat": {
@@ -18173,6 +18193,7 @@
               "Frère / Soeur"
             ],
             "style-de-combat": [
+              "Combat à mains nues",
               "Arme Tranchante",
               "Contrôle de la foudre",
               "Super-vitesse"
@@ -18201,6 +18222,7 @@
               "Frère / Soeur": 3
             },
             "style-de-combat": {
+              "Combat à mains nues": 2,
               "Arme Tranchante": 2,
               "Contrôle de la foudre": 3,
               "Super-vitesse": 3
@@ -18225,13 +18247,16 @@
           "tags": {
             "physique": [
               "Cheveux longs",
+              "Tatoué",
               "Bijoux / Piercings",
               "Yeux spéciaux"
             ],
             "role": [
               "Antagoniste",
               "Assassin",
-              "Frère / Soeur"
+              "Criminel",
+              "Frère / Soeur",
+              "Organisation"
             ],
             "style-de-combat": [
               "Manipulation mentale",
@@ -18246,18 +18271,22 @@
             ],
             "univers": [
               "Hunter",
+              "Brigade Fantôme",
               "Zoldyck",
               "Nen : Manipulation"
             ]
           },
           "tagRarity": {
             "physique": {
-              "Cheveux longs": 3
+              "Cheveux longs": 3,
+              "Tatoué": 2
             },
             "role": {
               "Antagoniste": 2,
               "Assassin": 2,
-              "Frère / Soeur": 2
+              "Criminel": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 2
             },
             "style-de-combat": {
               "Manipulation mentale": 3,
@@ -18271,6 +18300,7 @@
               "Calme": 2
             },
             "univers": {
+              "Brigade Fantôme": 2,
               "Zoldyck": 3,
               "Nen : Manipulation": 3
             }
@@ -18293,6 +18323,7 @@
               "Parent"
             ],
             "style-de-combat": [
+              "Combat à mains nues",
               "Laser"
             ],
             "caractere": [
@@ -18307,7 +18338,6 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
               "Cheveux longs": 2,
               "Cheveux gris / blancs": 2
             },
@@ -18315,6 +18345,9 @@
               "Leader": 2,
               "Assassin": 2,
               "Parent": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2
             },
             "caractere": {
               "Sérieux": 2,
@@ -18352,7 +18385,7 @@
             ],
             "univers": [
               "Zoldyck",
-              "Nen : Transformation"
+              "Nen : Émission"
             ]
           },
           "tagRarity": {
@@ -18372,7 +18405,7 @@
             },
             "univers": {
               "Zoldyck": 3,
-              "Nen : Transformation": 3
+              "Nen : Émission": 3
             }
           }
         },
@@ -18384,7 +18417,8 @@
             "physique": [
               "Femme",
               "Enfant",
-              "Yeux spéciaux"
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Prisonnier",
@@ -18399,10 +18433,15 @@
               "Loyal"
             ],
             "univers": [
-              "Zoldyck"
+              "Zoldyck",
+              "Nen : Spécialisation"
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Yeux spéciaux": 2,
+              "Tenue traditionnelle": 2
+            },
             "role": {
               "Prisonnier": 2,
               "Frère / Soeur": 2
@@ -18415,10 +18454,8 @@
               "Naïf": 2
             },
             "univers": {
-              "Zoldyck": 3
-            },
-            "physique": {
-              "Yeux spéciaux": 2
+              "Zoldyck": 3,
+              "Nen : Spécialisation": 3
             }
           }
         },
@@ -18432,6 +18469,7 @@
             ],
             "role": [
               "Assassin",
+              "Scientifique",
               "Frère / Soeur"
             ],
             "style-de-combat": [
@@ -18443,7 +18481,8 @@
               "Gourmand"
             ],
             "univers": [
-              "Zoldyck"
+              "Zoldyck",
+              "Nen : Manipulation"
             ]
           },
           "tagRarity": {
@@ -18452,6 +18491,7 @@
             },
             "role": {
               "Assassin": 2,
+              "Scientifique": 2,
               "Frère / Soeur": 2
             },
             "style-de-combat": {
@@ -18463,7 +18503,8 @@
               "Gourmand": 2
             },
             "univers": {
-              "Zoldyck": 3
+              "Zoldyck": 3,
+              "Nen : Manipulation": 3
             }
           }
         },
@@ -18474,6 +18515,7 @@
           "tags": {
             "physique": [
               "Enfant",
+              "Tatoué",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -18491,6 +18533,7 @@
               "Froid"
             ],
             "univers": [
+              "Brigade Fantôme",
               "Zoldyck",
               "Nen : Manipulation"
             ]
@@ -18498,6 +18541,7 @@
           "tagRarity": {
             "physique": {
               "Enfant": 2,
+              "Tatoué": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
@@ -18514,6 +18558,7 @@
               "Froid": 2
             },
             "univers": {
+              "Brigade Fantôme": 3,
               "Zoldyck": 3,
               "Nen : Manipulation": 3
             }
@@ -18525,11 +18570,15 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
           "tags": {
             "physique": [
+              "Barbu",
               "Lunettes",
               "Costume"
             ],
             "role": [
               "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Projectiles"
             ],
             "caractere": [
               "Sérieux",
@@ -18538,10 +18587,7 @@
             ],
             "univers": [
               "Zoldyck",
-              "Nen : Émission"
-            ],
-            "style-de-combat": [
-              "Projectiles"
+              "Nen : Renforcement"
             ]
           },
           "tagRarity": {
@@ -18552,15 +18598,15 @@
             "role": {
               "Garde du corps": 3
             },
+            "style-de-combat": {
+              "Projectiles": 2
+            },
             "caractere": {
               "Sérieux": 2,
               "Loyal": 3
             },
-            "style-de-combat": {
-              "Projectiles": 2
-            },
             "univers": {
-              "Nen : Émission": 3
+              "Nen : Renforcement": 3
             }
           }
         },
@@ -18845,6 +18891,7 @@
             "physique": [
               "Grand",
               "Musclé",
+              "Cheveux gris / blancs",
               "Tatoué"
             ],
             "role": [
@@ -18871,6 +18918,7 @@
             "physique": {
               "Grand": 2,
               "Musclé": 3,
+              "Cheveux gris / blancs": 2,
               "Tatoué": 2
             },
             "role": {
@@ -18901,7 +18949,8 @@
             "physique": [
               "Femme",
               "Cheveux roses",
-              "Tatoué"
+              "Tatoué",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Antagoniste",
@@ -19004,6 +19053,7 @@
           "tags": {
             "physique": [
               "Femme",
+              "Cheveux blonds",
               "Tatoué",
               "Costume"
             ],
@@ -19029,6 +19079,7 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
+              "Cheveux blonds": 2,
               "Tatoué": 2,
               "Costume": 2
             },
@@ -19057,6 +19108,7 @@
           "tags": {
             "physique": [
               "Grand",
+              "Cheveux violets",
               "Cicatrice",
               "Tatoué"
             ],
@@ -19064,6 +19116,9 @@
               "Antagoniste",
               "Criminel",
               "Organisation"
+            ],
+            "style-de-combat": [
+              "Projectiles"
             ],
             "caractere": [
               "Sérieux",
@@ -19073,20 +19128,20 @@
             "univers": [
               "Brigade Fantôme",
               "Nen : Émission"
-            ],
-            "style-de-combat": [
-              "Projectiles"
             ]
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
+              "Cheveux violets": 2,
               "Cicatrice": 2,
               "Tatoué": 2
             },
             "role": {
               "Criminel": 2,
               "Organisation": 3
+            },
+            "style-de-combat": {
+              "Projectiles": 2
             },
             "caractere": {
               "Calme": 2,
@@ -19095,9 +19150,6 @@
             "univers": {
               "Brigade Fantôme": 3,
               "Nen : Émission": 3
-            },
-            "style-de-combat": {
-              "Projectiles": 2
             }
           }
         },
@@ -19178,12 +19230,12 @@
             ],
             "univers": [
               "Fourmi-chimère",
-              "Nen : Spécialisation"
+              "Nen : Émission"
             ]
           },
           "tagRarity": {
             "physique": {
-              "Queue": 2,
+              "Queue": 3,
               "Non-humain": 2,
               "Peau colorée": 2
             },
@@ -19203,7 +19255,7 @@
             },
             "univers": {
               "Fourmi-chimère": 3,
-              "Nen : Spécialisation": 3
+              "Nen : Émission": 3
             }
           }
         },
@@ -19271,7 +19323,8 @@
             "physique": [
               "Cheveux blonds",
               "Ailes",
-              "Non-humain"
+              "Non-humain",
+              "Peau colorée"
             ],
             "role": [
               "Antagoniste",
@@ -19279,6 +19332,7 @@
             ],
             "style-de-combat": [
               "Manipulation mentale",
+              "Vol",
               "Clones"
             ],
             "caractere": [
@@ -19294,15 +19348,17 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux blonds": 2,
               "Ailes": 3,
               "Non-humain": 2,
-              "Cheveux blonds": 2
+              "Peau colorée": 2
             },
             "role": {
               "Garde du corps": 2
             },
             "style-de-combat": {
               "Manipulation mentale": 2,
+              "Vol": 2,
               "Clones": 2
             },
             "caractere": {
@@ -19325,7 +19381,8 @@
             "physique": [
               "Grand",
               "Musclé",
-              "Non-humain"
+              "Non-humain",
+              "Peau colorée"
             ],
             "role": [
               "Antagoniste",
@@ -19349,8 +19406,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
+              "Musclé": 2,
               "Non-humain": 2,
-              "Musclé": 2
+              "Peau colorée": 2
             },
             "role": {
               "Garde du corps": 2
@@ -19382,13 +19440,16 @@
             "role": [
               "Allié"
             ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
             "caractere": [
               "Timide",
               "Naïf",
               "Altruiste"
             ],
-            "style-de-combat": [
-              "Non combattant"
+            "univers": [
+              "Nen : Renforcement"
             ]
           },
           "tagRarity": {
@@ -19396,13 +19457,16 @@
               "Femme": 2,
               "Aveugle": 3
             },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
             "caractere": {
               "Naïf": 2,
               "Altruiste": 2,
               "Timide": 3
             },
-            "style-de-combat": {
-              "Non combattant": 2
+            "univers": {
+              "Nen : Renforcement": 3
             }
           }
         },
@@ -19483,6 +19547,9 @@
             "role": {
               "Ennemi devenu allié": 2
             },
+            "style-de-combat": {
+              "Vol": 2
+            },
             "caractere": {
               "Loyal": 2,
               "Protecteur": 2
@@ -19513,7 +19580,7 @@
             ],
             "univers": [
               "Fourmi-chimère",
-              "Nen : Manipulation"
+              "Nen : Renforcement"
             ]
           },
           "tagRarity": {
@@ -19532,7 +19599,7 @@
             },
             "univers": {
               "Fourmi-chimère": 3,
-              "Nen : Manipulation": 3
+              "Nen : Renforcement": 3
             }
           }
         },
@@ -19580,6 +19647,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/33300.jpg",
           "tags": {
             "physique": [
+              "Lunettes",
               "Cicatrice"
             ],
             "role": [
@@ -19601,6 +19669,9 @@
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Lunettes": 2
+            },
             "role": {
               "Antagoniste": 2,
               "Leader": 2,
@@ -19680,7 +19751,8 @@
             ],
             "univers": [
               "Hunter",
-              "Nen : Matérialisation"
+              "Fourmi-chimère",
+              "Nen : Renforcement"
             ]
           },
           "tagRarity": {
@@ -19697,7 +19769,8 @@
               "Romantique": 2
             },
             "univers": {
-              "Nen : Matérialisation": 3
+              "Fourmi-chimère": 2,
+              "Nen : Renforcement": 3
             }
           }
         },
@@ -19797,7 +19870,8 @@
           "tags": {
             "physique": [
               "Femme",
-              "Petit"
+              "Petit",
+              "Cheveux gris / blancs"
             ],
             "role": [
               "Allié",
@@ -19811,11 +19885,15 @@
               "Calme",
               "Courageux",
               "Altruiste"
+            ],
+            "univers": [
+              "Nen : Émission"
             ]
           },
           "tagRarity": {
             "physique": {
-              "Petit": 2
+              "Petit": 2,
+              "Cheveux gris / blancs": 2
             },
             "role": {
               "Musicien": 3
@@ -19827,6 +19905,9 @@
             "caractere": {
               "Calme": 2,
               "Altruiste": 2
+            },
+            "univers": {
+              "Nen : Émission": 3
             }
           }
         },
@@ -19853,7 +19934,7 @@
             ],
             "univers": [
               "Hunter",
-              "Nen : Matérialisation"
+              "Nen : Transformation"
             ]
           },
           "tagRarity": {
@@ -19874,7 +19955,7 @@
             },
             "univers": {
               "Hunter": 2,
-              "Nen : Matérialisation": 3
+              "Nen : Transformation": 3
             }
           }
         },
@@ -19885,12 +19966,14 @@
           "tags": {
             "physique": [
               "Cheveux longs",
+              "Cheveux gris / blancs",
               "Tenue traditionnelle"
             ],
             "role": [
               "Rival"
             ],
             "style-de-combat": [
+              "Combat à mains nues",
               "Arts martiaux",
               "Clones"
             ],
@@ -19904,7 +19987,11 @@
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2
+            },
             "style-de-combat": {
+              "Combat à mains nues": 2,
               "Arts martiaux": 2,
               "Clones": 3
             },
