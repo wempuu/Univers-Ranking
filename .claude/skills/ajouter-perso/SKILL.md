@@ -84,8 +84,24 @@ Puis :
    - si tu ne peux pas la télécharger, demande le fichier à l'utilisateur. Range-le au format AniList :
      portrait 2:3 en 460×690, tête vers le haut, dans `images/persos/<manga>/<slug>.jpg`, sans
      `imageSource`.
-4. **La fiche wiki** : avant de tagger, lis la page du perso sur le wiki fandom de la série. Ta mémoire
-   est souvent incomplète ou fausse sur les chapitres récents : le wiki fait foi pour les faits.
+4. **Les tags, premier jet de mémoire** : choisis d'abord les tags avec ce que tu sais du perso, sans
+   rien lire, d'après le guide, avec les noms exacts, accents compris, des listes de `data/mangas.json` :
+   - catégories `physique`, `role`, `style-de-combat`, `caractere`, `univers` ;
+   - au moins 3 tags Physique, 1 Rôle, 3 Caractère, et au moins un tag ⭐⭐⭐ hors Univers ;
+   - 10 tags maximum par catégorie, et environ 5 tags ⭐⭐⭐ hors Univers ;
+   - les cheveux noirs ou bruns n'ont pas de tag ;
+   - un seul Protagoniste par manga ;
+   - respecte les règles INTERDIT, MAX, MIN et UNIQUEMENT ;
+   - les traits partagés par un groupe se taguent comme chez les membres déjà présents. Regarde un perso
+     comparable avec `verifier.ps1 -Fiche "<nom>"`. Exemple : un Kage a Leader ⭐⭐⭐ et Kage ⭐⭐⭐ ;
+   - aucun nouveau tag hors Univers sans l'accord de l'utilisateur. S'il manque un tag pour un trait
+     important, signale-le ;
+   - si une règle paraît impossible à respecter pour un perso, dis-le au lieu de forcer.
+   Écris ce premier jet dans le fichier d'ajouts (étape 5), et note à part les faits dont tu n'es pas
+   sûr.
+5. **Rectifier avec la fiche wiki** : lis ensuite la page du perso sur le wiki fandom de la série, et
+   corrige le premier jet. Ta mémoire est souvent incomplète ou fausse sur les chapitres récents : le
+   wiki fait foi pour les faits.
    - Wikis : One Piece `https://onepiece.fandom.com/wiki/<Nom>`, Dragon Ball `dragonball.fandom.com`,
      Naruto `naruto.fandom.com`, Bleach `bleach.fandom.com`, Hunter x Hunter `hunterxhunter.fandom.com`.
      Le nom de page est le nom anglais, espaces remplacés par `_` (ex. `Scopper_Gaban`). Pour un nouveau
@@ -109,21 +125,15 @@ Puis :
      titres, métier, rangs, famille, ennemi ou allié du héros, emprisonnement), **Caractère**.
    - Enregistre ces résumés dans un fichier de ton scratchpad, un bloc par perso avec l'URL lue :
      `wiki-<manga>.md`. Le relecteur le lira aussi : il n'a pas le navigateur.
-   - Si le wiki contredit ta mémoire, suis le wiki. Si le wiki ne dit rien d'un trait, ne l'invente pas.
-   - Si aucune page n'est lisible, tague de mémoire et dis-le à l'utilisateur.
-5. **Les tags** : choisis-les uniquement d'après le guide et la fiche wiki, avec les noms exacts, accents
-   compris, des listes de `data/mangas.json` :
-   - catégories `physique`, `role`, `style-de-combat`, `caractere`, `univers` ;
-   - au moins 3 tags Physique, 1 Rôle, 3 Caractère, et au moins un tag ⭐⭐⭐ hors Univers ;
-   - 10 tags maximum par catégorie, et environ 5 tags ⭐⭐⭐ hors Univers ;
-   - les cheveux noirs ou bruns n'ont pas de tag ;
-   - un seul Protagoniste par manga ;
-   - respecte les règles INTERDIT, MAX, MIN et UNIQUEMENT ;
-   - les traits partagés par un groupe se taguent comme chez les membres déjà présents. Regarde un perso
-     comparable avec `verifier.ps1 -Fiche "<nom>"`. Exemple : un Kage a Leader ⭐⭐⭐ et Kage ⭐⭐⭐ ;
-   - aucun nouveau tag hors Univers sans l'accord de l'utilisateur. S'il manque un tag pour un trait
-     important, signale-le ;
-   - si une règle paraît impossible à respecter pour un perso, dis-le au lieu de forcer.
+   - Compare le premier jet au résumé, tag par tag, et corrige le fichier d'ajouts :
+     - un tag que le wiki contredit : retire-le ou change sa rareté ;
+     - un trait que le wiki montre et qui a un tag dans les listes : ajoute-le, selon le guide ;
+     - un fait dont tu doutais : confirme-le ou retire-le ;
+     - un trait sur lequel le wiki ne dit rien : garde le choix du premier jet s'il est sûr, sinon
+       retire-le.
+   - Note chaque correction (« mémoire → wiki », avec la raison) : tu les montreras à l'utilisateur à
+     l'étape 7.
+   - Si aucune page n'est lisible, garde le premier jet et dis-le à l'utilisateur.
 
 ## 5. Écrire
 
@@ -158,7 +168,7 @@ univers|Pilier
    les persos ajoutés, en lui donnant :
    - leurs noms exacts et leur manga ;
    - le chemin de `data/mangas.json` si tu travailles dans un worktree ;
-   - le chemin du fichier `wiki-<manga>.md` de l'étape 4.4.
+   - le chemin du fichier `wiki-<manga>.md` de l'étape 4.5.
    Au-delà d'une vingtaine de persos, lance plusieurs relecteurs en parallèle, un par groupe ou par tranche
    d'une quinzaine.
    - Applique toi-même ses remarques de certitude **haute** quand elles corrigent clairement une erreur
@@ -171,6 +181,7 @@ univers|Pilier
 
 1. **Montre à l'utilisateur** :
    - les persos ajoutés, par groupe, avec leurs tags ⭐⭐⭐ ;
+   - ce que la lecture du wiki a changé dans ton premier jet (« mémoire → wiki »), en tableau ;
    - ce que le relecteur a corrigé, et ses remarques restantes en tableau, pour que l'utilisateur
      tranche ;
    - les cas douteux et ce qui manque (tags Physique, jamais tirés) ;
