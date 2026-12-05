@@ -14980,6 +14980,7 @@
               "Grand",
               "Musclé",
               "Cheveux longs",
+              "Tatoué",
               "Peau mate"
             ],
             "role": [
@@ -15003,9 +15004,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
               "Musclé": 2,
-              "Peau mate": 2
+              "Peau mate": 3
             },
             "role": {
               "Allié": 2
@@ -15031,7 +15031,8 @@
             "physique": [
               "Cheveux blonds",
               "Barbu",
-              "Couvre-chef"
+              "Couvre-chef",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -15060,8 +15061,9 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux blonds": 2,
               "Couvre-chef": 3,
-              "Cheveux blonds": 2
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Maître / Mentor": 3,
@@ -15150,6 +15152,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2553-tDUlab4F0lFJ.png",
           "tags": {
             "physique": [
+              "Musclé",
               "Barbu",
               "Tenue traditionnelle"
             ],
@@ -15174,7 +15177,6 @@
           },
           "tagRarity": {
             "physique": {
-              "Barbu": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
@@ -15251,6 +15253,7 @@
           "tags": {
             "physique": [
               "Petit",
+              "Queue",
               "Animal anthropomorphe"
             ],
             "role": [
@@ -15353,9 +15356,11 @@
           "tags": {
             "physique": [
               "Grand",
+              "Musclé",
               "Cicatrice",
               "Borgne",
-              "Bijoux / Piercings"
+              "Bijoux / Piercings",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -15381,10 +15386,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
               "Cicatrice": 3,
               "Borgne": 2,
-              "Bijoux / Piercings": 2
+              "Bijoux / Piercings": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Rival": 2,
@@ -15471,7 +15476,9 @@
               "Âgé",
               "Chauve",
               "Barbu",
-              "Cicatrice"
+              "Moustachu",
+              "Cicatrice",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Leader",
@@ -15498,7 +15505,9 @@
               "Âgé": 3,
               "Chauve": 2,
               "Barbu": 3,
-              "Cicatrice": 2
+              "Moustachu": 2,
+              "Cicatrice": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Leader": 3,
@@ -15527,9 +15536,11 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1088-6oO10CmxZ1lP.jpg",
           "tags": {
             "physique": [
+              "Grand",
               "Cheveux longs",
               "Barbu",
-              "Couvre-chef"
+              "Couvre-chef",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -15554,8 +15565,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Barbu": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Leader": 3
@@ -15585,6 +15596,7 @@
             "physique": [
               "Cheveux longs",
               "Cheveux gris / blancs",
+              "Tenue traditionnelle",
               "Malade"
             ],
             "role": [
@@ -15611,6 +15623,7 @@
             "physique": {
               "Cheveux longs": 2,
               "Cheveux gris / blancs": 2,
+              "Tenue traditionnelle": 2,
               "Malade": 2
             },
             "role": {
@@ -15640,6 +15653,7 @@
             "physique": [
               "Cheveux bleus",
               "Cyborg / Robot",
+              "Tenue traditionnelle",
               "Maquillage"
             ],
             "role": [
@@ -15650,6 +15664,7 @@
             "style-de-combat": [
               "Katana",
               "Poison",
+              "Modification corporelle",
               "Arme perçante"
             ],
             "caractere": [
@@ -15664,9 +15679,10 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux bleus": 2,
               "Cyborg / Robot": 2,
-              "Maquillage": 3,
-              "Cheveux bleus": 2
+              "Tenue traditionnelle": 2,
+              "Maquillage": 3
             },
             "role": {
               "Leader": 2,
@@ -15676,6 +15692,7 @@
             "style-de-combat": {
               "Katana": 2,
               "Poison": 3,
+              "Modification corporelle": 2,
               "Arme perçante": 3
             },
             "caractere": {
@@ -15755,6 +15772,7 @@
           "tags": {
             "physique": [
               "Femme",
+              "Cicatrice",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -15808,7 +15826,8 @@
             "physique": [
               "Grand",
               "Animal anthropomorphe",
-              "Masque"
+              "Masque",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -15833,7 +15852,8 @@
             "physique": {
               "Grand": 2,
               "Animal anthropomorphe": 3,
-              "Masque": 2
+              "Masque": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Leader": 2
@@ -15932,8 +15952,7 @@
               "Orphelin"
             ],
             "style-de-combat": [
-              "Katana",
-              "Contrôle des ténèbres"
+              "Katana"
             ],
             "caractere": [
               "Joyeux",
@@ -16001,7 +16020,6 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
-              "Yeux spéciaux": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
@@ -16104,6 +16122,7 @@
             ],
             "style-de-combat": [
               "Katana",
+              "Transformation",
               "Contrôle du son"
             ],
             "caractere": [
@@ -16118,9 +16137,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Aveugle": 3,
               "Tenue traditionnelle": 2,
-              "Peau mate": 3
+              "Aveugle": 3,
+              "Peau mate": 2
             },
             "role": {
               "Traître": 3
@@ -16155,6 +16174,7 @@
             ],
             "style-de-combat": [
               "Arme perçante",
+              "Bâton",
               "Lance"
             ],
             "caractere": [
@@ -16177,6 +16197,7 @@
             },
             "style-de-combat": {
               "Arme perçante": 3,
+              "Bâton": 2,
               "Lance": 3
             },
             "caractere": {
@@ -16202,7 +16223,8 @@
               "Bras droit"
             ],
             "style-de-combat": [
-              "Katana"
+              "Katana",
+              "Invocation"
             ],
             "caractere": [
               "Joyeux",
@@ -16223,7 +16245,8 @@
               "Bras droit": 2
             },
             "style-de-combat": {
-              "Katana": 2
+              "Katana": 2,
+              "Invocation": 2
             },
             "caractere": {
               "Joyeux": 2,
@@ -16352,10 +16375,12 @@
               "Garde du corps"
             ],
             "style-de-combat": [
-              "Régénération"
+              "Régénération",
+              "Super-force"
             ],
             "caractere": [
               "Calme",
+              "Timide",
               "Altruiste",
               "Loyal"
             ],
@@ -16379,6 +16404,7 @@
             },
             "caractere": {
               "Calme": 2,
+              "Timide": 2,
               "Loyal": 3
             },
             "univers": {
@@ -16394,6 +16420,8 @@
             "physique": [
               "Tatoué",
               "Ailes",
+              "Cornes",
+              "Queue",
               "Non-humain",
               "Masque",
               "Peau colorée"
@@ -16419,6 +16447,8 @@
           "tagRarity": {
             "physique": {
               "Ailes": 2,
+              "Cornes": 2,
+              "Queue": 2,
               "Non-humain": 2,
               "Masque": 2,
               "Peau colorée": 2
@@ -16447,6 +16477,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg",
           "tags": {
             "physique": [
+              "Musclé",
               "Cheveux bleus",
               "Tatoué",
               "Non-humain",
@@ -16473,9 +16504,9 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux bleus": 2,
               "Non-humain": 2,
-              "Masque": 2,
-              "Cheveux bleus": 2
+              "Masque": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -16559,6 +16590,7 @@
             "physique": [
               "Femme",
               "Cheveux verts",
+              "Cicatrice",
               "Tatoué",
               "Non-humain",
               "Masque"
@@ -16610,6 +16642,7 @@
           "tags": {
             "physique": [
               "Grand",
+              "Cheveux longs",
               "Borgne",
               "Tatoué",
               "Non-humain"
@@ -16620,7 +16653,8 @@
             ],
             "style-de-combat": [
               "Arme Tranchante",
-              "Transformation"
+              "Transformation",
+              "Régénération"
             ],
             "caractere": [
               "Arrogant",
@@ -16633,7 +16667,6 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
               "Borgne": 3,
               "Non-humain": 2
             },
@@ -16642,7 +16675,8 @@
             },
             "style-de-combat": {
               "Arme Tranchante": 2,
-              "Transformation": 2
+              "Transformation": 2,
+              "Régénération": 2
             },
             "caractere": {
               "Arrogant": 2,
@@ -16671,7 +16705,8 @@
             ],
             "style-de-combat": [
               "Transformation",
-              "Clones"
+              "Clones",
+              "Pièges / Ruses"
             ],
             "caractere": [
               "Arrogant",
@@ -16694,7 +16729,8 @@
             },
             "style-de-combat": {
               "Transformation": 2,
-              "Clones": 2
+              "Clones": 2,
+              "Pièges / Ruses": 2
             },
             "caractere": {
               "Arrogant": 2,
@@ -16715,6 +16751,8 @@
               "Âgé",
               "Cheveux gris / blancs",
               "Barbu",
+              "Moustachu",
+              "Cicatrice",
               "Tatoué",
               "Non-humain",
               "Couvre-chef"
@@ -16742,6 +16780,7 @@
             "physique": {
               "Âgé": 2,
               "Barbu": 2,
+              "Moustachu": 2,
               "Non-humain": 2,
               "Couvre-chef": 2
             },
@@ -16948,7 +16987,8 @@
             "role": [
               "Antagoniste",
               "Bras droit",
-              "Chef militaire"
+              "Chef militaire",
+              "Conseiller"
             ],
             "style-de-combat": [
               "Épée",
@@ -16971,7 +17011,8 @@
             },
             "role": {
               "Bras droit": 3,
-              "Chef militaire": 2
+              "Chef militaire": 2,
+              "Conseiller": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -16995,6 +17036,8 @@
           "tags": {
             "physique": [
               "Femme",
+              "Cheveux violets",
+              "Couvre-chef",
               "Uniforme militaire"
             ],
             "role": [
@@ -17016,7 +17059,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Femme": 2
+              "Femme": 2,
+              "Cheveux violets": 2
             },
             "role": {
               "Soldat": 2
@@ -17084,6 +17128,7 @@
           "tags": {
             "physique": [
               "Lunettes",
+              "Couvre-chef",
               "Uniforme militaire"
             ],
             "role": [
@@ -17135,6 +17180,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64663-jwXgeNNZgRgQ.jpg",
           "tags": {
             "physique": [
+              "Cheveux longs",
               "Couvre-chef",
               "Masque",
               "Uniforme militaire"
@@ -17144,6 +17190,7 @@
               "Soldat"
             ],
             "style-de-combat": [
+              "Transformation",
               "Peur"
             ],
             "caractere": [
@@ -17158,8 +17205,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Masque": 3,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Masque": 3
             },
             "role": {
               "Soldat": 2
@@ -17184,8 +17231,10 @@
           "tags": {
             "physique": [
               "Grand",
+              "Musclé",
               "Cheveux blonds",
               "Barbu",
+              "Couvre-chef",
               "Uniforme militaire"
             ],
             "role": [
@@ -17211,8 +17260,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 3,
+              "Cheveux blonds": 2,
               "Barbu": 2,
-              "Cheveux blonds": 2
+              "Couvre-chef": 2
             },
             "role": {
               "Soldat": 2
@@ -17239,6 +17289,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
+              "Bijoux / Piercings",
               "Masque",
               "Tenue traditionnelle"
             ],
@@ -17294,6 +17345,7 @@
           "tags": {
             "physique": [
               "Femme",
+              "Tatoué",
               "Prothèse / Membre manquant"
             ],
             "role": [
@@ -17377,6 +17429,7 @@
           "tags": {
             "physique": [
               "Cheveux longs",
+              "Cicatrice",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -17398,6 +17451,9 @@
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Bijoux / Piercings": 2
+            },
             "role": {
               "Antagoniste": 2,
               "Leader": 2,
@@ -17414,9 +17470,6 @@
             },
             "univers": {
               "Fullbringer": 3
-            },
-            "physique": {
-              "Bijoux / Piercings": 2
             }
           }
         }
