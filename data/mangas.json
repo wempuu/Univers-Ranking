@@ -1201,10 +1201,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux rouges": 3,
               "Cicatrice": 2,
               "Cape": 2,
-              "Prothèse / Membre manquant": 3
+              "Prothèse / Membre manquant": 3,
+              "Cheveux rouges": 2
             },
             "role": {
               "Rival": 2,
@@ -10072,7 +10072,7 @@
           "tagRarity": {
             "physique": {
               "Femme": 3,
-              "Cheveux roses": 3
+              "Cheveux roses": 2
             },
             "role": {
               "Allié": 2,
@@ -14142,8 +14142,8 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux rouges": 3,
-              "Lunettes": 3
+              "Lunettes": 3,
+              "Cheveux rouges": 2
             },
             "role": {
               "Organisation": 2,
@@ -14639,9 +14639,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux roux": 3,
               "Masque": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Cheveux roux": 2
             },
             "role": {
               "Protagoniste": 3,
@@ -16341,9 +16341,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux bleus": 3,
               "Non-humain": 2,
-              "Masque": 2
+              "Masque": 2,
+              "Cheveux bleus": 2
             },
             "role": {
               "Antagoniste": 2,

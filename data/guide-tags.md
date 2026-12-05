@@ -86,7 +86,8 @@ Incompatibilités :
 - INTERDIT : Capitaine + Chef militaire (sauf : Genryusai Yamamoto)
 
 Raretés impossibles :
-- MAX ⭐⭐ : Cheveux blonds, Non-humain, Uniforme militaire, Tenue traditionnelle
+- MAX ⭐⭐ : Cheveux blonds, Cheveux rouges, Cheveux roux, Cheveux gris / blancs, Cheveux verts, Cheveux bleus, Cheveux roses, Cheveux violets
+- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle
 - MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
@@ -179,7 +180,7 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐⭐ : le perso est chauve.
   - ⭐⭐⭐ : le crâne chauve est l'iconographie principale du perso (ex. Saitama de One Punch Man).
 **Couleurs de cheveux** : chaque perso a le tag de sa couleur de cheveux, sauf les cheveux noirs ou bruns
-(pas de tag). Un perso aux cheveux de deux couleurs a Cheveux colorés ⭐⭐ et le tag de chacune des deux
+(pas de tag). Une couleur de cheveux n'est jamais ⭐⭐⭐. Un perso aux cheveux de deux couleurs a Cheveux colorés ⭐⭐ et le tag de chacune des deux
 couleurs en ⭐ (ex. Uta : Cheveux colorés ⭐⭐, Cheveux rouges ⭐, Cheveux gris / blancs ⭐) ; cela passe
 avant les repères ci-dessous.
 
@@ -191,6 +192,7 @@ avant les repères ci-dessous.
 - **Cheveux gris / blancs** : le perso a les cheveux gris ou blancs.
   - ⭐ : le perso est âgé (voir règles), ou a eu ces cheveux dans le passé ou lors d'une transformation.
   - ⭐⭐ : le perso a les cheveux gris ou blancs.
+  - ⭐⭐⭐ : jamais.
 
 Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange), **Cheveux verts**,
 **Cheveux bleus**, **Cheveux roses** et **Cheveux violets** :
@@ -198,7 +200,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : le perso a eu cette couleur dans le passé (ex. un perso âgé autrefois roux, aux cheveux gris
     aujourd'hui), ou l'a lors d'une transformation (ex. Goku, Vegeta).
   - ⭐⭐ : le perso a les cheveux de cette couleur (ex. Nami pour Cheveux roux).
-  - ⭐⭐⭐ : pas de repère précis, suivre la grille générale.
+  - ⭐⭐⭐ : jamais.
 
 - **Cheveux colorés** : le perso a des cheveux de deux couleurs ou plus (ex. Uta).
   - ⭐ et ⭐⭐⭐ : jamais.
