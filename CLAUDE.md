@@ -39,6 +39,12 @@ Plain static HTML/CSS/JS — no build step, no dependencies, no tests yet. Pages
 
 To add a game: create `jeux/<game>.html` (+ `.js`), link `../style.css`, and in `jeux.html` replace the `.empty` block with a `.grid` of `<a class="card">` entries.
 
+## Skills (`.claude/skills/`, created 2026-12-05 at the user's request)
+
+- `verifier-tags` — `verifier.ps1` (PowerShell 5.1 + inline C#, ~4 s) reads `data/mangas.json`, the fixed rules of `data/guide-tags.md` (section "### Règles") and `SIMILARITY` in `undercover.js`, so it always follows the live data and scoring. Full report (rule violations, missing images, advice, pairs per difficulty with cross-manga counts, never-drawn characters), `-Paires` (`-Difficulte`, `-Min`, `-Max`, `-Perso`, `-Aleatoire`, `-Limite`), `-Fiche "<name>"`, `-Manga <slugs>`, `-Data <path>`. Use it for every pair count, pair list, never-drawn list or tag check instead of throwaway scripts (node and python are not installed on the user's PC). A new rule format in the guide is reported as "Règle non comprise par le script": extend the script.
+- `ajouter-perso` (user-only, `/ajouter-perso <manga> : <persos>`) — the procedure to add characters, and a whole new manga when the slug is unknown (asks the user for groups, Univers tags, count and colour; adds the catalogue card in `catalogue.html`, `MANGA_STYLE` in `common.js`, the AniList anime poster, bumps `?v=N`). `anilist.ps1` searches AniList (`-Oeuvre`, `-Perso`, `-Liste`); `ajouter.ps1 -Fichier <file> [-Essai]` writes the additions (`@manga`, `@tag`, `=Name|manga|group|image` blocks) in the exact JSON.stringify format, inserting each character at the end of its group, and writes nothing if any error (duplicate or near-duplicate name, unknown tag, missing image or group, more than 10 tags).
+- Scripts containing non-ASCII characters must be saved as UTF-8 **with BOM**, otherwise Windows PowerShell 5.1 misreads the accents and the ⭐.
+
 ## Workflow
 
 - Always ask the user before every `git push`, for each change, even small ones and even if earlier pushes were approved. Commit locally, then ask; push only after a fresh yes.
