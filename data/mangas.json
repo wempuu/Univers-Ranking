@@ -190,7 +190,8 @@
         "Non combattant",
         "Dévoration",
         "Lames multiples",
-        "Lance"
+        "Lance",
+        "Hache"
       ]
     },
     "caractere": {
@@ -3662,8 +3663,8 @@
               "Criminel"
             ],
             "style-de-combat": [
-              "Arme Tranchante",
-              "Super-force"
+              "Super-force",
+              "Hache"
             ],
             "caractere": [
               "Calme",
@@ -3683,8 +3684,8 @@
               "Bras droit": 3
             },
             "style-de-combat": {
-              "Arme Tranchante": 2,
-              "Super-force": 2
+              "Super-force": 2,
+              "Hache": 3
             },
             "caractere": {
               "Loyal": 2,
@@ -16725,7 +16726,8 @@
             ],
             "style-de-combat": [
               "Transformation",
-              "Chronomorphose"
+              "Chronomorphose",
+              "Hache"
             ],
             "caractere": [
               "Colérique",
@@ -16749,7 +16751,8 @@
             },
             "style-de-combat": {
               "Transformation": 2,
-              "Chronomorphose": 3
+              "Chronomorphose": 3,
+              "Hache": 3
             },
             "caractere": {
               "Colérique": 2,

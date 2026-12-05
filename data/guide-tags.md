@@ -92,7 +92,7 @@ Raretés impossibles :
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
-- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance
+- MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance, Hache
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
 - UNIQUEMENT ⭐⭐ : Peau colorée, Costume, Cheveux colorés, Malade
 - UNIQUEMENT ⭐⭐ : Assassin, Esclave / Opprimé
@@ -621,7 +621,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐⭐ : le perso maîtrise le katana de façon traditionnelle.
   - Cas particuliers : si le perso est extrêmement connu pour son katana, il passe ⭐⭐⭐ (ex. Ichigo,
     Kenpachi).
-- **Arme Tranchante** : le perso utilise une autre arme coupante (couteau, faux, guandao…).
+- **Arme Tranchante** : le perso utilise une autre arme coupante (couteau, faux, guandao…). Une hache relève de Hache.
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.
 - **Armes à feu** : le perso utilise de façon récurrente un pistolet, un fusil ou un canon.
@@ -936,6 +936,10 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : jamais.
   - ⭐⭐ : le perso a déjà utilisé plusieurs fois une lance en combat.
   - ⭐⭐⭐ : l'arme principale du perso est une lance (ex. Barbe Blanche, Weevil).
+- **Hache** : le perso utilise une hache.
+  - ⭐ : jamais.
+  - ⭐⭐ : le perso a déjà utilisé plusieurs fois une hache en combat.
+  - ⭐⭐⭐ : l'arme principale du perso est une hache (ex. Scopper Gaban).
 
 ### Caractère
 
