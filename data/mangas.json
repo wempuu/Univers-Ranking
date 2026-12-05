@@ -50,7 +50,8 @@
         "Maquillage",
         "Costume",
         "Nez remarquable",
-        "Malade"
+        "Malade",
+        "Peau mate"
       ]
     },
     "role": {
@@ -601,7 +602,8 @@
             "physique": [
               "Cheveux longs",
               "Couvre-chef",
-              "Nez remarquable"
+              "Nez remarquable",
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -629,7 +631,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Nez remarquable": 3
+              "Nez remarquable": 3,
+              "Peau mate": 2
             },
             "role": {
               "Allié": 2,
@@ -1332,7 +1335,8 @@
             "physique": [
               "Cheveux blonds",
               "Barbu",
-              "Bijoux / Piercings"
+              "Bijoux / Piercings",
+              "Peau mate"
             ],
             "role": [
               "Criminel",
@@ -1354,7 +1358,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Peau mate": 2
             },
             "role": {
               "Parent": 2,
@@ -1867,7 +1872,8 @@
               "Grand",
               "Corpulent",
               "Barbu",
-              "Couvre-chef"
+              "Couvre-chef",
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -1900,7 +1906,8 @@
           "tagRarity": {
             "physique": {
               "Corpulent": 2,
-              "Barbu": 2
+              "Barbu": 2,
+              "Peau mate": 2
             },
             "role": {
               "Antagoniste": 3,
@@ -2081,7 +2088,8 @@
               "Cheveux gris / blancs",
               "Ailes",
               "Non-humain",
-              "Masque"
+              "Masque",
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -2114,7 +2122,8 @@
               "Ailes": 3,
               "Non-humain": 2,
               "Masque": 2,
-              "Cheveux gris / blancs": 2
+              "Cheveux gris / blancs": 2,
+              "Peau mate": 3
             },
             "role": {
               "Bras droit": 3,
@@ -6990,7 +6999,7 @@
           "tags": {
             "physique": [
               "Enfant",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Élève"
@@ -7010,9 +7019,6 @@
             ]
           },
           "tagRarity": {
-            "physique": {
-              "Peau colorée": 2
-            },
             "role": {
               "Élève": 3
             },
@@ -7025,6 +7031,9 @@
             },
             "univers": {
               "Majin": 2
+            },
+            "physique": {
+              "Peau mate": 3
             }
           }
         },
@@ -12373,7 +12382,8 @@
               "Musclé",
               "Lunettes",
               "Tatoué",
-              "Couvre-chef"
+              "Couvre-chef",
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -12400,7 +12410,8 @@
               "Grand": 2,
               "Musclé": 2,
               "Lunettes": 2,
-              "Tatoué": 2
+              "Tatoué": 2,
+              "Peau mate": 3
             },
             "role": {
               "Musicien": 2,
@@ -12524,7 +12535,7 @@
               "Grand",
               "Musclé",
               "Prothèse / Membre manquant",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Leader",
@@ -12551,7 +12562,7 @@
               "Grand": 2,
               "Musclé": 3,
               "Prothèse / Membre manquant": 3,
-              "Peau colorée": 2
+              "Peau mate": 3
             },
             "role": {
               "Leader": 3,
@@ -12738,7 +12749,7 @@
               "Grand",
               "Musclé",
               "Cicatrice",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -12766,7 +12777,7 @@
               "Grand": 2,
               "Musclé": 3,
               "Cicatrice": 2,
-              "Peau colorée": 2
+              "Peau mate": 3
             },
             "role": {
               "Leader": 3,
@@ -13000,7 +13011,7 @@
               "Tatoué",
               "Couvre-chef",
               "Uniforme militaire",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Leader",
@@ -13026,7 +13037,7 @@
             "physique": {
               "Cheveux gris / blancs": 2,
               "Tatoué": 2,
-              "Peau colorée": 2
+              "Peau mate": 3
             },
             "role": {
               "Bras droit": 2,
@@ -13052,7 +13063,7 @@
               "Cheveux gris / blancs",
               "Couvre-chef",
               "Uniforme militaire",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -13073,7 +13084,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
-              "Peau colorée": 2
+              "Peau mate": 3
             },
             "role": {
               "Élève": 2,
@@ -13145,7 +13156,7 @@
               "Cheveux rouges",
               "Couvre-chef",
               "Uniforme militaire",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -13167,7 +13178,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux rouges": 2,
-              "Peau colorée": 2
+              "Peau mate": 3
             },
             "role": {
               "Ninja": 2
@@ -13668,7 +13679,7 @@
               "Femme",
               "Cheveux verts",
               "Ailes",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Ninja"
@@ -13690,7 +13701,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux verts": 3,
-              "Peau colorée": 2
+              "Peau mate": 2
             },
             "role": {
               "Ninja": 2
@@ -14357,7 +14368,7 @@
           "tags": {
             "physique": [
               "Yeux spéciaux",
-              "Peau colorée"
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -14379,9 +14390,6 @@
             "univers": []
           },
           "tagRarity": {
-            "physique": {
-              "Peau colorée": 2
-            },
             "role": {
               "Garde du corps": 2,
               "Organisation": 2,
@@ -14396,6 +14404,9 @@
             "caractere": {
               "Sadique": 2,
               "Provocateur": 2
+            },
+            "physique": {
+              "Peau mate": 2
             }
           }
         },
@@ -14827,7 +14838,8 @@
             "physique": [
               "Grand",
               "Musclé",
-              "Cheveux longs"
+              "Cheveux longs",
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -14851,7 +14863,8 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2
+              "Musclé": 2,
+              "Peau mate": 2
             },
             "role": {
               "Allié": 2
@@ -14939,7 +14952,8 @@
           "tags": {
             "physique": [
               "Femme",
-              "Cheveux violets"
+              "Cheveux violets",
+              "Peau mate"
             ],
             "role": [
               "Allié",
@@ -14966,7 +14980,8 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux violets": 2
+              "Cheveux violets": 2,
+              "Peau mate": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -15939,7 +15954,8 @@
             "physique": [
               "Lunettes",
               "Tenue traditionnelle",
-              "Aveugle"
+              "Aveugle",
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -15962,7 +15978,8 @@
           "tagRarity": {
             "physique": {
               "Aveugle": 3,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Peau mate": 3
             },
             "role": {
               "Traître": 3
@@ -16613,7 +16630,8 @@
               "Cheveux blonds",
               "Tatoué",
               "Non-humain",
-              "Masque"
+              "Masque",
+              "Peau mate"
             ],
             "role": [
               "Antagoniste",
@@ -16639,7 +16657,8 @@
               "Femme": 2,
               "Non-humain": 2,
               "Masque": 2,
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Peau mate": 2
             },
             "role": {
               "Leader": 2,

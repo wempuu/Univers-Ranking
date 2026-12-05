@@ -1,0 +1,143 @@
+---
+name: ajouter-perso
+description: Ajoute des persos à Univers-Ranking, avec leur image AniList et leurs tags selon le guide. Si le manga n'existe pas encore, crée aussi le manga (fiche, groupes, tags Univers, carte du catalogue, style, affiche).
+argument-hint: "<manga> : <noms des persos, ou consigne comme « les 40 plus iconiques »>"
+disable-model-invocation: true
+---
+
+# Ajouter des persos (et au besoin un nouveau manga)
+
+Demande : $ARGUMENTS
+
+Suis les étapes dans l'ordre. Ce dossier contient deux scripts :
+- `anilist.ps1` : recherches AniList (images des persos, affiches) ;
+- `ajouter.ps1` : écrit les ajouts dans `data/mangas.json`.
+
+Le skill `verifier-tags` sert à contrôler le résultat. Lance les scripts avec
+`powershell -NoProfile -ExecutionPolicy Bypass -File <script> ...`.
+Chaque script décrit ses options dans son en-tête.
+
+## 1. Préparer
+
+1. Lis **en entier** `data/guide-tags.md`, avec les définitions de chaque tag et les règles fixes. Relis
+   aussi les règles sur les persos, les images et les groupes dans `CLAUDE.md`. Elles priment sur tes
+   habitudes.
+2. Lance `git pull`. Les éditeurs en ligne publient directement sur GitHub, donc la copie locale est
+   souvent en retard.
+3. Le site est servi depuis `main`, donc les données doivent y arriver. Si la branche actuelle n'est pas
+   `main`, demande à l'utilisateur où commiter. Deux possibilités :
+   - sur `main`, par un worktree temporaire (`git worktree add <scratchpad>/wt-main main`, travail
+     dedans, puis `git worktree remove` après le push) ;
+   - sur la branche actuelle.
+
+## 2. Comprendre la demande
+
+- **Le manga** : compare la demande aux slugs et aux titres de `data/mangas.json`, sans tenir compte des
+  accents. S'il n'y est pas, c'est un nouveau manga : fais d'abord l'étape 3.
+- **Les persos** : prends les noms donnés par l'utilisateur. Si c'est une consigne (« les 40 plus
+  iconiques »), propose une liste :
+  - pars de `anilist.ps1 -Liste <id de l'oeuvre>`, triée par rôle puis pertinence, et de ce que tu sais
+    de la série ;
+  - laisse de côté ceux qui sont déjà dans les données ;
+  - montre la liste, groupe par groupe, et attends l'accord de l'utilisateur avant de tagger.
+
+## 3. Nouveau manga seulement
+
+Pose ces questions à l'utilisateur, avec AskUserQuestion, en proposant une réponse pour chacune :
+- **les groupes** et leur ordre (ex. « Pourfendeurs > Piliers > Démons > Autres ») : id court en
+  minuscules, plus un libellé français ;
+- **les tags Univers** propres à la série. C'est la seule catégorie où un tag propre à une série est
+  permis ;
+- **combien de persos**, ou lesquels ;
+- **la couleur néon** du manga. Elle doit être bien distincte des couleurs déjà prises : voir
+  `MANGA_STYLE` dans `common.js`.
+
+Puis :
+1. **L'affiche** : `anilist.ps1 -Oeuvre "<titre>" -Type ANIME`. On prend l'affiche de l'ANIME, choix de
+   l'utilisateur. Garde l'URL `coverImage` en `.../cover/large/...`.
+2. **Dans le fichier d'ajouts** (étape 5) :
+   - une ligne `@manga|slug|Titre|id:Libellé;id:Libellé` ;
+   - une ligne `@tag|univers|Nom` par tag Univers, ajouté à la fin de la liste.
+3. **`catalogue.html`** : ajoute une carte `<a class="card manga">` à la fin de la grille `.grid`.
+   Recopie exactement le format des cartes existantes :
+   - `href="personnages.html?manga=<slug>"` et `style="--c1:<couleur>"` ;
+   - l'`img.cover` avec l'affiche et `alt="Affiche de <titre de l'anime>"` ;
+   - le `h3`, l'auteur et les faits (Parution ou Début, Statut).
+4. **`common.js`** : ajoute à `MANGA_STYLE` la ligne
+   `"<slug>": { kana: "<nom en katakana>", color: "<couleur>", cover: "<affiche>" }`.
+   Le katakana est seulement décoratif.
+5. **Le numéro de version** : incrémente `?v=N` dans **tous** les `*.html`, et le « currently v=N » de
+   `CLAUDE.md`.
+
+## 4. Pour chaque perso
+
+1. **Le nom** : garde le nom usuel en France (ex. Krilin, Tortue Géniale), pas forcément celui d'AniList.
+   Ne renomme jamais un perso existant. Si un nom pourrait se confondre avec un perso d'un autre manga,
+   précise-le entre parenthèses, comme « Hanzo (Salamandre) ».
+2. **Le groupe** : un id de groupe du manga. `ajouter.ps1` place le perso à la fin de son groupe. Ne
+   réordonne jamais les persos : c'est l'utilisateur et son ami qui gèrent l'ordre.
+3. **L'image** est obligatoire, dans le même ajout :
+   - d'abord AniList : `anilist.ps1 -Perso "<nom>" -Media <id de l'oeuvre>`, ou la liste `-Liste`.
+     Compare les noms sans accents ni voyelles longues (Tanjirou = Tanjiro), dans n'importe quel ordre de
+     mots. Prends `image.large` ;
+   - si AniList n'a rien de juste, cherche une autre source ;
+   - si tu ne peux pas la télécharger, demande le fichier à l'utilisateur. Range-le au format AniList :
+     portrait 2:3 en 460×690, tête vers le haut, dans `images/persos/<manga>/<slug>.jpg`, sans
+     `imageSource`.
+4. **Les tags** : choisis-les uniquement d'après le guide, avec les noms exacts, accents compris, des
+   listes de `data/mangas.json` :
+   - catégories `physique`, `role`, `style-de-combat`, `caractere`, `univers` ;
+   - au moins 3 tags Physique, 1 Rôle, 3 Caractère, et au moins un tag ⭐⭐⭐ hors Univers ;
+   - 10 tags maximum par catégorie, et environ 5 tags ⭐⭐⭐ hors Univers ;
+   - les cheveux noirs ou bruns n'ont pas de tag ;
+   - un seul Protagoniste par manga ;
+   - respecte les règles INTERDIT, MAX, MIN et UNIQUEMENT ;
+   - les traits partagés par un groupe se taguent comme chez les membres déjà présents. Regarde un perso
+     comparable avec `verifier.ps1 -Fiche "<nom>"`. Exemple : un Kage a Leader ⭐⭐⭐ et Kage ⭐⭐⭐ ;
+   - aucun nouveau tag hors Univers sans l'accord de l'utilisateur. S'il manque un tag pour un trait
+     important, signale-le ;
+   - si une règle paraît impossible à respecter pour un perso, dis-le au lieu de forcer.
+
+## 5. Écrire
+
+1. Écris le fichier d'ajouts dans ton dossier scratchpad, en UTF-8, au format décrit en tête de
+   `ajouter.ps1` :
+
+```
+@manga|demon-slayer|Demon Slayer|pourfendeurs:Pourfendeurs;demons:Démons     (nouveau manga seulement)
+@tag|univers|Pilier                                                          (nouveau tag Univers)
+=Tanjiro Kamado|demon-slayer|pourfendeurs|https://s4.anilist.co/file/anilistcdn/character/large/....png
+physique|Cicatrice:3, Bijoux / Piercings:2, Cheveux rouges
+role|Protagoniste:3, Frère / Soeur:3, Orphelin:2
+style-de-combat|Katana:3, Épée:2
+caractere|Joyeux:3, Courageux:2, Loyal
+univers|Pilier
+```
+
+2. Lance `ajouter.ps1 -Fichier <fichier> -Essai`. Corrige toutes les erreurs : un doublon ou un nom très
+   proche, un tag inconnu ou rangé dans une autre catégorie, une image ou un groupe manquant, plus de 10
+   tags.
+3. Relance sans `-Essai`. Le script n'écrit rien tant qu'il reste une erreur.
+
+## 6. Vérifier
+
+1. Lance `verifier.ps1`, puis `verifier.ps1 -Manga <slug>`. Corrige tout problème qui touche les nouveaux
+   persos.
+2. Lance `verifier.ps1 -Fiche "<nom>"` pour chaque nouveau perso jamais tiré dans Undercover. Propose une
+   piste à l'utilisateur, mais ne force pas de rareté sans son accord.
+3. Pour un nouveau manga, ouvre l'aperçu (`.claude/launch.json`) et vérifie la carte du catalogue, la
+   liste des persos et une fiche perso, en lisant la page. Vérifie aussi que les images s'affichent.
+
+## 7. Terminer
+
+1. **Montre à l'utilisateur** :
+   - les persos ajoutés, par groupe, avec leurs tags ⭐⭐⭐ ;
+   - les cas douteux et ce qui manque (tags Physique, jamais tirés) ;
+   - le nombre de paires avant et après.
+2. **Mets `CLAUDE.md` à jour**, dans le paragraphe sur `data/mangas.json` : persos ajoutés avec la date,
+   groupes, tags Univers, id AniList de l'oeuvre et de l'affiche, et numéro de version si
+   `catalogue.html` ou `common.js` a changé.
+3. **Commite**, avec un message en anglais comme les autres commits du dépôt. Demande ensuite à
+   l'utilisateur avant **chaque** `git push`.
+4. **Tiens le récit du coffre** en silence : journal, décisions, contexte. Un nouveau manga avec ses persos
+   est un gros ajout : dis-le en une phrase courte.
