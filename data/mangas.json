@@ -13708,9 +13708,9 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux verts": 3,
               "Peau mate": 2,
-              "Ailes": 2
+              "Ailes": 2,
+              "Cheveux verts": 2
             },
             "role": {
               "Ninja": 2
