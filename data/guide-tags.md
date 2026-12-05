@@ -87,7 +87,7 @@ Incompatibilités :
 
 Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Cheveux rouges, Cheveux roux, Cheveux gris / blancs, Cheveux verts, Cheveux bleus, Cheveux roses, Cheveux violets
-- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle
+- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatoué
 - MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
@@ -164,8 +164,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
 - **Grand** : le perso est connu pour être grand au sein de son manga.
   - ⭐ : le perso mesure de 1,90 m à 2,20 m.
   - ⭐⭐ : le perso mesure plus de 2,20 m.
-  - ⭐⭐⭐ : le perso est considéré comme un géant au sein de son manga (ex. les géants de sang pur de
-    One Piece, Shirahoshi, les démons à queues de Naruto, Shenron).
+  - ⭐⭐⭐ : le perso est gigantesque au sein de son manga (ex. les races de géants, Shirahoshi, Shenron,
+    Kurama). Les persos très grands mais pas gigantesques dans leur manga (ex. Jack, Kuma, Moria) = ⭐⭐.
 - **Petit** : le perso est nettement plus petit qu'un humain adulte (sans être un enfant).
 - **Musclé** : le perso a une carrure musclée qui se remarque.
   - ⭐ : le perso est sec et musclé, mais pas anormalement massif.
@@ -224,8 +224,9 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐⭐ : le perso a perdu un œil.
 - **Tatoué** : le perso a un tatouage visible.
   - ⭐ : le tatouage est connu mais ne fait pas partie de l'iconographie du perso.
-  - ⭐⭐ : le tatouage contribue à la renommée du manga (ex. la Brigade Fantôme).
-  - ⭐⭐⭐ : le tatouage est sur le visage ou fait partie de l'histoire du perso.
+  - ⭐⭐ : le tatouage contribue à la renommée du manga (ex. la Brigade Fantôme), est sur le visage ou fait
+    partie de l'histoire du perso.
+  - ⭐⭐⭐ : jamais.
   - Cas particuliers : un tatouage commun à tout un groupe = ⭐⭐ (Brigade Fantôme) ; les numéros des
     Espada = ⭐.
 - **Bijoux / Piercings** : le perso porte des boucles d'oreilles, des bagues ou des bijoux marquants.
@@ -269,7 +270,8 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Squelette** : le perso est un squelette (Brook).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
-- **Couvre-chef** : le perso porte un chapeau, un bandana ou un casque.
+- **Couvre-chef** : le perso porte un chapeau, un bandana qui couvre la tête ou un casque. Un bandeau (bande
+  nouée autour du front ou de la tête, comme les bandeaux frontaux des ninjas de Naruto) ne compte pas.
   - ⭐ : le perso en a un mais le met rarement, ou c'est un simple bandana ou petit chapeau (ex. Zoro).
   - ⭐⭐ : le couvre-chef est original et imposant.
   - ⭐⭐⭐ : le couvre-chef est le signe distinctif du perso (ex. Luffy).
@@ -822,7 +824,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Pétrification** : le perso peut changer les gens en pierre.
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
-- **Pouvoir Romantique** : le pouvoir du perso fait tomber les autres amoureux de lui.
+- **Pouvoir Romantique** : le perso a un pouvoir qui fait tomber les autres amoureux (ex. Boa Hancock).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : tous les persos qui ont le tag.
 - **Chronomorphose** : le perso change l'âge des autres ou les fait vieillir.
