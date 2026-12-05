@@ -10699,7 +10699,8 @@
             "caractere": [
               "Sérieux",
               "Calme",
-              "Mystérieux"
+              "Mystérieux",
+              "Solitaire"
             ]
           },
           "tagRarity": {
@@ -10955,7 +10956,8 @@
               "Altruiste"
             ],
             "univers": [
-              "Kage"
+              "Kage",
+              "Jinchuriki"
             ]
           },
           "tagRarity": {
@@ -11005,6 +11007,7 @@
             "caractere": [
               "Joyeux",
               "Colérique",
+              "Impulsif",
               "Protecteur"
             ],
             "univers": [
@@ -11101,11 +11104,13 @@
             "physique": [
               "Âgé",
               "Cicatrice",
+              "Borgne",
               "Yeux spéciaux",
               "Prothèse / Membre manquant"
             ],
             "role": [
               "Antagoniste",
+              "Leader",
               "Traître",
               "Ninja"
             ],
@@ -11126,11 +11131,13 @@
           },
           "tagRarity": {
             "physique": {
+              "Borgne": 2,
               "Yeux spéciaux": 2,
               "Prothèse / Membre manquant": 2
             },
             "role": {
               "Antagoniste": 2,
+              "Leader": 2,
               "Traître": 2,
               "Ninja": 2
             },
@@ -11202,9 +11209,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1901-vJRGRONNpaiG.jpg",
           "tags": {
             "physique": [
-              "Cheveux longs",
               "Couvre-chef",
-              "Masque"
+              "Masque",
+              "Uniforme militaire"
             ],
             "role": [
               "Allié",
@@ -11290,6 +11297,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4775-skviHvjIQHiE.png",
           "tags": {
             "physique": [
+              "Grand",
               "Barbu",
               "Couvre-chef",
               "Uniforme militaire",
@@ -11467,7 +11475,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Yeux spéciaux": 2
+              "Yeux spéciaux": 3
             },
             "role": {
               "Ninja": 2
@@ -11507,7 +11515,8 @@
             ],
             "style-de-combat": [
               "Contrôle du feu",
-              "Pouvoir oculaire"
+              "Pouvoir oculaire",
+              "Projectiles"
             ],
             "caractere": [
               "Sérieux",
@@ -11524,7 +11533,7 @@
             },
             "role": {
               "Leader": 2,
-              "Chef militaire": 2,
+              "Chef militaire": 3,
               "Révolutionnaire": 2,
               "Parent": 3,
               "Ninja": 2
@@ -11550,7 +11559,8 @@
               "Femme",
               "Couvre-chef",
               "Uniforme militaire",
-              "Yeux spéciaux"
+              "Yeux spéciaux",
+              "Maquillage"
             ],
             "role": [
               "Maître / Mentor",
@@ -11570,7 +11580,7 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Yeux spéciaux": 2
+              "Maquillage": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -11655,7 +11665,6 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
               "Cicatrice": 3,
               "Couvre-chef": 2
             },
@@ -11679,8 +11688,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/23647.jpg",
           "tags": {
             "physique": [
+              "Lunettes",
               "Couvre-chef",
-              "Masque"
+              "Masque",
+              "Uniforme militaire"
             ],
             "role": [
               "Garde du corps",
@@ -11850,6 +11861,7 @@
               "Leader",
               "Criminel",
               "Orphelin",
+              "Dieu / Divinité",
               "Organisation",
               "Ninja"
             ],
@@ -11876,12 +11888,13 @@
               "Cheveux rouges": 2
             },
             "role": {
-              "Leader": 3,
-              "Organisation": 3,
-              "Ninja": 2,
-              "Criminel": 3,
               "Antagoniste": 3,
-              "Orphelin": 2
+              "Leader": 3,
+              "Criminel": 3,
+              "Orphelin": 2,
+              "Dieu / Divinité": 3,
+              "Organisation": 3,
+              "Ninja": 2
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -11908,7 +11921,9 @@
             "physique": [
               "Femme",
               "Cheveux bleus",
-              "Bijoux / Piercings"
+              "Bijoux / Piercings",
+              "Ailes",
+              "Maquillage"
             ],
             "role": [
               "Antagoniste",
@@ -11936,7 +11951,9 @@
             "physique": {
               "Femme": 2,
               "Cheveux bleus": 2,
-              "Bijoux / Piercings": 2
+              "Bijoux / Piercings": 2,
+              "Ailes": 2,
+              "Maquillage": 2
             },
             "role": {
               "Orphelin": 2,
@@ -11964,6 +11981,7 @@
           "tags": {
             "physique": [
               "Grand",
+              "Musclé",
               "Cheveux bleus",
               "Bijoux / Piercings",
               "Couvre-chef",
@@ -11991,9 +12009,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Grand": 2,
-              "Peau colorée": 2,
-              "Cheveux bleus": 2
+              "Cheveux bleus": 2,
+              "Peau colorée": 2
             },
             "role": {
               "Criminel": 2,
@@ -12022,6 +12039,7 @@
             "physique": [
               "Cheveux longs",
               "Cheveux blonds",
+              "Borgne",
               "Bijoux / Piercings",
               "Couvre-chef"
             ],
@@ -12047,7 +12065,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux longs": 2,
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Borgne": 2
             },
             "role": {
               "Criminel": 2,
@@ -12055,7 +12074,6 @@
               "Ninja": 2
             },
             "style-de-combat": {
-              "Vol": 2,
               "Explosions": 3
             },
             "caractere": {
@@ -12190,10 +12208,12 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3178-fCqs5wyV0dlJ.jpg",
           "tags": {
             "physique": [
+              "Musclé",
               "Cicatrice",
               "Bijoux / Piercings",
               "Couvre-chef",
-              "Masque"
+              "Masque",
+              "Yeux spéciaux"
             ],
             "role": [
               "Antagoniste",
@@ -12255,6 +12275,7 @@
               "Leader",
               "Criminel",
               "Traître",
+              "Orphelin",
               "Organisation",
               "Ninja"
             ],
@@ -12283,10 +12304,10 @@
             "role": {
               "Antagoniste": 3,
               "Leader": 2,
+              "Criminel": 3,
               "Traître": 3,
               "Organisation": 3,
-              "Ninja": 2,
-              "Criminel": 3
+              "Ninja": 2
             },
             "style-de-combat": {
               "Téléportation": 2,
@@ -12512,9 +12533,11 @@
             "physique": [
               "Grand",
               "Musclé",
+              "Barbu",
               "Lunettes",
               "Tatoué",
               "Couvre-chef",
+              "Uniforme militaire",
               "Peau mate"
             ],
             "role": [
@@ -12542,11 +12565,11 @@
               "Grand": 2,
               "Musclé": 2,
               "Lunettes": 2,
-              "Tatoué": 2,
+              "Tatoué": 3,
               "Peau mate": 3
             },
             "role": {
-              "Musicien": 2,
+              "Musicien": 3,
               "Frère / Soeur": 2,
               "Ninja": 2
             },
@@ -12571,6 +12594,7 @@
           "tags": {
             "physique": [
               "Cheveux longs",
+              "Couvre-chef",
               "Masque",
               "Tenue traditionnelle"
             ],
@@ -12583,6 +12607,7 @@
             "style-de-combat": [
               "Arme Tranchante",
               "Contrôle de la glace",
+              "Super-vitesse",
               "Projectiles"
             ],
             "caractere": [
@@ -12605,6 +12630,7 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Contrôle de la glace": 3,
+              "Super-vitesse": 2,
               "Projectiles": 2
             },
             "caractere": {
@@ -12666,11 +12692,14 @@
             "physique": [
               "Grand",
               "Musclé",
+              "Barbu",
+              "Tatoué",
               "Prothèse / Membre manquant",
               "Peau mate"
             ],
             "role": [
               "Leader",
+              "Chef militaire",
               "Frère / Soeur",
               "Ninja"
             ],
@@ -12693,11 +12722,12 @@
             "physique": {
               "Grand": 2,
               "Musclé": 3,
-              "Prothèse / Membre manquant": 3,
+              "Prothèse / Membre manquant": 2,
               "Peau mate": 3
             },
             "role": {
               "Leader": 3,
+              "Chef militaire": 3,
               "Frère / Soeur": 2,
               "Ninja": 2
             },
@@ -12778,6 +12808,7 @@
               "Âgé",
               "Petit",
               "Cheveux gris / blancs",
+              "Barbu",
               "Moustachu",
               "Nez remarquable"
             ],
@@ -12794,6 +12825,7 @@
             ],
             "caractere": [
               "Colérique",
+              "Arrogant",
               "Courageux",
               "Stratège"
             ],
@@ -12819,6 +12851,7 @@
             },
             "caractere": {
               "Colérique": 2,
+              "Arrogant": 2,
               "Courageux": 2
             },
             "univers": {
@@ -12888,7 +12921,12 @@
             "physique": [
               "Grand",
               "Musclé",
+              "Cheveux gris / blancs",
+              "Barbu",
               "Cicatrice",
+              "Tatoué",
+              "Couvre-chef",
+              "Uniforme militaire",
               "Peau mate"
             ],
             "role": [
@@ -12916,6 +12954,8 @@
             "physique": {
               "Grand": 2,
               "Musclé": 3,
+              "Cheveux gris / blancs": 2,
+              "Barbu": 2,
               "Cicatrice": 2,
               "Peau mate": 3
             },
@@ -12993,6 +13033,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/64453.jpg",
           "tags": {
             "physique": [
+              "Couvre-chef",
               "Masque"
             ],
             "role": [
@@ -13156,6 +13197,7 @@
             "role": [
               "Leader",
               "Bras droit",
+              "Garde du corps",
               "Ninja"
             ],
             "style-de-combat": [
@@ -13181,6 +13223,7 @@
             },
             "role": {
               "Bras droit": 2,
+              "Garde du corps": 2,
               "Ninja": 2
             },
             "style-de-combat": {
@@ -13227,7 +13270,6 @@
               "Peau mate": 3
             },
             "role": {
-              "Élève": 2,
               "Ninja": 2
             },
             "style-de-combat": {
@@ -13347,6 +13389,7 @@
               "Ninja"
             ],
             "style-de-combat": [
+              "Illusion",
               "Contrôle de la foudre"
             ],
             "caractere": [
@@ -13365,6 +13408,7 @@
               "Ninja": 2
             },
             "style-de-combat": {
+              "Illusion": 2,
               "Contrôle de la foudre": 2
             },
             "caractere": {
@@ -13428,6 +13472,7 @@
             "physique": [
               "Âgé",
               "Cheveux bleus",
+              "Borgne",
               "Couvre-chef",
               "Uniforme militaire",
               "Yeux spéciaux"
@@ -13446,11 +13491,14 @@
               "Calme",
               "Protecteur"
             ],
-            "univers": []
+            "univers": [
+              "ANBU"
+            ]
           },
           "tagRarity": {
             "physique": {
               "Cheveux bleus": 2,
+              "Borgne": 2,
               "Yeux spéciaux": 2
             },
             "role": {
@@ -13475,7 +13523,8 @@
             "physique": [
               "Grand",
               "Corpulent",
-              "Couvre-chef"
+              "Couvre-chef",
+              "Uniforme militaire"
             ],
             "role": [
               "Garde du corps",
@@ -13565,7 +13614,11 @@
           "tags": {
             "physique": [
               "Âgé",
+              "Musclé",
               "Cheveux longs",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Couvre-chef",
               "Masque"
             ],
             "role": [
@@ -13588,6 +13641,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux blonds": 2,
               "Masque": 3
             },
             "role": {
@@ -13689,7 +13743,8 @@
             "physique": {
               "Âgé": 2,
               "Cheveux roux": 2,
-              "Barbu": 2
+              "Barbu": 2,
+              "Couvre-chef": 2
             },
             "role": {
               "Ninja": 2
@@ -13872,6 +13927,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Maître / Mentor",
               "Criminel",
               "Scientifique",
               "Traître",
@@ -13903,10 +13959,11 @@
             },
             "role": {
               "Antagoniste": 3,
+              "Maître / Mentor": 2,
+              "Criminel": 2,
               "Scientifique": 3,
               "Traître": 2,
-              "Ninja": 2,
-              "Criminel": 2
+              "Ninja": 2
             },
             "style-de-combat": {
               "Invocation": 2,
@@ -13932,6 +13989,7 @@
             "physique": [
               "Cheveux gris / blancs",
               "Lunettes",
+              "Couvre-chef",
               "Yeux spéciaux"
             ],
             "role": [
@@ -13943,6 +14001,7 @@
               "Ninja"
             ],
             "style-de-combat": [
+              "Invocation",
               "Modification corporelle",
               "Soin",
               "Projectiles"
@@ -13967,6 +14026,7 @@
               "Ninja": 2
             },
             "style-de-combat": {
+              "Invocation": 2,
               "Modification corporelle": 2,
               "Soin": 3
             },
@@ -14167,6 +14227,7 @@
               "Altruiste"
             ],
             "univers": [
+              "Jinchuriki",
               "Otsutsuki"
             ]
           },
@@ -14191,6 +14252,7 @@
               "Calme": 2
             },
             "univers": {
+              "Jinchuriki": 2,
               "Otsutsuki": 3
             }
           }
@@ -14283,7 +14345,7 @@
             },
             "style-de-combat": {
               "Fils / Chaînes": 2,
-              "Soin": 2
+              "Soin": 3
             },
             "caractere": {
               "Colérique": 2,
@@ -14358,6 +14420,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Leader",
               "Orphelin",
               "Garde du corps",
               "Ninja"
@@ -14410,6 +14473,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Musicien",
               "Garde du corps",
               "Organisation",
               "Ninja"
@@ -14430,9 +14494,11 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux rouges": 2
+              "Cheveux rouges": 2,
+              "Cornes": 2
             },
             "role": {
+              "Musicien": 2,
               "Garde du corps": 2,
               "Organisation": 2,
               "Ninja": 2
@@ -14458,10 +14524,12 @@
             "physique": [
               "Cheveux gris / blancs",
               "Cornes",
-              "Peau colorée"
+              "Peau colorée",
+              "Maquillage"
             ],
             "role": [
               "Antagoniste",
+              "Leader",
               "Frère / Soeur",
               "Garde du corps",
               "Organisation",
@@ -14482,7 +14550,9 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
-              "Peau colorée": 2
+              "Cornes": 2,
+              "Peau colorée": 2,
+              "Maquillage": 2
             },
             "role": {
               "Frère / Soeur": 3,
@@ -14507,6 +14577,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/8497.jpg",
           "tags": {
             "physique": [
+              "Couvre-chef",
               "Yeux spéciaux",
               "Peau mate"
             ],
@@ -14530,6 +14601,10 @@
             "univers": []
           },
           "tagRarity": {
+            "physique": {
+              "Yeux spéciaux": 2,
+              "Peau mate": 2
+            },
             "role": {
               "Garde du corps": 2,
               "Organisation": 2,
@@ -14544,10 +14619,6 @@
             "caractere": {
               "Sadique": 2,
               "Provocateur": 2
-            },
-            "physique": {
-              "Peau mate": 2,
-              "Yeux spéciaux": 2
             }
           }
         },
@@ -14593,7 +14664,7 @@
             },
             "style-de-combat": {
               "Barrière / Bouclier": 2,
-              "Absorption d'énergie": 3,
+              "Absorption d'énergie": 2,
               "Super-force": 3,
               "Contrôle de la terre": 2
             },
@@ -14634,7 +14705,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Yeux spéciaux": 2
+              "Yeux spéciaux": 3
             },
             "role": {
               "Rival": 2,
@@ -14645,7 +14716,7 @@
               "Épée": 2,
               "Illusion": 2,
               "Contrôle du feu": 2,
-              "Pouvoir oculaire": 2
+              "Pouvoir oculaire": 3
             },
             "caractere": {
               "Loyal": 2,
@@ -14664,7 +14735,7 @@
             "physique": [
               "Grand",
               "Cicatrice",
-              "Non-humain",
+              "Animal anthropomorphe",
               "Fumeur"
             ],
             "role": [
@@ -14688,7 +14759,7 @@
             "physique": {
               "Grand": 3,
               "Cicatrice": 2,
-              "Non-humain": 2,
+              "Animal anthropomorphe": 3,
               "Fumeur": 3
             },
             "role": {
