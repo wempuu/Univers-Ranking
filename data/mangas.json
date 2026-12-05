@@ -2090,6 +2090,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Grand": 2,
               "Cheveux colorés": 2,
               "Cornes": 3,
@@ -3311,6 +3312,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Grand": 2,
               "Corpulent": 2,
               "Cheveux roses": 2,
@@ -3442,6 +3444,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Yeux spéciaux": 3
             },
             "role": {
@@ -3553,6 +3556,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Grand": 2,
               "Cheveux gris / blancs": 2,
               "Borgne": 2
@@ -4551,6 +4555,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Cheveux bleus": 2
             },
             "role": {
@@ -5148,6 +5153,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Lunettes": 3
             },
             "role": {
@@ -5917,6 +5923,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Cheveux blonds": 2,
               "Queue": 2,
               "Animal anthropomorphe": 3
@@ -7478,6 +7485,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Enfant": 3
             },
             "style-de-combat": {
@@ -11177,6 +11185,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
@@ -16691,6 +16700,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Enfant": 3,
               "Cheveux roses": 2
             },
@@ -18938,6 +18948,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Yeux spéciaux": 2,
               "Tenue traditionnelle": 2
             },
@@ -20390,6 +20401,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Femme": 2,
               "Petit": 2,
               "Cheveux gris / blancs": 2
             },

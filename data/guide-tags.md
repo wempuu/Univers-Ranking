@@ -90,7 +90,7 @@ Raretés impossibles :
 - MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatoué
 - MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
 - MAX ⭐⭐ : Vol, Projectiles
-- MIN ⭐⭐ : Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
+- MIN ⭐⭐ : Femme, Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
 - MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance, Hache
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
@@ -152,8 +152,8 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
 ### Physique
 
 - **Femme** : le perso est féminin (il n'y a pas de tag Homme).
-  - ⭐ : cas général.
-  - ⭐⭐ : la féminité est au cœur du perso.
+  - ⭐ : jamais.
+  - ⭐⭐ : cas général, ou la féminité est au cœur du perso.
   - ⭐⭐⭐ : le perso fait partie des personnages principaux (ex. Nami, Robin, Sakura, Bulma, Rukia,
     Orihime) ou est reconnu comme une femme iconique des mangas (ex. Boa Hancock, Mereoleona Vermillion ;
     cela reste très rare).
