@@ -540,8 +540,8 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ : le perso est connu pour avoir des enfants, sans que ce soit important pour l'histoire (ex.
     Krilin).
   - ⭐⭐ : le perso ou ses enfants sont importants pour l'histoire.
-  - ⭐⭐⭐ : le perso est un protagoniste qui a des enfants, ou un parent du protagoniste ou du
-    deutéragoniste.
+  - ⭐⭐⭐ : le perso est un protagoniste qui a des enfants, un parent du protagoniste ou du
+    deutéragoniste, ou un grand-parent du protagoniste (ex. Garp).
 - **Frère / Soeur** : le perso a un frère ou une sœur.
   - ⭐ : le perso est connu pour avoir un frère ou une sœur, sans que ce soit important pour l'histoire.
   - ⭐⭐ : le perso ou sa fratrie sont importants pour l'histoire.

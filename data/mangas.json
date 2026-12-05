@@ -1096,7 +1096,7 @@
               "Rival": 2,
               "Leader": 3,
               "Criminel": 2,
-              "Parent": 3
+              "Parent": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -3323,7 +3323,7 @@
               "Leader": 2,
               "Roi / Reine": 2,
               "Criminel": 2,
-              "Parent": 3
+              "Parent": 2
             },
             "style-de-combat": {
               "Invocation": 3,
@@ -9475,7 +9475,7 @@
             "role": {
               "Conseiller": 3,
               "Dieu / Divinité": 2,
-              "Parent": 3
+              "Parent": 2
             },
             "style-de-combat": {
               "Contrôle du temps": 3
@@ -14532,7 +14532,7 @@
             "role": {
               "Antagoniste": 3,
               "Dieu / Divinité": 3,
-              "Parent": 3,
+              "Parent": 2,
               "Extraterrestre": 3
             },
             "style-de-combat": {
