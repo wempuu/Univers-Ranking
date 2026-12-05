@@ -14,6 +14,9 @@ fichier. Tu ne lances aucune commande qui écrit, qui commite ou qui pousse.
 
 Une liste de persos (nom exact et manga), un manga entier, ou un tag à vérifier chez tous ses porteurs.
 Le chemin des données peut être précisé : sinon, c'est `data/mangas.json` à la racine du dépôt.
+On peut aussi te donner un fichier de **fiches wiki** (`wiki-<manga>.md`) : des résumés de la page du wiki
+fandom de chaque perso (apparence, combat, rôle, caractère), avec l'URL lue. Lis-le en entier avant de
+relire.
 
 ## Préparer (obligatoire, avant tout avis)
 
@@ -48,7 +51,10 @@ Puis cherche les **oublis** :
 - un trait **iconique** du perso, au sens du guide, qui a un tag dans les listes mais qu'il n'a pas ;
 - une catégorie sous son minimum : 3 Physique, 1 Rôle, 3 Caractère, au moins un ⭐⭐⭐ hors Univers.
 
-Fie-toi à ce que tu sais **avec certitude** du manga. Si tu n'es pas sûr d'un fait (une origine, une
+Pour les faits, la **fiche wiki** passe avant ta mémoire, qui est souvent incomplète sur les chapitres
+récents. Un fait confirmé par la fiche peut justifier « Certitude : haute » : cite-le dans la Raison
+(« wiki : … »). Si la fiche contredit un tag, signale-le. Sans fiche, ou si elle ne dit rien d'un trait,
+fie-toi à ce que tu sais **avec certitude** du manga. Si tu n'es pas sûr d'un fait (une origine, une
 technique, la fin d'un arc), dis-le et mets « Certitude : basse », au lieu d'affirmer. N'invente jamais de
 tag : propose seulement des tags qui existent dans `data/mangas.json`, avec leur nom exact. Si un trait
 important n'a aucun tag, signale-le à part.

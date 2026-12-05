@@ -84,8 +84,35 @@ Puis :
    - si tu ne peux pas la télécharger, demande le fichier à l'utilisateur. Range-le au format AniList :
      portrait 2:3 en 460×690, tête vers le haut, dans `images/persos/<manga>/<slug>.jpg`, sans
      `imageSource`.
-4. **Les tags** : choisis-les uniquement d'après le guide, avec les noms exacts, accents compris, des
-   listes de `data/mangas.json` :
+4. **La fiche wiki** : avant de tagger, lis la page du perso sur le wiki fandom de la série. Ta mémoire
+   est souvent incomplète ou fausse sur les chapitres récents : le wiki fait foi pour les faits.
+   - Wikis : One Piece `https://onepiece.fandom.com/wiki/<Nom>`, Dragon Ball `dragonball.fandom.com`,
+     Naruto `naruto.fandom.com`, Bleach `bleach.fandom.com`, Hunter x Hunter `hunterxhunter.fandom.com`.
+     Le nom de page est le nom anglais, espaces remplacés par `_` (ex. `Scopper_Gaban`). Pour un nouveau
+     manga, trouve son wiki fandom. Si la page n'existe pas, cherche le nom anglais avec la recherche du
+     wiki.
+   - Lis la page avec le **navigateur intégré** (outils `mcp__Claude_Browser__*`). Les wikis fandom
+     refusent WebFetch (erreur 402), et l'accès à leur API par script est bloqué par la protection de
+     Claude Code : ne les essaie pas.
+     - Ouvre la première page avec `preview_start` et `url`, puis les suivantes avec `navigate` dans le
+       même onglet.
+     - Lis le texte de l'article avec `javascript_tool` :
+       `document.querySelector('.mw-parser-output').innerText`, découpé en morceaux d'environ 12 000
+       caractères (`.slice(a, b)`) si la page est longue. `get_page_text` coupe la page à sa limite.
+     - Les parties utiles sont l'encadré du début (affiliations, métier, statut), Appearance,
+       Personality, Relationships et Abilities and Powers.
+     - Le site est autorisé une fois par l'utilisateur. Si le navigateur ou la page est refusé, dis-le
+       et tague de mémoire.
+   - Fais toi-même un résumé factuel en français, rangé ainsi : **Apparence** (taille, carrure, cheveux
+     et leur couleur, barbe, moustache, cornes, cicatrices, lunettes, membre perdu, tenue, accessoires),
+     **Combat** (armes, pouvoirs, fruit du démon et son type, techniques, Haki), **Rôle** (affiliations,
+     titres, métier, rangs, famille, ennemi ou allié du héros, emprisonnement), **Caractère**.
+   - Enregistre ces résumés dans un fichier de ton scratchpad, un bloc par perso avec l'URL lue :
+     `wiki-<manga>.md`. Le relecteur le lira aussi : il n'a pas le navigateur.
+   - Si le wiki contredit ta mémoire, suis le wiki. Si le wiki ne dit rien d'un trait, ne l'invente pas.
+   - Si aucune page n'est lisible, tague de mémoire et dis-le à l'utilisateur.
+5. **Les tags** : choisis-les uniquement d'après le guide et la fiche wiki, avec les noms exacts, accents
+   compris, des listes de `data/mangas.json` :
    - catégories `physique`, `role`, `style-de-combat`, `caractere`, `univers` ;
    - au moins 3 tags Physique, 1 Rôle, 3 Caractère, et au moins un tag ⭐⭐⭐ hors Univers ;
    - 10 tags maximum par catégorie, et environ 5 tags ⭐⭐⭐ hors Univers ;
@@ -130,7 +157,8 @@ univers|Pilier
 4. **Relecture** : lance le subagent `relecteur-tags` (outil Agent, `subagent_type: "relecteur-tags"`) sur
    les persos ajoutés, en lui donnant :
    - leurs noms exacts et leur manga ;
-   - le chemin de `data/mangas.json` si tu travailles dans un worktree.
+   - le chemin de `data/mangas.json` si tu travailles dans un worktree ;
+   - le chemin du fichier `wiki-<manga>.md` de l'étape 4.4.
    Au-delà d'une vingtaine de persos, lance plusieurs relecteurs en parallèle, un par groupe ou par tranche
    d'une quinzaine.
    - Applique toi-même ses remarques de certitude **haute** quand elles corrigent clairement une erreur
