@@ -3647,6 +3647,56 @@
           }
         },
         {
+          "name": "Scopper Gaban",
+          "group": "pirates",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b216702-aXhFfRg9vHcb.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Musclé",
+              "Cheveux gris / blancs"
+            ],
+            "role": [
+              "Allié",
+              "Bras droit",
+              "Criminel"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Fêtard"
+            ],
+            "univers": [
+              "Pirate",
+              "Équipage de Roger"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 2
+            },
+            "role": {
+              "Bras droit": 3
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Loyal": 2,
+              "Fêtard": 2
+            },
+            "univers": {
+              "Pirate": 2,
+              "Équipage de Roger": 2
+            }
+          }
+        },
+        {
           "name": "Imu",
           "group": "marine",
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128130-X9N46ajhSMOi.png",
