@@ -127,11 +127,24 @@ univers|Pilier
    piste à l'utilisateur, mais ne force pas de rareté sans son accord.
 3. Pour un nouveau manga, ouvre l'aperçu (`.claude/launch.json`) et vérifie la carte du catalogue, la
    liste des persos et une fiche perso, en lisant la page. Vérifie aussi que les images s'affichent.
+4. **Relecture** : lance le subagent `relecteur-tags` (outil Agent, `subagent_type: "relecteur-tags"`) sur
+   les persos ajoutés, en lui donnant :
+   - leurs noms exacts et leur manga ;
+   - le chemin de `data/mangas.json` si tu travailles dans un worktree.
+   Au-delà d'une vingtaine de persos, lance plusieurs relecteurs en parallèle, un par groupe ou par tranche
+   d'une quinzaine.
+   - Applique toi-même ses remarques de certitude **haute** quand elles corrigent clairement une erreur
+     d'après le guide : un tag qui contredit sa définition, ou une rareté interdite. Passe par
+     `ajouter.ps1` ou par une modification ciblée de `data/mangas.json`, puis relance `verifier.ps1`.
+   - Garde les autres remarques (certitude moyenne ou basse, choix discutables, tags manquants) pour les
+     montrer à l'utilisateur. Ne les applique pas sans son accord.
 
 ## 7. Terminer
 
 1. **Montre à l'utilisateur** :
    - les persos ajoutés, par groupe, avec leurs tags ⭐⭐⭐ ;
+   - ce que le relecteur a corrigé, et ses remarques restantes en tableau, pour que l'utilisateur
+     tranche ;
    - les cas douteux et ce qui manque (tags Physique, jamais tirés) ;
    - le nombre de paires avant et après.
 2. **Mets `CLAUDE.md` à jour**, dans le paragraphe sur `data/mangas.json` : persos ajoutés avec la date,
