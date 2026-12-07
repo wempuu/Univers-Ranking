@@ -9,6 +9,7 @@ Historique complet des décisions de l'utilisateur sur le site : le contenu de `
 ## Nouvelles décisions (depuis le 2026-12-07)
 
 - 2026-12-07 — `CLAUDE.md` allégé : l'historique a été déplacé dans ce fichier (principe « bureau court, armoire lue à la demande », vidéo second cerveau de Melvynx). Raison : le fichier faisait ~48 000 caractères chargés à chaque conversation.
+- 2026-12-07 — Fusion de Design dans main : l'historique ci-dessous a été recopié depuis le `CLAUDE.md` de main pour garder les notes du 2026-12-05 (Harald, Scopper Gaban, tag Hache, relecture wiki de tous les persos, couleurs de cheveux MAX ⭐⭐, bandeaux qui ne sont plus des Couvre-chef…). Raison : le `CLAUDE.md` allégé avait été préparé à partir d'une version plus ancienne.
 
 ## Historique (ancien CLAUDE.md, 2026-12-07)
 ### Project
