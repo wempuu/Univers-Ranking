@@ -23,16 +23,15 @@ Le chemin des données peut être précisé : sinon, c'est `data/mangas.json` à
    - la définition de **chaque** tag avec ses lignes ⭐ / ⭐⭐ / ⭐⭐⭐ et ses cas particuliers.
    C'est ta seule référence pour le sens d'un tag. Une ligne « ⭐ : jamais » veut dire que cette rareté est
    interdite.
-2. Lis dans `CLAUDE.md` les décisions de l'utilisateur sur les tags. Ce sont des choix validés : ne les
-   signale pas comme des erreurs. Exemples : le rôle Antagoniste ⭐ des subordonnés, Laser ⭐⭐⭐ réservé
-   aux vrais lasers, les Espada, les Capitaines.
-3. Si le fichier `C:\Users\iluff\Documents\SecondCerveau\01-Site-mini-jeux\decisions.md` existe, lis-le
-   aussi, pour la même raison.
-4. Pour chaque perso à relire, lance :
+2. Lis `CLAUDE.md` puis `docs/decisions.md` : ce dernier contient toutes les décisions de l'utilisateur
+   sur les tags. Ce sont des choix validés : ne les signale pas comme des erreurs. Exemples : le rôle
+   Antagoniste ⭐ des subordonnés, Laser ⭐⭐⭐ réservé aux vrais lasers, les Espada, les Capitaines.
+   Certaines vieilles notes y sont obsolètes : `data/guide-tags.md` prime.
+3. Pour chaque perso à relire, lance :
    `powershell -NoProfile -ExecutionPolicy Bypass -File .claude/skills/verifier-tags/verifier.ps1 -Fiche "<nom>"`
    Ajoute `-Data <chemin>` si on t'a donné un autre fichier. Tu obtiens ses tags par catégorie, avec leurs
    raretés, et ses partenaires Undercover.
-5. Pour juger un trait partagé par un groupe, regarde aussi la fiche de un ou deux persos comparables du
+4. Pour juger un trait partagé par un groupe, regarde aussi la fiche de un ou deux persos comparables du
    même groupe. Exemples : les autres Kage, les autres membres de l'Akatsuki, les autres Capitaines. Les
    traits communs doivent avoir la même rareté chez tous.
 
