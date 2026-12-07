@@ -20,8 +20,8 @@ Chaque script décrit ses options dans son en-tête.
 ## 1. Préparer
 
 1. Lis **en entier** `data/guide-tags.md`, avec les définitions de chaque tag et les règles fixes. Relis
-   aussi les règles sur les persos, les images et les groupes dans `CLAUDE.md`. Elles priment sur tes
-   habitudes.
+   aussi les règles sur les persos, les images et les groupes dans `CLAUDE.md`, et l'historique du
+   manga concerné dans `docs/decisions.md`. Elles priment sur tes habitudes.
 2. Lance `git pull`. Les éditeurs en ligne publient directement sur GitHub, donc la copie locale est
    souvent en retard.
 3. Le site est servi depuis `main`, donc les données doivent y arriver. Si la branche actuelle n'est pas
@@ -189,10 +189,11 @@ univers|Pilier
      tranche ;
    - les cas douteux et ce qui manque (tags Physique, jamais tirés) ;
    - le nombre de paires avant et après.
-2. **Mets `CLAUDE.md` à jour**, dans le paragraphe sur `data/mangas.json` : persos ajoutés avec la date,
-   groupes, tags Univers, id AniList de l'oeuvre et de l'affiche, et numéro de version si
-   `catalogue.html` ou `common.js` a changé.
+2. **Note l'ajout dans `docs/decisions.md`**, section « Nouvelles décisions », daté : persos ajoutés,
+   groupes, tags Univers, id AniList de l'oeuvre et de l'affiche, et décisions de l'utilisateur avec leur
+   raison. Dans `CLAUDE.md`, mets seulement à jour le « currently v=N » si `catalogue.html` ou
+   `common.js` a changé.
 3. **Commite**, avec un message en anglais comme les autres commits du dépôt. Demande ensuite à
    l'utilisateur avant **chaque** `git push`.
-4. **Tiens le récit du coffre** en silence : journal, décisions, contexte. Un nouveau manga avec ses persos
+4. **Tiens l'historique à jour** en silence dans `docs/decisions.md` (étape 2). Un nouveau manga avec ses persos
    est un gros ajout : dis-le en une phrase courte.
