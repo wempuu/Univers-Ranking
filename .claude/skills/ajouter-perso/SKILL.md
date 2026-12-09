@@ -59,6 +59,10 @@ Puis :
    - une ligne `@manga|slug|Titre|id:Libellé;id:Libellé` ;
    - une ligne `@tag|univers|Nom` par tag Univers, ajouté à la fin de la liste.
 3. **`catalogue.html`** : ajoute une carte `<a class="card manga">` à la fin de la grille `.grid`.
+   Place-la juste après la dernière carte existante, avant le `</div>` qui ferme `<div class="grid">`,
+   avec Edit sur ce passage précis. Ne la place pas avec un script qui cherche le premier `</a>` ou
+   `</div>` du fichier : l'en-tête en contient aussi, et la carte s'est déjà retrouvée hors de la
+   grille, en énorme au-dessus des autres.
    Recopie exactement le format des cartes existantes :
    - `href="personnages.html?manga=<slug>"` et `style="--c1:<couleur>"` ;
    - l'`img.cover` avec l'affiche et `alt="Affiche de <titre de l'anime>"` ;
@@ -167,6 +171,9 @@ univers|Pilier
    piste à l'utilisateur, mais ne force pas de rareté sans son accord.
 3. Pour un nouveau manga, ouvre l'aperçu (`.claude/launch.json`) et vérifie la carte du catalogue, la
    liste des persos et une fiche perso, en lisant la page. Vérifie aussi que les images s'affichent.
+   Pour la carte, vérifie dans la page (`javascript_tool`) qu'elle est dans la grille et en dernier :
+   `document.querySelector('.grid > a.card:last-child').href` doit finir par `manga=<slug>`, et
+   `document.querySelectorAll('main a.card:not(.grid > a)').length` doit valoir 0.
 4. **Relecture** : lance le subagent `relecteur-tags` (outil Agent, `subagent_type: "relecteur-tags"`) sur
    les persos ajoutés, en lui donnant :
    - leurs noms exacts et leur manga ;
