@@ -1112,3 +1112,13 @@ que les Alters, au plus One for All) ni de race.
 **Fairy Tail**
 - **Fairy Tail**, **Sabertooth**, **Lamia Scale**, **Blue Pegasus**, **Mermaid Heel**, **Crime Sorcière**, **Phantom Lord**, **Grimoire Heart**, **Oración Seis**, **Tartaros**, **Spriggan 12** : membre (actuel ou ancien) de cette guilde ou de ce groupe. ⭐⭐⭐ si l'appartenance fait partie de l'identité du perso ; ⭐⭐ pour un membre important mais moins associé à ce groupe ; ⭐ pour un ancien membre passé brièvement.
 - **Chasseur de dragons** (Dragon Slayer), **Chasseur de démons** (Devil Slayer), **Mage stellaire** (magie des esprits célestes), **Take Over**, **Magie de création** (Ice Make…) : type de magie du perso. ⭐⭐⭐ si c'est sa magie principale ; ⭐⭐ si c'est une magie secondaire qu'il utilise souvent ; ⭐ s'il ne l'utilise que rarement.
+
+**Jujutsu Kaisen**
+- **Lycée de Tokyo**, **Lycée de Kyoto** : élève, professeur ou ancien élève de cette école d'exorcisme. ⭐⭐⭐ si l'école fait partie de l'identité du perso ; ⭐⭐ pour un membre moins associé à l'école ; ⭐ pour un ancien élève qui l'a quittée.
+- **Clan Zenin**, **Clan Gojo**, **Clan Kamo** : membre de ce clan d'exorcistes par le sang. ⭐⭐⭐ si le clan est au cœur de l'histoire du perso ; ⭐⭐ sinon ; ⭐ s'il en est issu sans que ça compte dans son histoire.
+- **Fléau** : esprit maudit né des émotions négatives (Mahito, Jogo). ⭐⭐⭐ pour un fléau à part entière ; ⭐⭐ pour un perso à moitié fléau (Choso) ou un humain devenu fléau.
+- **Exorciste** : perso qui pratique l'exorcisme (sorcier du jujutsu). ⭐⭐ pour un exorciste en activité ; ⭐ pour un perso qui a quitté le métier ou qui n'exorcise presque pas.
+- **Exorciste maudit** : sorcier qui utilise son énergie occulte contre les autres, du côté des fléaux (Geto, Kenjaku). ⭐⭐⭐ si c'est son identité ; ⭐⭐ s'il l'a été un temps.
+- **Réceptacle** : perso dont le corps accueille un fléau ou un autre esprit (Yuji, Megumi). ⭐⭐⭐ si c'est central dans son histoire ; ⭐⭐ sinon.
+- **Extension du territoire** : le perso a déjà déployé une extension du territoire. ⭐⭐⭐ si elle est iconique (Gojo, Sukuna) ; ⭐⭐ sinon ; ⭐ pour une extension incomplète ou simple.
+- **Grade spécial** : exorciste, fléau ou objet maudit de grade spécial. ⭐⭐⭐ pour tous ceux qui ont le tag.

@@ -19,6 +19,7 @@ const MANGA_STYLE = {
   "bleach": { kana: "ブリーチ", color: "#00e5ff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png" },
   "hunter-x-hunter": { kana: "ハンター×ハンター", color: "#3dff8f", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png" }, // affiche de HUNTER×HUNTER (2011)
   "fairy-tail": { kana: "フェアリーテイル", color: "#a66bff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20626-9LTreIofBgnu.jpg" }, // affiche de FAIRY TAIL (2014)
+  "jujutsu-kaisen": { kana: "ジュジュツカイセン", color: "#4a6dff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg" },
 };
 
 // Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }

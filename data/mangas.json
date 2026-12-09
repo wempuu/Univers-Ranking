@@ -332,7 +332,18 @@
         "Chasseur de démons",
         "Mage stellaire",
         "Take Over",
-        "Magie de création"
+        "Magie de création",
+        "Lycée de Tokyo",
+        "Lycée de Kyoto",
+        "Clan Zenin",
+        "Clan Gojo",
+        "Clan Kamo",
+        "Fléau",
+        "Exorciste",
+        "Exorciste maudit",
+        "Réceptacle",
+        "Extension du territoire",
+        "Grade spécial"
       ]
     }
   },
@@ -23257,6 +23268,1946 @@
             },
             "univers": {
               "Magie de création": 3
+            }
+          }
+        }
+      ]
+    },
+    "jujutsu-kaisen": {
+      "title": "Jujutsu Kaisen",
+      "groups": [
+        {
+          "id": "tokyo",
+          "label": "Lycée de Tokyo"
+        },
+        {
+          "id": "kyoto",
+          "label": "Lycée de Kyoto"
+        },
+        {
+          "id": "ennemis",
+          "label": "Fléaux et ennemis"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Yuji Itadori",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux roses",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Protagoniste",
+              "Élève",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Régénération",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Manipulation des âmes"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Courageux",
+              "Naïf",
+              "Altruiste",
+              "Déterminé",
+              "Protecteur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste",
+              "Réceptacle",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Cicatrice": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Élève": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
+              "Régénération": 2,
+              "Super-force": 2,
+              "Super-vitesse": 2,
+              "Durabilité": 2,
+              "Manipulation des âmes": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Altruiste": 3,
+              "Déterminé": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2,
+              "Réceptacle": 3,
+              "Extension du territoire": 2,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Megumi Fushiguro",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
+          "tags": {
+            "physique": [
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Héritier / Héritière",
+              "Orphelin",
+              "Deutéragoniste",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Invocation",
+              "Contrôle des ténèbres",
+              "Contrôle des animaux",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Colérique",
+              "Intelligent",
+              "Protecteur",
+              "Pessimiste",
+              "Froid"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Clan Zenin",
+              "Exorciste",
+              "Réceptacle",
+              "Extension du territoire"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Allié": 2,
+              "Élève": 2,
+              "Héritier / Héritière": 2,
+              "Orphelin": 2,
+              "Deutéragoniste": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Invocation": 3,
+              "Contrôle des ténèbres": 3,
+              "Contrôle des animaux": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Intelligent": 2,
+              "Protecteur": 2,
+              "Froid": 3
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Clan Zenin": 2,
+              "Exorciste": 2,
+              "Réceptacle": 3
+            }
+          }
+        },
+        {
+          "name": "Nobara Kugisaki",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133700-f6sOO3TcgLV6.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roux",
+              "Borgne",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Tritagoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Explosions",
+              "Marteau",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Altruiste",
+              "Déterminé",
+              "Impulsif",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux roux": 2,
+              "Borgne": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Explosions": 2,
+              "Marteau": 3,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Déterminé": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Satoru Gojo",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux gris / blancs",
+              "Lunettes",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Prisonnier",
+              "Noble"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Régénération",
+              "Contrôle de l'espace",
+              "Battle IQ",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Arrogant",
+              "Charismatique",
+              "Protecteur",
+              "Provocateur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Clan Gojo",
+              "Exorciste",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Lunettes": 2,
+              "Yeux spéciaux": 3
+            },
+            "role": {
+              "Maître / Mentor": 3,
+              "Prisonnier": 2,
+              "Noble": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Régénération": 2,
+              "Contrôle de l'espace": 3,
+              "Battle IQ": 2,
+              "Pouvoir oculaire": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Arrogant": 3,
+              "Charismatique": 3,
+              "Protecteur": 2,
+              "Provocateur": 2,
+              "Nonchalant": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Clan Gojo": 3,
+              "Exorciste": 2,
+              "Extension du territoire": 3,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Yuta Okkotsu",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg",
+          "tags": {
+            "physique": [
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Invocation",
+              "Régénération",
+              "Copie",
+              "Soin",
+              "Fantômes / Esprits"
+            ],
+            "caractere": [
+              "Timide",
+              "Altruiste",
+              "Déterminé",
+              "Solitaire",
+              "Protecteur",
+              "Romantique",
+              "Travailleur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Clan Gojo",
+              "Exorciste",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Invocation": 2,
+              "Régénération": 2,
+              "Copie": 3,
+              "Soin": 3,
+              "Fantômes / Esprits": 2
+            },
+            "caractere": {
+              "Timide": 3,
+              "Altruiste": 2,
+              "Protecteur": 2,
+              "Romantique": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2,
+              "Extension du territoire": 2,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Maki Zenin",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Musclé",
+              "Cheveux verts",
+              "Lunettes",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Parent",
+              "Frère / Soeur",
+              "Noble déchu"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Épée",
+              "Katana",
+              "Arme perçante",
+              "Bâton",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Lance"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Déterminé",
+              "Vengeur",
+              "Froid",
+              "Travailleur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Clan Zenin",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux verts": 2,
+              "Lunettes": 2,
+              "Cicatrice": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Maître / Mentor": 2,
+              "Frère / Soeur": 2,
+              "Noble déchu": 3
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Épée": 2,
+              "Katana": 2,
+              "Arme perçante": 3,
+              "Bâton": 2,
+              "Super-force": 3,
+              "Super-vitesse": 2,
+              "Lance": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Courageux": 2,
+              "Déterminé": 3,
+              "Vengeur": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Clan Zenin": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Toge Inumaki",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157115-kdhRYQdVhH95.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Tatoué",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Contrôle du son",
+              "Contrôle corporel"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Protecteur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Tatoué": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Contrôle du son": 3,
+              "Contrôle corporel": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Altruiste": 2,
+              "Protecteur": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Panda",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137974-9qnK3DPrvLKh.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Animal anthropomorphe"
+            ],
+            "role": [
+              "Allié",
+              "Mascotte"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Transformation",
+              "Super-force",
+              "Durabilité",
+              "Battle IQ",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Intelligent",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Animal anthropomorphe": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Mascotte": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Transformation": 2,
+              "Super-force": 2,
+              "Durabilité": 2,
+              "Battle IQ": 2,
+              "Pouvoir animal": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Calme": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Kento Nanami",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux blonds",
+              "Lunettes",
+              "Costume"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arme contondante",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Colérique",
+              "Intelligent",
+              "Protecteur",
+              "Pessimiste",
+              "Froid"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Lunettes": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Arme contondante": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Calme": 2,
+              "Protecteur": 2,
+              "Pessimiste": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 2,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Kinji Hakari",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197584-fK7Jc6DLfx7e.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux blonds",
+              "Uniforme militaire",
+              "Peau mate"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Criminel",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Régénération",
+              "Super-force"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Égoïste",
+              "Impulsif",
+              "Stratège",
+              "Excentrique",
+              "Provocateur",
+              "Cupide"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste",
+              "Extension du territoire"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Peau mate": 2
+            },
+            "role": {
+              "Mafia / Pègre": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Régénération": 3
+            },
+            "caractere": {
+              "Égoïste": 2,
+              "Impulsif": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Lycée de Tokyo": 2,
+              "Exorciste": 2,
+              "Extension du territoire": 3
+            }
+          }
+        },
+        {
+          "name": "Masamichi Yaga",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189237-ZxNJwVPL8DvW.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Barbu",
+              "Lunettes"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Invocation"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Protecteur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Lunettes": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Invocation": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Shoko Ieiri",
+          "group": "tokyo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b158154-UCqbiULli62P.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Fumeur"
+            ],
+            "role": [
+              "Allié",
+              "Médecin"
+            ],
+            "style-de-combat": [
+              "Soin",
+              "Non combattant"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Pessimiste",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Fumeur": 2
+            },
+            "role": {
+              "Médecin": 3
+            },
+            "style-de-combat": {
+              "Soin": 3,
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Lycée de Tokyo": 3
+            }
+          }
+        },
+        {
+          "name": "Aoi Todo",
+          "group": "kyoto",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux longs",
+              "Cicatrice",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Élève",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Téléportation",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Courageux",
+              "Intelligent",
+              "Excentrique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Lycée de Kyoto",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Musclé": 3,
+              "Cicatrice": 2,
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
+              "Téléportation": 3,
+              "Super-force": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Excentrique": 3,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Lycée de Kyoto": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Mai Zenin",
+          "group": "kyoto",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134168-FdWz5w2LqpeF.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Frère / Soeur",
+              "Sniper"
+            ],
+            "style-de-combat": [
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Protecteur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Lycée de Kyoto",
+              "Clan Zenin",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Frère / Soeur": 2,
+              "Sniper": 3
+            },
+            "style-de-combat": {
+              "Armes à feu": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Lycée de Kyoto": 3,
+              "Clan Zenin": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Kasumi Miwa",
+          "group": "kyoto",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156848-Rf0tuoQCNyZV.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux bleus",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Katana"
+            ],
+            "caractere": [
+              "Peureux",
+              "Protecteur",
+              "Pessimiste",
+              "Cupide",
+              "Travailleur"
+            ],
+            "univers": [
+              "Lycée de Kyoto",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux bleus": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Katana": 3
+            },
+            "caractere": {
+              "Peureux": 2,
+              "Pessimiste": 2,
+              "Cupide": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Lycée de Kyoto": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Noritoshi Kamo",
+          "group": "kyoto",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157866-UWDtYBoG71PD.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Leader",
+              "Héritier / Héritière",
+              "Ennemi devenu allié",
+              "Noble déchu"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Armes à distance",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Stratège"
+            ],
+            "univers": [
+              "Lycée de Kyoto",
+              "Clan Kamo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Héritier / Héritière": 2,
+              "Noble déchu": 2
+            },
+            "style-de-combat": {
+              "Armes à distance": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Stratège": 2
+            },
+            "univers": {
+              "Lycée de Kyoto": 3,
+              "Clan Kamo": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Utahime Iori",
+          "group": "kyoto",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157864-rejVYNx0kQZr.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cicatrice",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor"
+            ],
+            "style-de-combat": [
+              "Pouvoir musical"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Colérique",
+              "Protecteur",
+              "Fêtard"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Lycée de Kyoto",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cicatrice": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Pouvoir musical": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Colérique": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Lycée de Kyoto": 3,
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Ryomen Sukuna",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux roses",
+              "Tatoué",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Invocation",
+              "Régénération",
+              "Contrôle du feu",
+              "Contrôle de la foudre",
+              "Contrôle de l'espace",
+              "Super-force",
+              "Super-vitesse",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Gourmand",
+              "Provocateur"
+            ],
+            "univers": [
+              "Exorciste maudit",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Tatoué": 2,
+              "Yeux spéciaux": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 3
+            },
+            "style-de-combat": {
+              "Invocation": 2,
+              "Régénération": 3,
+              "Contrôle du feu": 2,
+              "Contrôle de l'espace": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Arrogant": 3,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Sadique": 3,
+              "Égoïste": 2,
+              "Gourmand": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Exorciste maudit": 3,
+              "Extension du territoire": 3,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Suguru Geto",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux longs",
+              "Bijoux / Piercings",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Religieux",
+              "Traître",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Invocation",
+              "Absorption d'énergie",
+              "Bâton",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Charismatique",
+              "Protecteur",
+              "Fanatique"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste",
+              "Exorciste maudit",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Bijoux / Piercings": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Criminel": 3,
+              "Religieux": 3,
+              "Traître": 3
+            },
+            "style-de-combat": {
+              "Invocation": 3,
+              "Absorption d'énergie": 2,
+              "Bâton": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Charismatique": 3,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Exorciste maudit": 3,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Kenjaku",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b289584-KndGudJZm5Ik.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Scientifique",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Invocation",
+              "Régénération",
+              "Absorption d'énergie",
+              "Contrôle de la gravité",
+              "Scellement",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Égoïste",
+              "Curieux",
+              "Stratège",
+              "Mystérieux",
+              "Provocateur"
+            ],
+            "univers": [
+              "Clan Kamo",
+              "Exorciste maudit",
+              "Extension du territoire"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Criminel": 2,
+              "Scientifique": 2,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Invocation": 3,
+              "Régénération": 2,
+              "Absorption d'énergie": 2,
+              "Contrôle de la gravité": 3,
+              "Scellement": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Manipulateur": 3,
+              "Curieux": 2,
+              "Stratège": 3,
+              "Mystérieux": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Clan Kamo": 2,
+              "Exorciste maudit": 3,
+              "Extension du territoire": 2
+            }
+          }
+        },
+        {
+          "name": "Mahito",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133702-Y7JRG5vAvjIL.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux bleus",
+              "Cicatrice",
+              "Non-humain",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Invocation",
+              "Transformation",
+              "Régénération",
+              "Clones",
+              "Modification corporelle",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Manipulation des âmes",
+              "Contrôle corporel"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Manipulateur",
+              "Sadique",
+              "Loyal",
+              "Curieux",
+              "Provocateur"
+            ],
+            "univers": [
+              "Fléau",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Cicatrice": 3,
+              "Non-humain": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Invocation": 2,
+              "Régénération": 2,
+              "Clones": 2,
+              "Modification corporelle": 3,
+              "Durabilité": 2,
+              "Manipulation des âmes": 3,
+              "Contrôle corporel": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Manipulateur": 3,
+              "Sadique": 3,
+              "Curieux": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Fléau": 3,
+              "Extension du territoire": 2,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Jogo",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156991-niYjdp9CxO4w.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Non-humain",
+              "Cape",
+              "Yeux spéciaux",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Invocation",
+              "Contrôle du feu",
+              "Laser",
+              "Super-vitesse",
+              "Durabilité",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Intelligent",
+              "Loyal",
+              "Déterminé"
+            ],
+            "univers": [
+              "Fléau",
+              "Extension du territoire",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Non-humain": 2,
+              "Cape": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Invocation": 2,
+              "Contrôle du feu": 3
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Arrogant": 3,
+              "Déterminé": 2
+            },
+            "univers": {
+              "Fléau": 3,
+              "Extension du territoire": 2,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Hanami",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b172743-4Y5SXqED6A3G.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Non-humain",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Régénération",
+              "Contrôle des plantes",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fléau",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Non-humain": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 2,
+              "Régénération": 2,
+              "Contrôle des plantes": 3,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fléau": 3,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Choso",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Non-humain",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Ennemi devenu allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Poison",
+              "Durabilité",
+              "Battle IQ",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Loyal",
+              "Stratège",
+              "Protecteur",
+              "Vengeur"
+            ],
+            "univers": [
+              "Clan Kamo",
+              "Fléau",
+              "Exorciste",
+              "Exorciste maudit",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Non-humain": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 3,
+              "Frère / Soeur": 3
+            },
+            "style-de-combat": {
+              "Poison": 2,
+              "Durabilité": 2,
+              "Battle IQ": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 2,
+              "Stratège": 2,
+              "Protecteur": 3,
+              "Vengeur": 2
+            },
+            "univers": {
+              "Fléau": 2,
+              "Exorciste maudit": 2,
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Toji Fushiguro",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cicatrice",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Assassin",
+              "Criminel",
+              "Parent",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Katana",
+              "Arme Tranchante",
+              "Armes à feu",
+              "Invocation",
+              "Fils / Chaînes",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Stratège",
+              "Froid",
+              "Nonchalant",
+              "Cupide"
+            ],
+            "univers": [
+              "Clan Zenin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Assassin": 2,
+              "Criminel": 2,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Katana": 2,
+              "Arme Tranchante": 2,
+              "Armes à feu": 2,
+              "Fils / Chaînes": 2,
+              "Super-force": 3,
+              "Super-vitesse": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2,
+              "Stratège": 2,
+              "Froid": 2,
+              "Nonchalant": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Clan Zenin": 3
+            }
+          }
+        },
+        {
+          "name": "Yuki Tsukumo",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b196502-aBvtPFr9lGm2.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Grand",
+              "Cheveux blonds"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Invocation",
+              "Régénération",
+              "Contrôle de la gravité",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Déterminé",
+              "Excentrique",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Exorciste",
+              "Grade spécial"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
+              "Invocation": 2,
+              "Régénération": 2,
+              "Contrôle de la gravité": 2,
+              "Super-force": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Excentrique": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Grade spécial": 3
+            }
+          }
+        },
+        {
+          "name": "Mei Mei",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157215-I3TQJu8nkDwD.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux bleus"
+            ],
+            "role": [
+              "Allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Contrôle des animaux",
+              "Battle IQ",
+              "Hache"
+            ],
+            "caractere": [
+              "Calme",
+              "Égoïste",
+              "Stratège",
+              "Cupide"
+            ],
+            "univers": [
+              "Lycée de Tokyo",
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux bleus": 2
+            },
+            "role": {
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Contrôle des animaux": 2,
+              "Battle IQ": 2,
+              "Hache": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Égoïste": 2,
+              "Cupide": 3
+            },
+            "univers": {
+              "Exorciste": 2
+            }
+          }
+        },
+        {
+          "name": "Hiromi Higuruma",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b248818-G9R6TqqElpvG.png",
+          "tags": {
+            "physique": [
+              "Costume",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Invocation",
+              "Scellement",
+              "Marteau",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Exorciste",
+              "Extension du territoire"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Costume": 2,
+              "Nez remarquable": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Scellement": 2,
+              "Marteau": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Intelligent": 3
+            },
+            "univers": {
+              "Extension du territoire": 3
+            }
+          }
+        },
+        {
+          "name": "Hajime Kashimo",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b248143-w5ZilMdkvpbe.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux bleus",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Transformation",
+              "Contrôle de la foudre",
+              "Bâton",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Déterminé",
+              "Solitaire",
+              "Provocateur"
+            ],
+            "univers": [
+              "Exorciste"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
+              "Contrôle de la foudre": 3,
+              "Bâton": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Déterminé": 2,
+              "Solitaire": 2
+            }
+          }
+        },
+        {
+          "name": "Naoya Zenin",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b208204-1CoWbBOC2Jqr.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Bijoux / Piercings",
+              "Non-humain",
+              "Masque",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Héritier / Héritière",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Transformation",
+              "Super-vitesse",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Sadique",
+              "Égoïste",
+              "Vengeur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Clan Zenin",
+              "Fléau",
+              "Exorciste",
+              "Extension du territoire"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Bijoux / Piercings": 2,
+              "Non-humain": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Héritier / Héritière": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Super-vitesse": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Arrogant": 3,
+              "Égoïste": 2,
+              "Vengeur": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Clan Zenin": 3,
+              "Fléau": 2,
+              "Exorciste": 2,
+              "Extension du territoire": 2
             }
           }
         }
