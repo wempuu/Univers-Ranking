@@ -1108,3 +1108,7 @@ que les Alters, au plus One for All) ni de race.
 - **Garde royal**
 - **Kuruta**
 - **Nen : Renforcement**, **Nen : Émission**, **Nen : Transformation**, **Nen : Manipulation**, **Nen : Matérialisation**, **Nen : Spécialisation** : type de Nen, seulement s'il est confirmé ou se déduit d'une capacité montrée ; toujours ⭐⭐⭐.
+
+**Fairy Tail**
+- **Fairy Tail**, **Sabertooth**, **Lamia Scale**, **Blue Pegasus**, **Mermaid Heel**, **Crime Sorcière**, **Phantom Lord**, **Grimoire Heart**, **Oración Seis**, **Tartaros**, **Spriggan 12** : membre (actuel ou ancien) de cette guilde ou de ce groupe. ⭐⭐⭐ si l'appartenance fait partie de l'identité du perso ; ⭐⭐ pour un membre important mais moins associé à ce groupe ; ⭐ pour un ancien membre passé brièvement.
+- **Chasseur de dragons** (Dragon Slayer), **Chasseur de démons** (Devil Slayer), **Mage stellaire** (magie des esprits célestes), **Take Over**, **Magie de création** (Ice Make…) : type de magie du perso. ⭐⭐⭐ si c'est sa magie principale ; ⭐⭐ si c'est une magie secondaire qu'il utilise souvent ; ⭐ s'il ne l'utilise que rarement.

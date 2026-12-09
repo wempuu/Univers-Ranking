@@ -316,7 +316,23 @@
         "Nen : Transformation",
         "Nen : Manipulation",
         "Nen : Matérialisation",
-        "Nen : Spécialisation"
+        "Nen : Spécialisation",
+        "Fairy Tail",
+        "Sabertooth",
+        "Lamia Scale",
+        "Blue Pegasus",
+        "Mermaid Heel",
+        "Crime Sorcière",
+        "Phantom Lord",
+        "Grimoire Heart",
+        "Oración Seis",
+        "Tartaros",
+        "Spriggan 12",
+        "Chasseur de dragons",
+        "Chasseur de démons",
+        "Mage stellaire",
+        "Take Over",
+        "Magie de création"
       ]
     }
   },
@@ -20510,6 +20526,2737 @@
             },
             "univers": {
               "Nen : Renforcement": 3
+            }
+          }
+        }
+      ]
+    },
+    "fairy-tail": {
+      "title": "Fairy Tail",
+      "groups": [
+        {
+          "id": "fairy-tail",
+          "label": "Fairy Tail"
+        },
+        {
+          "id": "guildes",
+          "label": "Autres guildes"
+        },
+        {
+          "id": "ennemis",
+          "label": "Antagonistes"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Natsu Dragneel",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux roses",
+              "Cicatrice",
+              "Tatoué",
+              "Non-humain",
+              "Démon"
+            ],
+            "role": [
+              "Protagoniste",
+              "Rival",
+              "Élève",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Transformation",
+              "Contrôle du feu",
+              "Contrôle de la foudre",
+              "Absorption d'énergie",
+              "Pouvoir draconique",
+              "Pouvoir démoniaque",
+              "Super-force",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Courageux",
+              "Naïf",
+              "Loyal",
+              "Déterminé",
+              "Gourmand",
+              "Impulsif",
+              "Protecteur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Tatoué": 2,
+              "Démon": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Rival": 2,
+              "Élève": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Magie": 3,
+              "Transformation": 2,
+              "Contrôle du feu": 3,
+              "Absorption d'énergie": 2,
+              "Pouvoir draconique": 3,
+              "Pouvoir démoniaque": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Gourmand": 2,
+              "Impulsif": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Lucy Heartfilia",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Tatoué"
+            ],
+            "role": [
+              "Allié",
+              "Héritier / Héritière",
+              "Orphelin",
+              "Fugitif",
+              "Deutéragoniste"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Invocation",
+              "Transformation",
+              "Contrôle de l'eau",
+              "Fils / Chaînes"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Peureux",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Cupide"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Mage stellaire"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux blonds": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Orphelin": 2,
+              "Fugitif": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Magie": 2,
+              "Invocation": 3,
+              "Transformation": 2,
+              "Fils / Chaînes": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Mage stellaire": 3
+            }
+          }
+        },
+        {
+          "name": "Gray Fullbuster",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cicatrice",
+              "Tatoué",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Élève",
+              "Espion",
+              "Orphelin",
+              "Tritagoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Armes à distance",
+              "Magie",
+              "Contrôle de la glace"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux",
+              "Intelligent",
+              "Loyal",
+              "Protecteur",
+              "Vengeur",
+              "Excentrique",
+              "Provocateur",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Chasseur de démons",
+              "Magie de création"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 2,
+              "Tatoué": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 2,
+              "Élève": 2,
+              "Espion": 2,
+              "Orphelin": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Armes à distance": 2,
+              "Magie": 3,
+              "Contrôle de la glace": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Courageux": 2,
+              "Loyal": 2,
+              "Protecteur": 2,
+              "Vengeur": 2,
+              "Excentrique": 3,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Chasseur de démons": 2,
+              "Magie de création": 3
+            }
+          }
+        },
+        {
+          "name": "Erza Scarlet",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux rouges",
+              "Tatoué",
+              "Bijoux / Piercings",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Orphelin",
+              "Esclave / Opprimé",
+              "Tritagoniste"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Magie",
+              "Télékinésie",
+              "Vol",
+              "Super-force",
+              "Durabilité",
+              "Lames multiples",
+              "Lance"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Colérique",
+              "Courageux",
+              "Loyal",
+              "Déterminé",
+              "Gourmand",
+              "Charismatique",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux rouges": 2,
+              "Tatoué": 2,
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2,
+              "Orphelin": 2,
+              "Esclave / Opprimé": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Magie": 2,
+              "Télékinésie": 2,
+              "Durabilité": 2,
+              "Lames multiples": 3,
+              "Lance": 2
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Colérique": 2,
+              "Courageux": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Gourmand": 2,
+              "Charismatique": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Happy",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5188-1jTaic3aJ7Ds.jpg",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Tatoué",
+              "Ailes",
+              "Animal anthropomorphe"
+            ],
+            "role": [
+              "Allié",
+              "Mascotte"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Vol"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Loyal",
+              "Gourmand",
+              "Romantique",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tatoué": 2,
+              "Ailes": 2,
+              "Animal anthropomorphe": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Mascotte": 3
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Loyal": 2,
+              "Gourmand": 3,
+              "Romantique": 2,
+              "Provocateur": 2,
+              "Blagueur": 3
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Wendy Marvell",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28886-unO1rEi3zdyF.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Cheveux bleus",
+              "Cheveux roses",
+              "Tatoué"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Médecin",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Transformation",
+              "Contrôle du vent",
+              "Pouvoir draconique",
+              "Soin"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Intelligent",
+              "Naïf",
+              "Altruiste",
+              "Loyal",
+              "Romantique"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Lamia Scale",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Enfant": 2,
+              "Cheveux bleus": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Transformation": 2,
+              "Contrôle du vent": 3,
+              "Pouvoir draconique": 3,
+              "Soin": 3
+            },
+            "caractere": {
+              "Timide": 3,
+              "Naïf": 2,
+              "Altruiste": 2,
+              "Loyal": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Carla",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22723-tAU59GCaf2H4.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Tatoué",
+              "Ailes",
+              "Animal anthropomorphe"
+            ],
+            "role": [
+              "Allié",
+              "Héritier / Héritière",
+              "Mascotte"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Vol",
+              "Prémonition",
+              "Combat aux jambes",
+              "Métamorphose"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Arrogant",
+              "Intelligent",
+              "Protecteur",
+              "Froid"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Lamia Scale"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Tatoué": 2,
+              "Ailes": 2,
+              "Animal anthropomorphe": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Héritier / Héritière": 3,
+              "Mascotte": 2
+            },
+            "style-de-combat": {
+              "Prémonition": 3,
+              "Combat aux jambes": 2,
+              "Métamorphose": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Protecteur": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Juvia Lockser",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9719-xh4xqTV6byNl.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux bleus",
+              "Tatoué",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Orphelin",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle de l'eau",
+              "Modification corporelle"
+            ],
+            "caractere": [
+              "Calme",
+              "Timide",
+              "Altruiste",
+              "Loyal",
+              "Protecteur",
+              "Pessimiste",
+              "Excentrique",
+              "Romantique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Phantom Lord",
+              "Magie de création"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux bleus": 2,
+              "Tatoué": 2,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de l'eau": 3,
+              "Modification corporelle": 2
+            },
+            "caractere": {
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Protecteur": 2,
+              "Excentrique": 2,
+              "Romantique": 3,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Phantom Lord": 2
+            }
+          }
+        },
+        {
+          "name": "Gajeel Redfox",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16893-l9HhHQ8j09H5.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux longs",
+              "Cicatrice",
+              "Tatoué",
+              "Bijoux / Piercings",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Rival",
+              "Élève",
+              "Espion",
+              "Musicien",
+              "Orphelin",
+              "Ennemi devenu allié",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Contrôle des ténèbres",
+              "Pouvoir draconique",
+              "Modification corporelle",
+              "Super-force",
+              "Durabilité",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Sadique",
+              "Loyal",
+              "Solitaire",
+              "Excentrique",
+              "Froid",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Phantom Lord",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Tatoué": 2,
+              "Bijoux / Piercings": 3
+            },
+            "role": {
+              "Rival": 2,
+              "Élève": 2,
+              "Espion": 2,
+              "Musicien": 2,
+              "Ennemi devenu allié": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle des ténèbres": 2,
+              "Pouvoir draconique": 2,
+              "Modification corporelle": 3,
+              "Durabilité": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Loyal": 2,
+              "Solitaire": 2,
+              "Excentrique": 2,
+              "Froid": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Phantom Lord": 2,
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Pantherlily",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n33526-zvLiNNJY0BYO.jpg",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Musclé",
+              "Cicatrice",
+              "Tatoué",
+              "Ailes",
+              "Animal anthropomorphe"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Chef militaire",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Transformation",
+              "Vol",
+              "Super-force"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Peureux",
+              "Loyal",
+              "Gourmand",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 2,
+              "Tatoué": 2,
+              "Ailes": 2,
+              "Animal anthropomorphe": 3
+            },
+            "role": {
+              "Chef militaire": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Transformation": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Loyal": 2
+            },
+            "univers": {
+              "Fairy Tail": 2
+            }
+          }
+        },
+        {
+          "name": "Mirajane Strauss",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5190-Xql1rGKUv1ql.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux gris / blancs",
+              "Tatoué",
+              "Ailes",
+              "Queue",
+              "Démon"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Musicien",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Transformation",
+              "Vol",
+              "Pouvoir démoniaque",
+              "Métamorphose",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Colérique",
+              "Altruiste",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Take Over"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux gris / blancs": 2,
+              "Tatoué": 2,
+              "Ailes": 2,
+              "Queue": 2,
+              "Démon": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Musicien": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Transformation": 3,
+              "Pouvoir démoniaque": 3,
+              "Métamorphose": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Calme": 2,
+              "Altruiste": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Take Over": 3
+            }
+          }
+        },
+        {
+          "name": "Elfman Strauss",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5334-jJiCoq8kJAUB.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Tatoué",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Transformation",
+              "Super-force",
+              "Durabilité",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Timide",
+              "Courageux",
+              "Protecteur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Take Over"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Musclé": 3,
+              "Cheveux gris / blancs": 2,
+              "Cicatrice": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Transformation": 3,
+              "Super-force": 3,
+              "Pouvoir animal": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Protecteur": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Take Over": 3
+            }
+          }
+        },
+        {
+          "name": "Makarov Dreyar",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/5333.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Petit",
+              "Chauve",
+              "Cheveux gris / blancs",
+              "Barbu",
+              "Moustachu",
+              "Tatoué",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Leader",
+              "Maître / Mentor",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle de la lumière",
+              "Barrière / Bouclier",
+              "Modification corporelle",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Protecteur",
+              "Excentrique",
+              "Pervers"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 3,
+              "Petit": 2,
+              "Chauve": 2,
+              "Moustachu": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Maître / Mentor": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de la lumière": 2,
+              "Barrière / Bouclier": 2,
+              "Modification corporelle": 3,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Protecteur": 3,
+              "Excentrique": 2,
+              "Pervers": 3
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Laxus Dreyar",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8294-24LS3f4VMrfs.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Tatoué",
+              "Cape",
+              "Fumeur"
+            ],
+            "role": [
+              "Rival",
+              "Leader",
+              "Héritier / Héritière",
+              "Traître",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Contrôle de la foudre",
+              "Contrôle de la lumière",
+              "Pouvoir draconique",
+              "Super-force",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Arrogant",
+              "Égoïste",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Blue Pegasus",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Cicatrice": 3,
+              "Tatoué": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Héritier / Héritière": 2,
+              "Traître": 2,
+              "Ennemi devenu allié": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de la foudre": 3,
+              "Pouvoir draconique": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Égoïste": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3,
+              "Chasseur de dragons": 2
+            }
+          }
+        },
+        {
+          "name": "Gildarts Clive",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29502-znlVXVdXEQqg.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux roux",
+              "Barbu",
+              "Cicatrice",
+              "Tatoué",
+              "Cape",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Super-force",
+              "Onde de choc"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Solitaire",
+              "Romantique",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roux": 2,
+              "Tatoué": 2,
+              "Cape": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Magie": 2,
+              "Super-force": 2,
+              "Onde de choc": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Solitaire": 2,
+              "Romantique": 2,
+              "Nonchalant": 3
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Cana Alberona",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8296-QdKicnM0gSGN.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Tatoué",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Allié",
+              "Traître",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle de la lumière",
+              "Prémonition",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Égoïste",
+              "Loyal",
+              "Déterminé",
+              "Fêtard",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Tatoué": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Prémonition": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Fêtard": 3
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Levy McGarden",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29493-XcqFX69oipzX.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Cheveux bleus",
+              "Tatoué"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Espion"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle du feu",
+              "Barrière / Bouclier"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Intelligent",
+              "Altruiste",
+              "Curieux",
+              "Romantique"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux bleus": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Espion": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Barrière / Bouclier": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Intelligent": 3,
+              "Curieux": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Mavis Vermillion",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/50163-AUxOytSdbd1K.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Cheveux blonds",
+              "Tatoué",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Leader",
+              "Conseiller",
+              "Orphelin",
+              "Esclave / Opprimé",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Illusion",
+              "Contrôle de la lumière",
+              "Barrière / Bouclier",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Intelligent",
+              "Naïf",
+              "Stratège",
+              "Mystérieux",
+              "Protecteur",
+              "Excentrique",
+              "Romantique"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Conseiller": 2,
+              "Orphelin": 2,
+              "Esclave / Opprimé": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Magie": 2,
+              "Illusion": 2,
+              "Contrôle de la lumière": 2,
+              "Barrière / Bouclier": 3,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Intelligent": 2,
+              "Stratège": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 3
+            }
+          }
+        },
+        {
+          "name": "Mystogan",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8297-JJLl5dOutGHB.png",
+          "tags": {
+            "physique": [
+              "Cheveux bleus",
+              "Tatoué",
+              "Couvre-chef",
+              "Masque",
+              "Cape"
+            ],
+            "role": [
+              "Allié",
+              "Roi / Reine",
+              "Héritier / Héritière",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Illusion",
+              "Vol",
+              "Contrôle du vent",
+              "Bâton",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Mystérieux",
+              "Solitaire",
+              "Protecteur"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Tatoué": 2,
+              "Masque": 3,
+              "Cape": 2
+            },
+            "role": {
+              "Roi / Reine": 2,
+              "Héritier / Héritière": 2
+            },
+            "style-de-combat": {
+              "Magie": 2,
+              "Illusion": 3,
+              "Bâton": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 2,
+              "Mystérieux": 3,
+              "Solitaire": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Fairy Tail": 2
+            }
+          }
+        },
+        {
+          "name": "Loki (Léo)",
+          "group": "fairy-tail",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8295-pFDjOHun6jUr.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux roux",
+              "Lunettes",
+              "Tatoué",
+              "Bijoux / Piercings",
+              "Non-humain",
+              "Costume"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Contrôle du vent",
+              "Contrôle de la lumière",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Loyal",
+              "Protecteur",
+              "Romantique"
+            ],
+            "univers": [
+              "Fairy Tail"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roux": 2,
+              "Lunettes": 3,
+              "Tatoué": 2,
+              "Bijoux / Piercings": 2,
+              "Non-humain": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Garde du corps": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Magie": 2,
+              "Contrôle de la lumière": 3,
+              "Pouvoir animal": 2
+            },
+            "caractere": {
+              "Loyal": 2,
+              "Protecteur": 2,
+              "Romantique": 3
+            },
+            "univers": {
+              "Fairy Tail": 2
+            }
+          }
+        },
+        {
+          "name": "Jellal Fernandes",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22751-ITQZWdiz8Ym7.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux bleus",
+              "Tatoué",
+              "Masque",
+              "Cape"
+            ],
+            "role": [
+              "Leader",
+              "Prisonnier",
+              "Traître",
+              "Orphelin",
+              "Esclave / Opprimé",
+              "Fugitif",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle des ténèbres",
+              "Contrôle de la lumière",
+              "Super-vitesse",
+              "Fantômes / Esprits"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Manipulateur",
+              "Altruiste",
+              "Déterminé",
+              "Protecteur",
+              "Romantique"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Crime Sorcière"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Tatoué": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Prisonnier": 2,
+              "Traître": 2,
+              "Orphelin": 2,
+              "Esclave / Opprimé": 2,
+              "Fugitif": 2,
+              "Ennemi devenu allié": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle des ténèbres": 2,
+              "Contrôle de la lumière": 2,
+              "Super-vitesse": 2,
+              "Fantômes / Esprits": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Manipulateur": 2,
+              "Protecteur": 2,
+              "Romantique": 3
+            },
+            "univers": {
+              "Crime Sorcière": 3
+            }
+          }
+        },
+        {
+          "name": "Ultear Milkovich",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23842-0pvskZRARN4y.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux gris / blancs",
+              "Cheveux violets",
+              "Cicatrice",
+              "Tatoué"
+            ],
+            "role": [
+              "Leader",
+              "Espion",
+              "Traître",
+              "Esclave / Opprimé",
+              "Ennemi devenu allié",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Manipulation mentale",
+              "Télékinésie",
+              "Contrôle de la glace",
+              "Contrôle du temps"
+            ],
+            "caractere": [
+              "Calme",
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Protecteur",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Crime Sorcière",
+              "Grimoire Heart",
+              "Magie de création"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux violets": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Espion": 2,
+              "Traître": 2,
+              "Esclave / Opprimé": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Manipulation mentale": 2,
+              "Télékinésie": 2,
+              "Contrôle du temps": 3
+            },
+            "caractere": {
+              "Manipulateur": 3,
+              "Vengeur": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Crime Sorcière": 2,
+              "Grimoire Heart": 3
+            }
+          }
+        },
+        {
+          "name": "Lyon Vastia",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23843.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux bleus",
+              "Tatoué"
+            ],
+            "role": [
+              "Rival",
+              "Élève",
+              "Orphelin",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Vol",
+              "Contrôle de la glace",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Arrogant",
+              "Déterminé",
+              "Froid",
+              "Romantique"
+            ],
+            "univers": [
+              "Lamia Scale",
+              "Magie de création"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Élève": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de la glace": 3,
+              "Pouvoir animal": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Déterminé": 2,
+              "Froid": 2,
+              "Romantique": 3
+            },
+            "univers": {
+              "Lamia Scale": 3,
+              "Magie de création": 3
+            }
+          }
+        },
+        {
+          "name": "Sting Eucliffe",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51171-XAJmBTPvVPv5.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Tatoué",
+              "Bijoux / Piercings",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Rival",
+              "Leader",
+              "Orphelin",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Transformation",
+              "Contrôle de la lumière",
+              "Scellement",
+              "Pouvoir draconique",
+              "Laser"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Arrogant",
+              "Loyal",
+              "Déterminé"
+            ],
+            "univers": [
+              "Sabertooth",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Tatoué": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Transformation": 2,
+              "Contrôle de la lumière": 3,
+              "Scellement": 2,
+              "Pouvoir draconique": 3,
+              "Laser": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Loyal": 2
+            },
+            "univers": {
+              "Sabertooth": 3,
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Rogue Cheney",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51153-WAt7vK7I0rMy.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Borgne",
+              "Tatoué",
+              "Cape",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Orphelin",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Transformation",
+              "Contrôle des ténèbres",
+              "Pouvoir draconique"
+            ],
+            "caractere": [
+              "Calme",
+              "Altruiste",
+              "Loyal",
+              "Protecteur",
+              "Froid"
+            ],
+            "univers": [
+              "Sabertooth",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Borgne": 2,
+              "Tatoué": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Transformation": 2,
+              "Contrôle des ténèbres": 3,
+              "Pouvoir draconique": 3
+            },
+            "caractere": {
+              "Calme": 3,
+              "Loyal": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Sabertooth": 3,
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Minerva Orland",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b63899-1Kso00QWCtcQ.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Tatoué",
+              "Cornes",
+              "Démon",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Héritier / Héritière",
+              "Criminel",
+              "Traître",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Téléportation",
+              "Contrôle de l'espace",
+              "Absorption d'énergie",
+              "Explosions",
+              "Super-force"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Froid"
+            ],
+            "univers": [
+              "Sabertooth",
+              "Tartaros"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Tatoué": 2,
+              "Cornes": 2,
+              "Démon": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Criminel": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Téléportation": 2,
+              "Contrôle de l'espace": 3,
+              "Absorption d'énergie": 2,
+              "Explosions": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2,
+              "Sadique": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Sabertooth": 3
+            }
+          }
+        },
+        {
+          "name": "Kagura Mikazuchi",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b61697-lgeq3rWy3tqw.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Tatoué",
+              "Tenue traditionnelle",
+              "Costume"
+            ],
+            "role": [
+              "Allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Magie",
+              "Contrôle de la gravité",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Déterminé",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Mermaid Heel"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Tatoué": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Katana": 2,
+              "Magie": 2,
+              "Contrôle de la gravité": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Déterminé": 2,
+              "Vengeur": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Mermaid Heel": 3
+            }
+          }
+        },
+        {
+          "name": "Jura Neekis",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n130582-mvOFnTMmLAjS.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Chauve",
+              "Tatoué",
+              "Couvre-chef",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Leader"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Barrière / Bouclier",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux",
+              "Altruiste",
+              "Loyal"
+            ],
+            "univers": [
+              "Lamia Scale"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Musclé": 2,
+              "Chauve": 2,
+              "Tatoué": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Barrière / Bouclier": 2,
+              "Contrôle de la terre": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2
+            },
+            "univers": {
+              "Lamia Scale": 3
+            }
+          }
+        },
+        {
+          "name": "Ichiya",
+          "group": "guildes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b37771-JbtAOruvH9P9.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Corpulent",
+              "Cheveux roux",
+              "Tatoué",
+              "Costume",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Médecin"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Modification corporelle",
+              "Super-force",
+              "Super-vitesse",
+              "Soin"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Peureux",
+              "Excentrique",
+              "Romantique",
+              "Pervers"
+            ],
+            "univers": [
+              "Blue Pegasus"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 2,
+              "Cheveux roux": 2,
+              "Tatoué": 2,
+              "Costume": 2,
+              "Nez remarquable": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Modification corporelle": 3,
+              "Super-force": 2,
+              "Soin": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Peureux": 2,
+              "Excentrique": 3,
+              "Romantique": 2,
+              "Pervers": 3
+            },
+            "univers": {
+              "Blue Pegasus": 3
+            }
+          }
+        },
+        {
+          "name": "Zeref",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/37720-WfpaYoeW2OkV.jpg",
+          "tags": {
+            "physique": [
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Roi / Reine",
+              "Scientifique",
+              "Orphelin",
+              "Parent",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Téléportation",
+              "Contrôle des ténèbres",
+              "Contrôle du temps",
+              "Scellement",
+              "Manipulation des âmes"
+            ],
+            "caractere": [
+              "Calme",
+              "Mystérieux",
+              "Solitaire",
+              "Pessimiste",
+              "Romantique"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Maître / Mentor": 2,
+              "Roi / Reine": 2,
+              "Scientifique": 2,
+              "Orphelin": 2,
+              "Parent": 2,
+              "Frère / Soeur": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Téléportation": 2,
+              "Contrôle des ténèbres": 3,
+              "Contrôle du temps": 2,
+              "Scellement": 2,
+              "Manipulation des âmes": 3
+            },
+            "caractere": {
+              "Calme": 3,
+              "Solitaire": 2,
+              "Pessimiste": 2,
+              "Romantique": 2
+            }
+          }
+        },
+        {
+          "name": "Acnologia",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n49003-EGHCfhVFatPw.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Musclé",
+              "Cheveux longs",
+              "Cheveux bleus",
+              "Tatoué",
+              "Ailes",
+              "Queue",
+              "Non-humain",
+              "Prothèse / Membre manquant",
+              "Peau mate"
+            ],
+            "role": [
+              "Antagoniste",
+              "Médecin"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Transformation",
+              "Vol",
+              "Contrôle du temps",
+              "Absorption d'énergie",
+              "Pouvoir draconique",
+              "Laser",
+              "Super-force",
+              "Durabilité",
+              "Manipulation des âmes"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Sadique",
+              "Mystérieux",
+              "Solitaire",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 3,
+              "Cheveux longs": 2,
+              "Cheveux bleus": 2,
+              "Ailes": 2,
+              "Queue": 2,
+              "Non-humain": 2,
+              "Prothèse / Membre manquant": 3,
+              "Peau mate": 2
+            },
+            "role": {
+              "Antagoniste": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle du temps": 2,
+              "Absorption d'énergie": 2,
+              "Pouvoir draconique": 3,
+              "Laser": 2,
+              "Durabilité": 2,
+              "Manipulation des âmes": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Sadique": 2,
+              "Mystérieux": 2,
+              "Solitaire": 2,
+              "Vengeur": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Chasseur de dragons": 3
+            }
+          }
+        },
+        {
+          "name": "Irene Belserion",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129635-5Gq5tyFpjI00.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Grand",
+              "Cheveux rouges",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Ailes",
+              "Cornes",
+              "Non-humain",
+              "Couvre-chef",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Chef militaire",
+              "Roi / Reine",
+              "Parent",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Transformation",
+              "Contrôle de l'espace",
+              "Explosions",
+              "Pouvoir draconique",
+              "Contrôle de la météo",
+              "Laser",
+              "Bâton",
+              "Manipulation des âmes",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Sadique",
+              "Protecteur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Spriggan 12",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Grand": 3,
+              "Cheveux rouges": 2,
+              "Ailes": 2,
+              "Cornes": 2,
+              "Non-humain": 2,
+              "Couvre-chef": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Chef militaire": 2,
+              "Roi / Reine": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de l'espace": 2,
+              "Explosions": 2,
+              "Pouvoir draconique": 3,
+              "Contrôle de la météo": 2,
+              "Laser": 2,
+              "Bâton": 2,
+              "Manipulation des âmes": 3,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Sadique": 2
+            },
+            "univers": {
+              "Spriggan 12": 3,
+              "Chasseur de dragons": 2
+            }
+          }
+        },
+        {
+          "name": "August",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n131113-ulgiCu8kvW2h.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Cheveux gris / blancs",
+              "Barbu",
+              "Tatoué",
+              "Cape"
+            ],
+            "role": [
+              "Antagoniste",
+              "Bras droit",
+              "Chef militaire",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle du feu",
+              "Contrôle du vent",
+              "Contrôle du temps",
+              "Barrière / Bouclier",
+              "Prémonition",
+              "Bâton",
+              "Copie",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Spriggan 12",
+              "Chasseur de dragons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 2,
+              "Barbu": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Bras droit": 2,
+              "Chef militaire": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle du feu": 2,
+              "Contrôle du temps": 2,
+              "Barrière / Bouclier": 2,
+              "Prémonition": 2,
+              "Bâton": 2,
+              "Copie": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Intelligent": 2,
+              "Loyal": 3
+            },
+            "univers": {
+              "Spriggan 12": 3
+            }
+          }
+        },
+        {
+          "name": "Mard Geer",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n131091-tmH9xqJLUhD6.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux violets",
+              "Tatoué",
+              "Non-humain",
+              "Démon"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Magie",
+              "Transformation",
+              "Explosions",
+              "Pouvoir démoniaque",
+              "Contrôle des plantes",
+              "Onde de choc"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Sadique",
+              "Froid",
+              "Fanatique"
+            ],
+            "univers": [
+              "Tartaros"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux violets": 2,
+              "Tatoué": 2,
+              "Non-humain": 2,
+              "Démon": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Criminel": 3
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Explosions": 2,
+              "Pouvoir démoniaque": 2,
+              "Contrôle des plantes": 3,
+              "Onde de choc": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 3,
+              "Sadique": 2,
+              "Froid": 2,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Tartaros": 3
+            }
+          }
+        },
+        {
+          "name": "Hades",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/38961.jpg",
+          "tags": {
+            "physique": [
+              "Âgé",
+              "Musclé",
+              "Cheveux longs",
+              "Cheveux gris / blancs",
+              "Barbu",
+              "Moustachu",
+              "Borgne",
+              "Couvre-chef",
+              "Cape",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Criminel",
+              "Traître",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Fils / Chaînes",
+              "Onde de choc",
+              "Pouvoir oculaire",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Sadique"
+            ],
+            "univers": [
+              "Fairy Tail",
+              "Grimoire Heart"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Âgé": 2,
+              "Barbu": 2,
+              "Moustachu": 2,
+              "Borgne": 2,
+              "Cape": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Criminel": 3,
+              "Traître": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Fils / Chaînes": 2,
+              "Onde de choc": 2,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2
+            },
+            "univers": {
+              "Fairy Tail": 2,
+              "Grimoire Heart": 3
+            }
+          }
+        },
+        {
+          "name": "Jose Porla",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/23844.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux rouges",
+              "Tatoué",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Leader",
+              "Criminel"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Invocation",
+              "Laser",
+              "Fantômes / Esprits"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Manipulateur",
+              "Sadique",
+              "Cupide",
+              "Blagueur"
+            ],
+            "univers": [
+              "Phantom Lord"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux rouges": 2,
+              "Tatoué": 2,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Rival": 2,
+              "Leader": 2,
+              "Criminel": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Invocation": 2,
+              "Fantômes / Esprits": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Manipulateur": 2,
+              "Sadique": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Phantom Lord": 3
+            }
+          }
+        },
+        {
+          "name": "Brain",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b34392-lhzXJ1s4vJuj.png",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Cheveux longs",
+              "Cheveux gris / blancs",
+              "Tatoué",
+              "Peau mate"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Scientifique",
+              "Parent",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle des ténèbres",
+              "Contrôle de la gravité",
+              "Laser",
+              "Bâton",
+              "Fantômes / Esprits"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Sadique"
+            ],
+            "univers": [
+              "Oración Seis"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Tatoué": 2,
+              "Peau mate": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Criminel": 3,
+              "Scientifique": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle des ténèbres": 3,
+              "Contrôle de la gravité": 2,
+              "Laser": 2,
+              "Bâton": 2,
+              "Fantômes / Esprits": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Intelligent": 3,
+              "Sadique": 2
+            },
+            "univers": {
+              "Oración Seis": 3
+            }
+          }
+        },
+        {
+          "name": "Silver Fullbuster",
+          "group": "ennemis",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126468-0LxXYtNk75uM.jpg",
+          "tags": {
+            "physique": [
+              "Musclé",
+              "Barbu",
+              "Cicatrice",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Criminel",
+              "Ennemi devenu allié",
+              "Parent",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Téléportation",
+              "Contrôle de la glace"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Protecteur",
+              "Vengeur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Tartaros",
+              "Chasseur de démons"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 2
+            },
+            "role": {
+              "Ennemi devenu allié": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Téléportation": 2,
+              "Contrôle de la glace": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Calme": 2,
+              "Protecteur": 2,
+              "Vengeur": 3
+            },
+            "univers": {
+              "Tartaros": 2,
+              "Chasseur de démons": 3
+            }
+          }
+        },
+        {
+          "name": "Igneel",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n40157-g0mcplX9XssJ.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cicatrice",
+              "Ailes",
+              "Cornes",
+              "Queue",
+              "Non-humain",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Roi / Reine",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Vol",
+              "Contrôle du feu",
+              "Pouvoir draconique",
+              "Métamorphose",
+              "Super-force"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Mystérieux",
+              "Protecteur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 3,
+              "Ailes": 3,
+              "Cornes": 2,
+              "Queue": 3,
+              "Non-humain": 2
+            },
+            "role": {
+              "Maître / Mentor": 3,
+              "Roi / Reine": 2,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Magie": 2,
+              "Vol": 2,
+              "Contrôle du feu": 3,
+              "Pouvoir draconique": 2,
+              "Métamorphose": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Mystérieux": 2,
+              "Protecteur": 3
+            }
+          }
+        },
+        {
+          "name": "Ur",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/8293.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux violets",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Magie",
+              "Contrôle de la glace",
+              "Barrière / Bouclier",
+              "Scellement"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Courageux",
+              "Altruiste",
+              "Protecteur"
+            ],
+            "univers": [
+              "Magie de création"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux violets": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Magie": 3,
+              "Contrôle de la glace": 3,
+              "Barrière / Bouclier": 2,
+              "Scellement": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Protecteur": 3
+            },
+            "univers": {
+              "Magie de création": 3
             }
           }
         }
