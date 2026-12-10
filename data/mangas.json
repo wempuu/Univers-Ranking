@@ -20722,7 +20722,7 @@
               "Héritier / Héritière",
               "Orphelin",
               "Fugitif",
-              "Deutéragoniste"
+              "Tritagoniste"
             ],
             "style-de-combat": [
               "Magie",
@@ -20756,7 +20756,7 @@
               "Allié": 2,
               "Orphelin": 2,
               "Fugitif": 2,
-              "Deutéragoniste": 3
+              "Tritagoniste": 3
             },
             "style-de-combat": {
               "Magie": 2,
@@ -20794,8 +20794,8 @@
               "Élève",
               "Espion",
               "Orphelin",
-              "Tritagoniste",
-              "Couple"
+              "Couple",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Combat à mains nues",
@@ -20833,8 +20833,8 @@
               "Élève": 2,
               "Espion": 2,
               "Orphelin": 2,
-              "Tritagoniste": 3,
-              "Couple": 2
+              "Couple": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Armes à distance": 2,
@@ -21214,7 +21214,8 @@
               "Orphelin",
               "Ennemi devenu allié",
               "Parent",
-              "Couple"
+              "Couple",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Combat à mains nues",
@@ -21253,7 +21254,8 @@
               "Élève": 2,
               "Espion": 2,
               "Musicien": 2,
-              "Ennemi devenu allié": 3
+              "Ennemi devenu allié": 3,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Magie": 3,
