@@ -21,6 +21,7 @@ const MANGA_STYLE = {
   "fairy-tail": { kana: "フェアリーテイル", color: "#a66bff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20626-9LTreIofBgnu.jpg" }, // affiche de FAIRY TAIL (2014)
   "jujutsu-kaisen": { kana: "ジュジュツカイセン", color: "#4a6dff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg" },
   "my-hero-academia": { kana: "ボクノヒーローアカデミア", color: "#00c46a", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg" },
+  "tokyo-ghoul": { kana: "トーキョーグール", color: "#e8ecff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx100240-vJNaKd5HwPJ2.jpg" },
 };
 
 // Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }

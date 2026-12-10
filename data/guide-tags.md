@@ -1147,3 +1147,11 @@ que les Alters, au plus One for All) ni de race.
 - **Héros pro** : héros professionnel avec une licence. ⭐⭐⭐ si c'est central dans l'histoire du perso (ex. All Might) ; ⭐⭐ pour un héros pro en activité ; ⭐ pour un héros à la retraite ou un élève qui le devient à la fin.
 - **Vilain** : perso qui utilise son pouvoir pour commettre des crimes. ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un vilain moins marquant ; ⭐ pour un ancien vilain.
 - **Sans-Alter** : perso né sans Alter. ⭐⭐⭐ si c'est central dans son histoire (ex. Izuku) ; ⭐⭐ sinon.
+
+**Tokyo Ghoul**
+- **Goule** : perso né goule. ⭐⭐⭐ si être une goule est au cœur de son identité et de son histoire ; ⭐⭐ pour une goule dont ce n'est pas le trait principal ; ⭐ pour une goule qu'on voit peu en tant que telle.
+- **Mi-goule** : perso à moitié goule : humain transformé (opération, Quinx) ou né d'une goule et d'un humain (goule borgne). ⭐⭐⭐ si c'est central dans son histoire (ex. Kaneki) ; ⭐⭐ sinon.
+- **Anteiku** : membre ou habitué du café Anteiku (et du café :re qui lui succède). ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un membre moins associé ; ⭐ pour un passage bref.
+- **Arbre Aogiri** : membre de l'organisation de goules Arbre Aogiri. ⭐⭐⭐ pour ses chefs et membres emblématiques ; ⭐⭐ pour les autres ; ⭐ pour un allié ou un passage bref.
+- **CCG** : enquêteur ou membre de la Commission de contre-mesures anti-goules. ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un membre moins associé ; ⭐ pour un passage bref.
+- **Quinx** : membre de l'escouade Quinx (humains dotés d'un kagune). ⭐⭐⭐ pour ses membres ; ⭐⭐ pour leur mentor.

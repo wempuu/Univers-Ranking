@@ -355,7 +355,13 @@
         "Huit Préceptes de la Mort",
         "Héros pro",
         "Vilain",
-        "Sans-Alter"
+        "Sans-Alter",
+        "Goule",
+        "Mi-goule",
+        "Anteiku",
+        "Arbre Aogiri",
+        "CCG",
+        "Quinx"
       ]
     }
   },
@@ -28745,6 +28751,2088 @@
               "Joyeux": 2,
               "Impulsif": 2,
               "Excentrique": 3
+            }
+          }
+        }
+      ]
+    },
+    "tokyo-ghoul": {
+      "title": "Tokyo Ghoul",
+      "groups": [
+        {
+          "id": "goules",
+          "label": "Goules"
+        },
+        {
+          "id": "aogiri",
+          "label": "Arbre Aogiri"
+        },
+        {
+          "id": "ccg",
+          "label": "CCG"
+        },
+        {
+          "id": "quinx",
+          "label": "Quinx"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Ken Kaneki",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Lunettes",
+              "Masque",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Protagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Élève",
+              "Roi / Reine",
+              "Prisonnier",
+              "Traître",
+              "Orphelin",
+              "Parent",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Modification corporelle",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Calme",
+              "Timide",
+              "Courageux",
+              "Intelligent",
+              "Altruiste",
+              "Déterminé",
+              "Protecteur",
+              "Pessimiste",
+              "Froid"
+            ],
+            "univers": [
+              "Mi-goule",
+              "Anteiku",
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Masque": 3
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Élève": 2,
+              "Roi / Reine": 2,
+              "Prisonnier": 2,
+              "Traître": 2,
+              "Orphelin": 2,
+              "Parent": 3,
+              "Couple": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 3,
+              "Modification corporelle": 2,
+              "Durabilité": 2,
+              "Battle IQ": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Timide": 2,
+              "Intelligent": 2,
+              "Altruiste": 2,
+              "Déterminé": 2,
+              "Protecteur": 3
+            },
+            "univers": {
+              "Mi-goule": 3,
+              "Anteiku": 2,
+              "CCG": 2,
+              "Quinx": 2
+            }
+          }
+        },
+        {
+          "name": "Touka Kirishima",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87277-oUaqrI1iBzu6.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux bleus",
+              "Ailes",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Élève",
+              "Marchand",
+              "Orphelin",
+              "Parent",
+              "Frère / Soeur",
+              "Tritagoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle de la foudre",
+              "Combat aux jambes",
+              "Super-vitesse",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Colérique",
+              "Altruiste",
+              "Déterminé",
+              "Impulsif",
+              "Protecteur",
+              "Froid"
+            ],
+            "univers": [
+              "Goule",
+              "Anteiku"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux bleus": 2,
+              "Ailes": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Maître / Mentor": 2,
+              "Orphelin": 2,
+              "Parent": 2,
+              "Frère / Soeur": 2,
+              "Tritagoniste": 3,
+              "Couple": 2
+            },
+            "style-de-combat": {
+              "Contrôle de la foudre": 2,
+              "Combat aux jambes": 2,
+              "Super-vitesse": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Impulsif": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Goule": 3,
+              "Anteiku": 3
+            }
+          }
+        },
+        {
+          "name": "Hinami Fueguchi",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88293-4J36uyflNWvb.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Prisonnier",
+              "Orphelin",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Modification corporelle"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Timide",
+              "Altruiste",
+              "Loyal",
+              "Curieux",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Goule",
+              "Anteiku",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Enfant": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Prisonnier": 2,
+              "Orphelin": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Modification corporelle": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Timide": 3,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Curieux": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Anteiku": 2,
+              "Arbre Aogiri": 2
+            }
+          }
+        },
+        {
+          "name": "Nishiki Nishio",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88409-rOaEex2Ml2ah.png",
+          "tags": {
+            "physique": [
+              "Lunettes",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Queue",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Orphelin",
+              "Ennemi devenu allié",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat aux jambes",
+              "Super-force",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Loyal",
+              "Solitaire",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Goule",
+              "Anteiku"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Lunettes": 2,
+              "Queue": 2
+            },
+            "role": {
+              "Orphelin": 2,
+              "Ennemi devenu allié": 2,
+              "Couple": 2
+            },
+            "style-de-combat": {
+              "Combat aux jambes": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Arrogant": 3,
+              "Intelligent": 2,
+              "Loyal": 2,
+              "Solitaire": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Anteiku": 2
+            }
+          }
+        },
+        {
+          "name": "Yoshimura",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136024-cSFppR7s21xh.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Cheveux gris / blancs",
+              "Couvre-chef",
+              "Masque",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Leader",
+              "Maître / Mentor",
+              "Assassin",
+              "Prisonnier",
+              "Marchand",
+              "Traître",
+              "Parent",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Super-vitesse",
+              "Durabilité",
+              "Projectiles",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Charismatique",
+              "Mystérieux",
+              "Solitaire",
+              "Protecteur"
+            ],
+            "univers": [
+              "Goule",
+              "Anteiku"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Vieillesse": 2,
+              "Masque": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Maître / Mentor": 3,
+              "Assassin": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Super-vitesse": 2,
+              "Durabilité": 2,
+              "Projectiles": 2,
+              "Lames multiples": 2
+            },
+            "caractere": {
+              "Calme": 3,
+              "Altruiste": 2,
+              "Charismatique": 2,
+              "Mystérieux": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Anteiku": 3
+            }
+          }
+        },
+        {
+          "name": "Renji Yomo",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b172074-KyZ7MjpUkz6H.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Ailes",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle de la foudre",
+              "Super-force",
+              "Durabilité",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Protecteur",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Goule",
+              "Anteiku"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Ailes": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Contrôle de la foudre": 2,
+              "Durabilité": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Loyal": 2,
+              "Protecteur": 2,
+              "Vengeur": 2,
+              "Froid": 3
+            },
+            "univers": {
+              "Goule": 2,
+              "Anteiku": 2
+            }
+          }
+        },
+        {
+          "name": "Uta (Tokyo Ghoul)",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88414-r2Xd7jJeMrvR.jpg",
+          "tags": {
+            "physique": [
+              "Tatouage",
+              "Bijoux / Piercings",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Allié",
+              "Leader",
+              "Marchand",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Clones",
+              "Modification corporelle",
+              "Métamorphose",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Calme",
+              "Sadique",
+              "Mystérieux",
+              "Excentrique",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Goule"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tatouage": 2
+            },
+            "role": {
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Clones": 2,
+              "Modification corporelle": 2,
+              "Métamorphose": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Sadique": 2,
+              "Mystérieux": 2,
+              "Excentrique": 3,
+              "Nonchalant": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Goule": 2
+            }
+          }
+        },
+        {
+          "name": "Shu Tsukiyama",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88424-mFPgcZlCuODC.png",
+          "tags": {
+            "physique": [
+              "Cheveux bleus",
+              "Masque",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Leader",
+              "Héritier / Héritière",
+              "Criminel",
+              "Ennemi devenu allié",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Arme perçante",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Égoïste",
+              "Loyal",
+              "Gourmand",
+              "Excentrique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Goule"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Masque": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Héritier / Héritière": 2,
+              "Criminel": 2,
+              "Ennemi devenu allié": 3
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Arme perçante": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Manipulateur": 2,
+              "Loyal": 2,
+              "Gourmand": 3,
+              "Excentrique": 3,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Goule": 2
+            }
+          }
+        },
+        {
+          "name": "Rize Kamishiro",
+          "group": "goules",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux gris / blancs",
+              "Cheveux violets",
+              "Lunettes",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Criminel",
+              "Prisonnier",
+              "Esclave / Opprimé",
+              "Fugitif",
+              "Frère / Soeur",
+              "Noble déchu"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Modification corporelle",
+              "Super-force",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Gourmand",
+              "Mystérieux",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Goule"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux violets": 2,
+              "Lunettes": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Criminel": 2,
+              "Prisonnier": 2,
+              "Esclave / Opprimé": 2,
+              "Fugitif": 2,
+              "Frère / Soeur": 2,
+              "Noble déchu": 3
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Modification corporelle": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Manipulateur": 2,
+              "Sadique": 2,
+              "Égoïste": 2,
+              "Gourmand": 3,
+              "Mystérieux": 2
+            },
+            "univers": {
+              "Goule": 3
+            }
+          }
+        },
+        {
+          "name": "Ayato Kirishima",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88411-dI6vqLy4pvHK.png",
+          "tags": {
+            "physique": [
+              "Cheveux bleus",
+              "Bijoux / Piercings",
+              "Ailes",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Criminel",
+              "Orphelin",
+              "Ennemi devenu allié",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Combat aux jambes",
+              "Super-vitesse",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Arrogant",
+              "Impulsif",
+              "Protecteur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Ailes": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Criminel": 2,
+              "Orphelin": 2,
+              "Ennemi devenu allié": 2,
+              "Frère / Soeur": 3,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Combat aux jambes": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Impulsif": 2,
+              "Protecteur": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Eto",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90231-7ZeFK1DbrAxw.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux verts",
+              "Masque",
+              "Cape",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Prisonnier",
+              "Orphelin",
+              "Révolutionnaire",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Modification corporelle",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Projectiles",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Charismatique",
+              "Mystérieux",
+              "Pessimiste",
+              "Excentrique"
+            ],
+            "univers": [
+              "Mi-goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux verts": 2,
+              "Masque": 3,
+              "Cape": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Criminel": 3,
+              "Prisonnier": 2,
+              "Orphelin": 2,
+              "Révolutionnaire": 3,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Régénération": 3,
+              "Modification corporelle": 2,
+              "Super-vitesse": 2,
+              "Projectiles": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Manipulateur": 3,
+              "Sadique": 3,
+              "Charismatique": 2,
+              "Mystérieux": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Mi-goule": 3,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Tatara",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88418-OyaEfoP3tf1e.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Masque",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Bras droit",
+              "Criminel",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle du feu",
+              "Arme perçante",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Intelligent",
+              "Loyal",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Bras droit": 3,
+              "Criminel": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Contrôle du feu": 3,
+              "Arme perçante": 2
+            },
+            "caractere": {
+              "Calme": 3,
+              "Loyal": 2,
+              "Vengeur": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Yamori",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/88428.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Masque",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Prisonnier",
+              "Organisation",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Transformation",
+              "Régénération",
+              "Super-force"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Muscle": 2,
+              "Cheveux blonds": 2,
+              "Masque": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Criminel": 2,
+              "Prisonnier": 2,
+              "Organisation": 3,
+              "Mafia / Pègre": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Régénération": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Sadique": 3
+            },
+            "univers": {
+              "Goule": 2,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Naki",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/90232-7lFh0vRCty6s.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Prothèse / Membre manquant",
+              "Costume",
+              "Cernes"
+            ],
+            "role": [
+              "Leader",
+              "Bras droit",
+              "Prisonnier",
+              "Ennemi devenu allié",
+              "Parent",
+              "Organisation",
+              "Mafia / Pègre",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Régénération",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Colérique",
+              "Naïf",
+              "Loyal",
+              "Impulsif",
+              "Fanatique"
+            ],
+            "univers": [
+              "Goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Prothèse / Membre manquant": 3,
+              "Costume": 2,
+              "Cernes": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Ennemi devenu allié": 2,
+              "Organisation": 3,
+              "Mafia / Pègre": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Régénération": 2,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Naïf": 3,
+              "Loyal": 3,
+              "Impulsif": 2,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Goule": 2,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Noro",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/125567-V8XLbbHt8xis.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cheveux longs",
+              "Masque"
+            ],
+            "role": [
+              "Antagoniste",
+              "Parent",
+              "Garde du corps",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Modification corporelle",
+              "Durabilité",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Calme",
+              "Loyal",
+              "Mystérieux",
+              "Protecteur"
+            ],
+            "univers": [
+              "Goule",
+              "Arbre Aogiri"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Masque": 3
+            },
+            "role": {
+              "Parent": 2,
+              "Garde du corps": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Modification corporelle": 2,
+              "Durabilité": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Loyal": 2,
+              "Mystérieux": 3
+            },
+            "univers": {
+              "Goule": 2,
+              "Arbre Aogiri": 3
+            }
+          }
+        },
+        {
+          "name": "Seido Takizawa",
+          "group": "aogiri",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125884-x9UNA2Lp31pf.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Yeux spéciaux",
+              "Cernes"
+            ],
+            "role": [
+              "Rival",
+              "Prisonnier",
+              "Traître",
+              "Ennemi devenu allié",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Transformation",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Colérique",
+              "Peureux",
+              "Sadique",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Mi-goule",
+              "Arbre Aogiri",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Cernes": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Prisonnier": 2,
+              "Traître": 2,
+              "Ennemi devenu allié": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Transformation": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Peureux": 2,
+              "Sadique": 2,
+              "Pessimiste": 3
+            },
+            "univers": {
+              "Mi-goule": 3,
+              "Arbre Aogiri": 2,
+              "CCG": 2
+            }
+          }
+        },
+        {
+          "name": "Kisho Arima",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Lunettes",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Chef militaire",
+              "Traître",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Armes à distance",
+              "Contrôle de la foudre",
+              "Super-vitesse",
+              "Battle IQ",
+              "Lance"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Mystérieux",
+              "Perfectionniste",
+              "Froid"
+            ],
+            "univers": [
+              "Mi-goule",
+              "Arbre Aogiri",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Lunettes": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Maître / Mentor": 3,
+              "Chef militaire": 2,
+              "Traître": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Armes à distance": 2,
+              "Super-vitesse": 2,
+              "Battle IQ": 2,
+              "Lance": 3
+            },
+            "caractere": {
+              "Calme": 3,
+              "Intelligent": 2,
+              "Mystérieux": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Kotaro Amon",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88407-YwE6D75Xskxl.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Bijoux / Piercings",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Rival",
+              "Élève",
+              "Soldat",
+              "Religieux",
+              "Orphelin",
+              "Ennemi devenu allié",
+              "Deutéragoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme contondante",
+              "Transformation",
+              "Super-force",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Travailleur"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Costume": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Élève": 2,
+              "Soldat": 2,
+              "Orphelin": 2,
+              "Ennemi devenu allié": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Arme contondante": 3,
+              "Transformation": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Déterminé": 3,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Juzo Suzuya",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Bijoux / Piercings",
+              "Prothèse / Membre manquant",
+              "Costume",
+              "Cernes"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Élève",
+              "Soldat",
+              "Chef militaire",
+              "Esclave / Opprimé"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-vitesse",
+              "Durabilité",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Sadique",
+              "Impulsif",
+              "Excentrique"
+            ],
+            "univers": [
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Prothèse / Membre manquant": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Esclave / Opprimé": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-vitesse": 2,
+              "Durabilité": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Sadique": 2,
+              "Impulsif": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Kureo Mado",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88423-H6fFZMWeFj25.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux gris / blancs",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Maître / Mentor",
+              "Soldat",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Arme perçante",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Sadique",
+              "Vengeur",
+              "Excentrique",
+              "Fanatique"
+            ],
+            "univers": [
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Arme perçante": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Sadique": 3,
+              "Vengeur": 2,
+              "Excentrique": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Akira Mado",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88838-LWDgYMTqb1pd.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Soldat",
+              "Traître",
+              "Orphelin",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Armes à feu",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Protecteur",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Maître / Mentor": 3,
+              "Soldat": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Armes à feu": 2
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Calme": 2,
+              "Intelligent": 3,
+              "Vengeur": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "CCG": 3,
+              "Quinx": 2
+            }
+          }
+        },
+        {
+          "name": "Yukinori Shinohara",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88408-zezMB3WoVXd3.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Antagoniste",
+              "Maître / Mentor",
+              "Soldat",
+              "Chef militaire",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Altruiste",
+              "Protecteur"
+            ],
+            "univers": [
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-force": 2,
+              "Durabilité": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Calme": 2,
+              "Altruiste": 2,
+              "Protecteur": 3
+            },
+            "univers": {
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Kichimura Washu",
+          "group": "ccg",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126031-3tBpl6tvYwaZ.png",
+          "tags": {
+            "physique": [
+              "Cicatrice",
+              "Masque",
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Chef militaire",
+              "Héritier / Héritière",
+              "Espion",
+              "Criminel",
+              "Traître",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Arme Tranchante",
+              "Transformation",
+              "Régénération",
+              "Super-force"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Menteur",
+              "Manipulateur",
+              "Sadique",
+              "Pessimiste",
+              "Excentrique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Uniforme militaire": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Chef militaire": 3,
+              "Héritier / Héritière": 2,
+              "Espion": 2,
+              "Criminel": 2,
+              "Traître": 3,
+              "Frère / Soeur": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Arme Tranchante": 2,
+              "Régénération": 3
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Menteur": 3,
+              "Manipulateur": 3,
+              "Sadique": 2,
+              "Pessimiste": 2,
+              "Excentrique": 2,
+              "Provocateur": 3
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 3
+            }
+          }
+        },
+        {
+          "name": "Saiko Yonebayashi",
+          "group": "quinx",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88872-uhlmoT4vBxE3.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Corpulence",
+              "Cheveux bleus",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Bras droit",
+              "Élève",
+              "Soldat",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Arme contondante",
+              "Régénération",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Timide",
+              "Altruiste",
+              "Paresseux",
+              "Gourmand",
+              "Excentrique"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Petit": 2,
+              "Cheveux bleus": 2
+            },
+            "role": {
+              "Élève": 2,
+              "Soldat": 2
+            },
+            "style-de-combat": {
+              "Arme contondante": 2,
+              "Régénération": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Paresseux": 3,
+              "Gourmand": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 2,
+              "Quinx": 3
+            }
+          }
+        },
+        {
+          "name": "Toru Mutsuki",
+          "group": "quinx",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n88886-bGodL2ANji2m.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Cheveux verts",
+              "Cicatrice",
+              "Borgne",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Élève",
+              "Soldat",
+              "Prisonnier",
+              "Traître",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Régénération",
+              "Projectiles",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Menteur",
+              "Sadique",
+              "Altruiste",
+              "Romantique"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux verts": 2,
+              "Borgne": 2
+            },
+            "role": {
+              "Élève": 2,
+              "Soldat": 2,
+              "Traître": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Régénération": 2,
+              "Lames multiples": 2
+            },
+            "caractere": {
+              "Timide": 3,
+              "Menteur": 2,
+              "Sadique": 2,
+              "Altruiste": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 2,
+              "Quinx": 3
+            }
+          }
+        },
+        {
+          "name": "Ginshi Shirazu",
+          "group": "quinx",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88887-XjY2i5Jhkwl1.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux roux",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Leader",
+              "Élève",
+              "Soldat",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Régénération",
+              "Explosions",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Naïf",
+              "Altruiste",
+              "Loyal",
+              "Impulsif",
+              "Protecteur"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roux": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Élève": 2,
+              "Soldat": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Régénération": 2,
+              "Explosions": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Courageux": 2,
+              "Naïf": 2,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Impulsif": 2,
+              "Protecteur": 3
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 2,
+              "Quinx": 3
+            }
+          }
+        },
+        {
+          "name": "Kuki Urie",
+          "group": "quinx",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88935-AtMsL0lEmeK6.png",
+          "tags": {
+            "physique": [
+              "Cheveux violets",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Rival",
+              "Leader",
+              "Maître / Mentor",
+              "Élève",
+              "Soldat",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Régénération",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Arrogant",
+              "Manipulateur",
+              "Égoïste",
+              "Déterminé",
+              "Solitaire",
+              "Froid"
+            ],
+            "univers": [
+              "Mi-goule",
+              "CCG",
+              "Quinx"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux violets": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 2,
+              "Élève": 2,
+              "Soldat": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Régénération": 2,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Manipulateur": 2,
+              "Égoïste": 2,
+              "Déterminé": 2,
+              "Solitaire": 2,
+              "Froid": 3
+            },
+            "univers": {
+              "Mi-goule": 2,
+              "CCG": 2,
+              "Quinx": 3
+            }
+          }
+        },
+        {
+          "name": "Hideyoshi Nagachika",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88421-F8yaeVfHjwYn.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Cicatrice",
+              "Couvre-chef",
+              "Masque"
+            ],
+            "role": [
+              "Allié",
+              "Espion",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Intelligent",
+              "Menteur",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Curieux",
+              "Protecteur"
+            ],
+            "univers": [
+              "Anteiku",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Cicatrice": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Espion": 2
+            },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Intelligent": 3,
+              "Altruiste": 2,
+              "Loyal": 3,
+              "Déterminé": 2,
+              "Curieux": 2,
+              "Protecteur": 2
+            }
+          }
+        },
+        {
+          "name": "Akihiro Kanou",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189325-kRquPHZwi7Zj.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Cheveux gris / blancs"
+            ],
+            "role": [
+              "Antagoniste",
+              "Médecin",
+              "Criminel",
+              "Scientifique",
+              "Traître",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Charismatique",
+              "Pessimiste",
+              "Excentrique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Arbre Aogiri",
+              "CCG"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Antagoniste": 2,
+              "Médecin": 3,
+              "Criminel": 2,
+              "Scientifique": 3,
+              "Traître": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Charismatique": 2,
+              "Pessimiste": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Arbre Aogiri": 2
+            }
+          }
+        },
+        {
+          "name": "Kanae von Rosewald",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/124971-twa3emS0030F.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux violets",
+              "Masque",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Orphelin",
+              "Frère / Soeur",
+              "Noble",
+              "Noble déchu",
+              "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Fils / Chaînes"
+            ],
+            "caractere": [
+              "Loyal",
+              "Protecteur",
+              "Excentrique",
+              "Romantique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Goule"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux violets": 2,
+              "Masque": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Orphelin": 2,
+              "Noble déchu": 2,
+              "Garde du corps": 2
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Fils / Chaînes": 2
+            },
+            "caractere": {
+              "Loyal": 3,
+              "Excentrique": 2,
+              "Romantique": 2,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Goule": 2
             }
           }
         }
