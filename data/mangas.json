@@ -9455,7 +9455,7 @@
             },
             "univers": {
               "Dieu de la destruction": 3,
-              "Univers 6": 3
+              "Univers 6": 2
             }
           }
         },
@@ -9509,7 +9509,7 @@
             },
             "univers": {
               "Ange": 3,
-              "Univers 6": 3
+              "Univers 6": 2
             }
           }
         },
@@ -10361,8 +10361,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Univers 6": 3,
-              "Super Saiyan": 2
+              "Super Saiyan": 2,
+              "Univers 6": 2
             }
           }
         },
