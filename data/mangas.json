@@ -8,7 +8,7 @@
         "Âgé",
         "Grand",
         "Petit",
-        "Musclé",
+        "Muscle",
         "Corpulent",
         "Cheveux longs",
         "Chauve",
@@ -21,12 +21,12 @@
         "Cheveux roses",
         "Cheveux violets",
         "Cheveux colorés",
-        "Barbu",
+        "Barbe",
         "Moustachu",
         "Lunettes",
         "Cicatrice",
         "Borgne",
-        "Tatoué",
+        "Tatouage",
         "Bijoux / Piercings",
         "Ailes",
         "Cornes",
@@ -379,7 +379,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Cicatrice",
               "Couvre-chef"
@@ -479,7 +479,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux verts",
               "Cicatrice",
               "Borgne",
@@ -565,7 +565,7 @@
             "physique": [
               "Femme",
               "Cheveux roux",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Allié",
@@ -599,7 +599,7 @@
             "physique": {
               "Femme": 3,
               "Cheveux roux": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -900,7 +900,7 @@
             "physique": [
               "Grand",
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Cyborg / Robot",
               "Nez remarquable"
             ],
@@ -1026,7 +1026,7 @@
             "physique": [
               "Grand",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle",
               "Homme-poisson"
             ],
@@ -1058,8 +1058,8 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Tatoué": 2,
-              "Homme-poisson": 3
+              "Homme-poisson": 3,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -1160,7 +1160,7 @@
               "Âgé",
               "Cheveux blonds",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Lunettes",
               "Cicatrice"
             ],
@@ -1391,7 +1391,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Bijoux / Piercings",
               "Peau mate"
             ],
@@ -1443,7 +1443,7 @@
             "physique": [
               "Âgé",
               "Grand",
-              "Musclé",
+              "Muscle",
               "Moustachu",
               "Cicatrice",
               "Couvre-chef",
@@ -1482,9 +1482,9 @@
             "physique": {
               "Âgé": 2,
               "Grand": 2,
-              "Musclé": 2,
               "Moustachu": 3,
-              "Malade": 2
+              "Malade": 2,
+              "Muscle": 2
             },
             "role": {
               "Leader": 2,
@@ -1521,7 +1521,7 @@
             "physique": [
               "Grand",
               "Cheveux blonds",
-              "Tatoué",
+              "Tatouage",
               "Ailes"
             ],
             "role": [
@@ -1552,8 +1552,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux blonds": 2,
-              "Tatoué": 2,
-              "Ailes": 2
+              "Ailes": 2,
+              "Tatouage": 2
             },
             "role": {
               "Bras droit": 3,
@@ -1585,7 +1585,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg",
           "tags": {
             "physique": [
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Couvre-chef"
             ],
@@ -1616,8 +1616,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
-              "Couvre-chef": 3
+              "Couvre-chef": 3,
+              "Tatouage": 2
             },
             "role": {
               "Prisonnier": 2,
@@ -1649,7 +1649,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Chauve",
               "Prothèse / Membre manquant",
               "Peau mate"
@@ -1676,10 +1676,10 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Chauve": 2,
               "Prothèse / Membre manquant": 3,
-              "Peau mate": 2
+              "Peau mate": 2,
+              "Muscle": 2
             },
             "style-de-combat": {
               "Combat à mains nues": 2,
@@ -1702,7 +1702,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Couvre-chef",
               "Malade",
@@ -1738,10 +1738,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
               "Couvre-chef": 2,
               "Malade": 2,
-              "Cernes": 2
+              "Cernes": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 2,
@@ -1945,7 +1945,7 @@
             "physique": [
               "Grand",
               "Corpulent",
-              "Barbu",
+              "Barbe",
               "Couvre-chef",
               "Peau mate"
             ],
@@ -1981,8 +1981,8 @@
             "physique": {
               "Grand": 2,
               "Corpulent": 2,
-              "Barbu": 2,
-              "Peau mate": 2
+              "Peau mate": 2,
+              "Barbe": 2
             },
             "role": {
               "Antagoniste": 3,
@@ -2017,11 +2017,11 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Moustachu",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Cornes"
             ],
             "role": [
@@ -2058,9 +2058,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Moustachu": 2,
-              "Cornes": 3
+              "Cornes": 3,
+              "Muscle": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -2172,7 +2172,7 @@
             "physique": [
               "Grand",
               "Cheveux gris / blancs",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Non-humain",
               "Masque",
@@ -2207,11 +2207,11 @@
             "physique": {
               "Grand": 2,
               "Cheveux gris / blancs": 2,
-              "Tatoué": 2,
               "Ailes": 3,
               "Non-humain": 2,
               "Masque": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Tatouage": 2
             },
             "role": {
               "Bras droit": 3,
@@ -2510,7 +2510,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
           "tags": {
             "physique": [
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Couvre-chef",
               "Yeux spéciaux"
@@ -2693,14 +2693,14 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux gris / blancs",
               "Cheveux bleus",
               "Cheveux colorés",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Démon"
             ],
             "role": [
@@ -2728,8 +2728,8 @@
             "physique": {
               "Grand": 2,
               "Cheveux colorés": 2,
-              "Tatoué": 2,
-              "Démon": 2
+              "Démon": 2,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -2989,7 +2989,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Homme-poisson",
               "Nez remarquable"
@@ -3046,7 +3046,7 @@
               "Âgé",
               "Cheveux longs",
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Prothèse / Membre manquant",
               "Tenue traditionnelle",
               "Fumeur"
@@ -3107,7 +3107,7 @@
           "tags": {
             "physique": [
               "Cheveux verts",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -3133,8 +3133,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux verts": 2,
-              "Tatoué": 2,
-              "Bijoux / Piercings": 2
+              "Bijoux / Piercings": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 2,
@@ -3211,9 +3211,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Homme-poisson"
             ],
             "role": [
@@ -3323,7 +3323,7 @@
               "Grand",
               "Corpulent",
               "Cheveux roses",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef"
             ],
             "role": [
@@ -3399,10 +3399,10 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux rouges",
               "Cicatrice",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -3576,7 +3576,7 @@
               "Grand",
               "Cheveux gris / blancs",
               "Borgne",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -3630,7 +3630,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux violets",
               "Cicatrice"
             ],
@@ -3686,10 +3686,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2748-vnCKira7yjrp.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cicatrice",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Leader",
@@ -3791,9 +3791,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux violets",
-              "Barbu",
+              "Barbe",
               "Masque"
             ],
             "role": [
@@ -3818,9 +3818,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3,
               "Cheveux violets": 2,
-              "Masque": 2
+              "Masque": 2,
+              "Muscle": 3
             },
             "role": {
               "Criminel": 2
@@ -3845,9 +3845,9 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Lunettes",
               "Cicatrice",
               "Prothèse / Membre manquant"
@@ -3877,10 +3877,10 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
               "Lunettes": 2,
               "Cicatrice": 2,
-              "Prothèse / Membre manquant": 3
+              "Prothèse / Membre manquant": 3,
+              "Barbe": 2
             },
             "role": {
               "Bras droit": 3,
@@ -3986,7 +3986,7 @@
               "Âgé",
               "Corpulent",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Cicatrice",
               "Cornes",
@@ -4021,10 +4021,10 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
               "Moustachu": 2,
               "Cornes": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Barbe": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -4061,7 +4061,7 @@
               "Grand",
               "Cheveux longs",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Ailes",
               "Costume"
@@ -4197,7 +4197,7 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
+              "Muscle",
               "Chauve",
               "Lunettes",
               "Tenue traditionnelle"
@@ -4267,7 +4267,7 @@
               "Âgé",
               "Grand",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Cicatrice"
             ],
@@ -4333,7 +4333,7 @@
               "Âgé",
               "Cheveux longs",
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Cicatrice"
             ],
@@ -4364,8 +4364,8 @@
             "physique": {
               "Âgé": 2,
               "Cheveux blonds": 2,
-              "Barbu": 2,
-              "Moustachu": 2
+              "Moustachu": 2,
+              "Barbe": 2
             },
             "role": {
               "Chef militaire": 2,
@@ -4397,7 +4397,7 @@
             "physique": [
               "Cheveux longs",
               "Cheveux rouges",
-              "Barbu",
+              "Barbe",
               "Uniforme militaire"
             ],
             "role": [
@@ -4452,12 +4452,12 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b358881-5qntkHwHiSxY.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire"
             ],
             "role": [
@@ -4642,8 +4642,8 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Tatoué",
+              "Muscle",
+              "Tatouage",
               "Couvre-chef",
               "Uniforme militaire"
             ],
@@ -4672,10 +4672,10 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
-              "Tatoué": 2,
               "Couvre-chef": 2,
-              "Uniforme militaire": 2
+              "Uniforme militaire": 2,
+              "Tatouage": 2,
+              "Muscle": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -4764,7 +4764,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Barbu",
+              "Barbe",
               "Lunettes",
               "Uniforme militaire",
               "Costume"
@@ -4827,12 +4827,12 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux verts",
-              "Barbu",
+              "Barbe",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire"
             ],
             "role": [
@@ -4889,7 +4889,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
               "Uniforme militaire",
               "Tenue traditionnelle",
@@ -4947,8 +4947,8 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Moustachu",
               "Lunettes",
               "Couvre-chef",
@@ -4978,10 +4978,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Barbu": 3,
               "Moustachu": 2,
               "Couvre-chef": 2,
-              "Uniforme militaire": 2
+              "Uniforme militaire": 2,
+              "Barbe": 3
             },
             "role": {
               "Antagoniste": 2,
@@ -5011,9 +5011,9 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
               "Masque",
               "Uniforme militaire"
@@ -5044,8 +5044,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 2,
-              "Uniforme militaire": 2
+              "Uniforme militaire": 2,
+              "Muscle": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -5130,7 +5130,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Cicatrice",
               "Uniforme militaire",
@@ -5289,11 +5289,11 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef",
               "Costume"
             ],
@@ -5350,7 +5350,7 @@
               "Grand",
               "Cheveux blonds",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Fumeur",
               "Maquillage"
             ],
@@ -5379,9 +5379,9 @@
             "physique": {
               "Grand": 2,
               "Cheveux blonds": 2,
-              "Tatoué": 2,
               "Fumeur": 2,
-              "Maquillage": 3
+              "Maquillage": 3,
+              "Tatouage": 2
             },
             "role": {
               "Soldat": 2,
@@ -5410,7 +5410,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
               "Cornes",
               "Uniforme militaire",
@@ -5436,9 +5436,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Barbu": 2,
               "Cornes": 2,
-              "Malade": 2
+              "Malade": 2,
+              "Barbe": 2
             },
             "role": {
               "Chef militaire": 3,
@@ -5462,7 +5462,7 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Tatoué",
+              "Tatouage",
               "Cape"
             ],
             "role": [
@@ -5487,8 +5487,8 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Tatoué": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 3,
@@ -5629,7 +5629,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Chauve",
               "Masque",
               "Cape"
@@ -5730,8 +5730,8 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Moustachu",
               "Tenue traditionnelle"
             ],
@@ -6015,7 +6015,7 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Tenue traditionnelle"
             ],
@@ -6122,8 +6122,8 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Barbu",
-              "Tatoué",
+              "Barbe",
+              "Tatouage",
               "Ailes",
               "Cornes",
               "Yeux spéciaux"
@@ -6241,7 +6241,7 @@
             "physique": [
               "Âgé",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Couvre-chef",
               "Malade"
@@ -6458,9 +6458,9 @@
             "physique": [
               "Grand",
               "Chauve",
-              "Barbu",
+              "Barbe",
               "Moustachu",
-              "Tatoué",
+              "Tatouage",
               "Cornes"
             ],
             "role": [
@@ -6488,10 +6488,10 @@
             "physique": {
               "Grand": 3,
               "Chauve": 2,
-              "Barbu": 2,
               "Moustachu": 2,
-              "Tatoué": 2,
-              "Cornes": 3
+              "Cornes": 3,
+              "Tatouage": 2,
+              "Barbe": 2
             },
             "role": {
               "Leader": 3,
@@ -6544,7 +6544,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cheveux rouges",
               "Cheveux bleus",
@@ -6585,9 +6585,6 @@
             ]
           },
           "tagRarity": {
-            "physique": {
-              "Musclé": 2
-            },
             "role": {
               "Protagoniste": 3,
               "Maître / Mentor": 2,
@@ -6617,6 +6614,9 @@
               "Saiyan": 3,
               "Super Saiyan": 3,
               "Z Team": 3
+            },
+            "physique": {
+              "Muscle": 2
             }
           }
         },
@@ -6626,7 +6626,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cheveux rouges",
               "Cheveux bleus",
@@ -6891,7 +6891,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cheveux violets"
             ],
@@ -7005,7 +7005,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5499-Cn9kTD2J9dU5.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Chauve",
               "Yeux spéciaux"
             ],
@@ -7062,7 +7062,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4014-of2ONLvA7T8p.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cicatrice"
             ],
@@ -7383,7 +7383,7 @@
             "physique": [
               "Âgé",
               "Chauve",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Lunettes"
             ],
@@ -7412,9 +7412,9 @@
             "physique": {
               "Âgé": 3,
               "Chauve": 2,
-              "Barbu": 2,
               "Moustachu": 2,
-              "Lunettes": 2
+              "Lunettes": 2,
+              "Barbe": 2
             },
             "role": {
               "Maître / Mentor": 3,
@@ -7534,7 +7534,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/9377.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Moustachu"
             ],
@@ -7966,7 +7966,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/5224.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Chauve",
               "Moustachu"
             ],
@@ -7994,9 +7994,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 2,
               "Chauve": 2,
-              "Moustachu": 2
+              "Moustachu": 2,
+              "Muscle": 2
             },
             "role": {
               "Soldat": 2,
@@ -8023,7 +8023,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/6155.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Queue"
             ],
@@ -8295,7 +8295,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux blonds"
             ],
             "role": [
@@ -8323,7 +8323,7 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3
+              "Muscle": 3
             },
             "role": {
               "Antagoniste": 2,
@@ -8508,7 +8508,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126199-SKYF7o73fQtX.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux roses",
               "Bijoux / Piercings"
             ],
@@ -8623,7 +8623,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Non-humain"
             ],
@@ -8649,9 +8649,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Non-humain": 2,
-              "Cheveux gris / blancs": 2
+              "Cheveux gris / blancs": 2,
+              "Muscle": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -9659,7 +9659,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6122-N8XCxV2YPd1r.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cicatrice",
               "Queue"
             ],
@@ -10000,7 +10000,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Non-humain",
               "Peau colorée"
             ],
@@ -10027,9 +10027,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3,
               "Non-humain": 2,
-              "Peau colorée": 2
+              "Peau colorée": 2,
+              "Muscle": 3
             },
             "role": {
               "Extraterrestre": 2,
@@ -10157,7 +10157,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127219-K9EvieXhNYzg.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Uniforme militaire"
             ],
@@ -10263,7 +10263,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Musclé",
+              "Muscle",
               "Cheveux verts"
             ],
             "role": [
@@ -10289,7 +10289,7 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Musclé": 2
+              "Muscle": 2
             },
             "role": {
               "Extraterrestre": 2
@@ -10936,7 +10936,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Uniforme militaire"
             ],
             "role": [
@@ -10980,7 +10980,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Uniforme militaire"
             ],
             "role": [
@@ -11216,7 +11216,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3495-dtw0gHa5SOo6.png",
           "tags": {
             "physique": [
-              "Tatoué",
+              "Tatouage",
               "Yeux spéciaux"
             ],
             "role": [
@@ -11236,9 +11236,6 @@
             ]
           },
           "tagRarity": {
-            "physique": {
-              "Tatoué": 2
-            },
             "role": {
               "Ninja": 2
             },
@@ -11249,6 +11246,9 @@
             "caractere": {
               "Arrogant": 2,
               "Impulsif": 2
+            },
+            "physique": {
+              "Tatouage": 2
             }
           }
         },
@@ -11619,7 +11619,7 @@
             "physique": [
               "Âgé",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Fumeur"
             ],
             "role": [
@@ -11871,7 +11871,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Barbu",
+              "Barbe",
               "Uniforme militaire",
               "Fumeur"
             ],
@@ -11892,8 +11892,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Barbu": 2,
-              "Fumeur": 3
+              "Fumeur": 3,
+              "Barbe": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -11971,7 +11971,7 @@
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Leader",
@@ -12542,7 +12542,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux bleus",
               "Bijoux / Piercings",
               "Peau colorée"
@@ -12768,7 +12768,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3178-fCqs5wyV0dlJ.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cicatrice",
               "Bijoux / Piercings",
               "Masque",
@@ -12946,7 +12946,7 @@
           "tags": {
             "physique": [
               "Cheveux rouges",
-              "Tatoué",
+              "Tatouage",
               "Yeux spéciaux",
               "Cernes"
             ],
@@ -12975,8 +12975,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux rouges": 2,
-              "Tatoué": 2,
-              "Cernes": 2
+              "Cernes": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 3,
@@ -13093,10 +13093,10 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire",
               "Peau mate"
             ],
@@ -13123,10 +13123,10 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Lunettes": 2,
-              "Tatoué": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Tatouage": 2,
+              "Muscle": 2
             },
             "role": {
               "Musicien": 3,
@@ -13204,7 +13204,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b728-zHw77BzLzQKT.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Masque"
             ],
             "role": [
@@ -13249,9 +13249,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Barbu",
-              "Tatoué",
+              "Muscle",
+              "Barbe",
+              "Tatouage",
               "Prothèse / Membre manquant",
               "Peau mate"
             ],
@@ -13279,9 +13279,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3,
               "Prothèse / Membre manquant": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Muscle": 3
             },
             "role": {
               "Leader": 3,
@@ -13366,7 +13366,7 @@
               "Âgé",
               "Petit",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Nez remarquable"
             ],
@@ -13424,7 +13424,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Moustachu"
             ],
             "role": [
@@ -13478,11 +13478,11 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire",
               "Peau mate"
             ],
@@ -13510,11 +13510,11 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3,
               "Cheveux gris / blancs": 2,
-              "Barbu": 2,
               "Cicatrice": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Muscle": 3,
+              "Barbe": 2
             },
             "role": {
               "Leader": 3,
@@ -13700,7 +13700,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n15081-Lu1emOxDIBl3.png",
           "tags": {
             "physique": [
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire"
             ],
             "role": [
@@ -13741,7 +13741,7 @@
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire",
               "Peau mate"
             ],
@@ -13769,8 +13769,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
-              "Tatoué": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Tatouage": 2
             },
             "role": {
               "Bras droit": 2,
@@ -14167,7 +14167,7 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux blonds",
               "Cicatrice",
@@ -14271,7 +14271,7 @@
             "physique": [
               "Âgé",
               "Cheveux roux",
-              "Barbu",
+              "Barbe",
               "Couvre-chef"
             ],
             "role": [
@@ -14295,8 +14295,8 @@
             "physique": {
               "Âgé": 2,
               "Cheveux roux": 2,
-              "Barbu": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Barbe": 2
             },
             "role": {
               "Ninja": 2
@@ -14759,7 +14759,7 @@
             "physique": [
               "Âgé",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Cornes",
               "Yeux spéciaux"
             ],
@@ -14786,9 +14786,9 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
               "Cornes": 2,
-              "Yeux spéciaux": 3
+              "Yeux spéciaux": 3,
+              "Barbe": 2
             },
             "role": {
               "Religieux": 3,
@@ -14918,7 +14918,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux roux"
             ],
             "role": [
@@ -14944,8 +14944,8 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
-              "Cheveux roux": 2
+              "Cheveux roux": 2,
+              "Muscle": 2
             },
             "role": {
               "Prisonnier": 2,
@@ -14972,7 +14972,7 @@
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
-              "Tatoué",
+              "Tatouage",
               "Malade"
             ],
             "role": [
@@ -15612,9 +15612,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
-              "Tatoué",
+              "Tatouage",
               "Peau mate"
             ],
             "role": [
@@ -15638,8 +15638,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 2,
-              "Peau mate": 3
+              "Peau mate": 3,
+              "Muscle": 2
             },
             "role": {
               "Allié": 2
@@ -15667,7 +15667,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Couvre-chef",
               "Tenue traditionnelle"
             ],
@@ -15789,8 +15789,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2553-tDUlab4F0lFJ.png",
           "tags": {
             "physique": [
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -15995,7 +15995,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cicatrice",
               "Borgne",
               "Bijoux / Piercings",
@@ -16114,7 +16114,7 @@
             "physique": [
               "Âgé",
               "Chauve",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Cicatrice",
               "Tenue traditionnelle"
@@ -16143,10 +16143,10 @@
             "physique": {
               "Âgé": 3,
               "Chauve": 2,
-              "Barbu": 3,
               "Moustachu": 2,
               "Cicatrice": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Barbe": 3
             },
             "role": {
               "Leader": 3,
@@ -16177,7 +16177,7 @@
             "physique": [
               "Grand",
               "Cheveux longs",
-              "Barbu",
+              "Barbe",
               "Couvre-chef",
               "Tenue traditionnelle"
             ],
@@ -16518,7 +16518,7 @@
           "tags": {
             "physique": [
               "Cheveux rouges",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -16548,8 +16548,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux rouges": 2,
-              "Tatoué": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -16907,7 +16907,7 @@
           "tags": {
             "physique": [
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -16931,8 +16931,8 @@
           "tagRarity": {
             "physique": {
               "Cicatrice": 3,
-              "Tatoué": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Tatouage": 2
             },
             "role": {
               "Bras droit": 2,
@@ -17060,7 +17060,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png",
           "tags": {
             "physique": [
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Cornes",
               "Queue",
@@ -17119,9 +17119,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Masque"
             ],
@@ -17175,8 +17175,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3212-F5qZe4NWlZq9.png",
           "tags": {
             "physique": [
-              "Barbu",
-              "Tatoué",
+              "Barbe",
+              "Tatouage",
               "Non-humain",
               "Masque"
             ],
@@ -17231,7 +17231,7 @@
               "Femme",
               "Cheveux verts",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Masque"
             ],
@@ -17284,7 +17284,7 @@
               "Grand",
               "Cheveux longs",
               "Borgne",
-              "Tatoué",
+              "Tatouage",
               "Non-humain"
             ],
             "role": [
@@ -17334,7 +17334,7 @@
             "physique": [
               "Cheveux roses",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Non-humain"
             ],
             "role": [
@@ -17388,10 +17388,10 @@
             "physique": [
               "Âgé",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Couvre-chef"
             ],
@@ -17417,10 +17417,10 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
               "Moustachu": 2,
               "Non-humain": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Barbe": 2
             },
             "role": {
               "Roi / Reine": 3,
@@ -17447,7 +17447,7 @@
             "physique": [
               "Femme",
               "Cheveux blonds",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Masque",
               "Peau mate"
@@ -17504,8 +17504,8 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
-              "Tatoué",
+              "Muscle",
+              "Tatouage",
               "Non-humain"
             ],
             "role": [
@@ -17529,8 +17529,8 @@
           "tagRarity": {
             "physique": {
               "Grand": 3,
-              "Musclé": 2,
-              "Non-humain": 2
+              "Non-humain": 2,
+              "Muscle": 2
             },
             "role": {
               "Organisation": 2
@@ -17867,9 +17867,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
-              "Barbu",
+              "Barbe",
               "Couvre-chef",
               "Uniforme militaire"
             ],
@@ -17897,8 +17897,8 @@
             "physique": {
               "Grand": 3,
               "Cheveux blonds": 2,
-              "Barbu": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Barbe": 2
             },
             "role": {
               "Soldat": 2
@@ -17981,7 +17981,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Tatoué",
+              "Tatouage",
               "Prothèse / Membre manquant"
             ],
             "role": [
@@ -18025,7 +18025,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1091-yuxA8VXns4ui.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Couvre-chef",
               "Tenue traditionnelle"
             ],
@@ -18320,7 +18320,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/26-VpZXIwOdcz8p.jpg",
           "tags": {
             "physique": [
-              "Barbu",
+              "Barbe",
               "Couvre-chef"
             ],
             "role": [
@@ -18374,7 +18374,7 @@
               "Âgé",
               "Chauve",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Tenue traditionnelle"
             ],
@@ -18402,9 +18402,9 @@
             "physique": {
               "Âgé": 3,
               "Chauve": 2,
-              "Barbu": 2,
               "Moustachu": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Barbe": 2
             },
             "role": {
               "Leader": 3,
@@ -18573,7 +18573,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29809-wAoam5TkZilJ.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux verts"
             ],
             "role": [
@@ -18621,7 +18621,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Lunettes",
               "Fumeur"
@@ -18647,9 +18647,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Cheveux gris / blancs": 2,
-              "Fumeur": 3
+              "Fumeur": 3,
+              "Muscle": 2
             },
             "role": {
               "Maître / Mentor": 2
@@ -18936,7 +18936,7 @@
           "tags": {
             "physique": [
               "Cheveux longs",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Yeux spéciaux"
             ],
@@ -18968,7 +18968,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux longs": 3,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -19003,7 +19003,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux gris / blancs"
             ],
@@ -19206,7 +19206,7 @@
           "tags": {
             "physique": [
               "Enfant",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -19232,8 +19232,8 @@
           "tagRarity": {
             "physique": {
               "Enfant": 2,
-              "Tatoué": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Tatouage": 2
             },
             "role": {
               "Assassin": 2,
@@ -19261,7 +19261,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b60009-e0TWRv9Mwvtd.jpg",
           "tags": {
             "physique": [
-              "Barbu",
+              "Barbe",
               "Lunettes",
               "Costume"
             ],
@@ -19307,7 +19307,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
           "tags": {
             "physique": [
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -19333,8 +19333,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
-              "Bijoux / Piercings": 2
+              "Bijoux / Piercings": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 3,
@@ -19364,7 +19364,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux rouges",
               "Maquillage"
             ],
@@ -19423,7 +19423,7 @@
           "tags": {
             "physique": [
               "Petit",
-              "Tatoué",
+              "Tatouage",
               "Masque"
             ],
             "role": [
@@ -19448,8 +19448,8 @@
           "tagRarity": {
             "physique": {
               "Petit": 2,
-              "Tatoué": 2,
-              "Masque": 2
+              "Masque": 2,
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19476,9 +19476,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n5834-s3A4bR8IX01p.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -19501,8 +19501,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19529,7 +19529,7 @@
           "tags": {
             "physique": [
               "Cheveux longs",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -19554,8 +19554,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux longs": 2,
-              "Tatoué": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19582,9 +19582,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -19609,9 +19609,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 3,
               "Cheveux gris / blancs": 2,
-              "Tatoué": 2
+              "Tatouage": 2,
+              "Muscle": 3
             },
             "role": {
               "Criminel": 2,
@@ -19641,7 +19641,7 @@
             "physique": [
               "Femme",
               "Cheveux roses",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -19667,7 +19667,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux roses": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19695,7 +19695,7 @@
             "physique": [
               "Femme",
               "Lunettes",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -19719,7 +19719,7 @@
             "physique": {
               "Femme": 2,
               "Lunettes": 3,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19746,7 +19746,7 @@
             "physique": [
               "Femme",
               "Cheveux blonds",
-              "Tatoué",
+              "Tatouage",
               "Costume"
             ],
             "role": [
@@ -19772,8 +19772,8 @@
             "physique": {
               "Femme": 2,
               "Cheveux blonds": 2,
-              "Tatoué": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19802,7 +19802,7 @@
               "Grand",
               "Cheveux violets",
               "Cicatrice",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -19826,7 +19826,7 @@
             "physique": {
               "Cheveux violets": 2,
               "Cicatrice": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -19852,7 +19852,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Antagoniste",
@@ -19875,8 +19875,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Tatouage": 2
             },
             "role": {
               "Criminel": 2,
@@ -20072,7 +20072,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Animal anthropomorphe",
               "Peau colorée"
             ],
@@ -20098,9 +20098,9 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
-              "Musclé": 2,
               "Animal anthropomorphe": 2,
-              "Peau colorée": 2
+              "Peau colorée": 2,
+              "Muscle": 2
             },
             "role": {
               "Garde du corps": 2
@@ -20727,10 +20727,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux roses",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Démon"
             ],
@@ -20773,8 +20773,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux roses": 2,
-              "Tatoué": 2,
-              "Démon": 2
+              "Démon": 2,
+              "Tatouage": 2
             },
             "role": {
               "Protagoniste": 3,
@@ -20815,7 +20815,7 @@
             "physique": [
               "Femme",
               "Cheveux blonds",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Allié",
@@ -20850,7 +20850,7 @@
             "physique": {
               "Femme": 3,
               "Cheveux blonds": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -20883,9 +20883,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -20924,8 +20924,8 @@
           "tagRarity": {
             "physique": {
               "Cicatrice": 2,
-              "Tatoué": 2,
-              "Bijoux / Piercings": 2
+              "Bijoux / Piercings": 2,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -20965,7 +20965,7 @@
             "physique": [
               "Femme",
               "Cheveux rouges",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Prothèse / Membre manquant"
             ],
@@ -21004,8 +21004,8 @@
             "physique": {
               "Femme": 3,
               "Cheveux rouges": 2,
-              "Tatoué": 2,
-              "Prothèse / Membre manquant": 2
+              "Prothèse / Membre manquant": 2,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -21044,7 +21044,7 @@
           "tags": {
             "physique": [
               "Petit",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Animal anthropomorphe"
             ],
@@ -21071,9 +21071,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Tatoué": 2,
               "Ailes": 2,
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 3,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -21102,7 +21102,7 @@
               "Enfant",
               "Cheveux bleus",
               "Cheveux roses",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Allié",
@@ -21137,7 +21137,7 @@
               "Femme": 2,
               "Enfant": 2,
               "Cheveux bleus": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -21170,7 +21170,7 @@
             "physique": [
               "Femme",
               "Petit",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Animal anthropomorphe"
             ],
@@ -21201,9 +21201,9 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Tatoué": 2,
               "Ailes": 2,
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 3,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2,
@@ -21233,7 +21233,7 @@
             "physique": [
               "Femme",
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef"
             ],
             "role": [
@@ -21267,8 +21267,8 @@
             "physique": {
               "Femme": 2,
               "Cheveux bleus": 2,
-              "Tatoué": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Tatouage": 2
             },
             "role": {
               "Ennemi devenu allié": 2,
@@ -21299,10 +21299,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16893-l9HhHQ8j09H5.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Yeux spéciaux"
             ],
@@ -21346,8 +21346,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux longs": 2,
-              "Tatoué": 2,
-              "Bijoux / Piercings": 3
+              "Bijoux / Piercings": 3,
+              "Tatouage": 2
             },
             "role": {
               "Rival": 2,
@@ -21387,9 +21387,9 @@
           "tags": {
             "physique": [
               "Petit",
-              "Musclé",
+              "Muscle",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Animal anthropomorphe"
             ],
@@ -21421,9 +21421,9 @@
           "tagRarity": {
             "physique": {
               "Cicatrice": 2,
-              "Tatoué": 2,
               "Ailes": 2,
-              "Animal anthropomorphe": 3
+              "Animal anthropomorphe": 3,
+              "Tatouage": 2
             },
             "role": {
               "Chef militaire": 2,
@@ -21452,7 +21452,7 @@
             "physique": [
               "Femme",
               "Cheveux gris / blancs",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Queue",
               "Démon"
@@ -21488,10 +21488,10 @@
             "physique": {
               "Femme": 2,
               "Cheveux gris / blancs": 2,
-              "Tatoué": 2,
               "Ailes": 2,
               "Queue": 2,
-              "Démon": 2
+              "Démon": 2,
+              "Tatouage": 2
             },
             "role": {
               "Rival": 2,
@@ -21523,10 +21523,10 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -21555,10 +21555,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 3,
               "Cheveux gris / blancs": 2,
               "Cicatrice": 2,
-              "Tatoué": 2
+              "Tatouage": 2,
+              "Muscle": 3
             },
             "role": {
               "Frère / Soeur": 2
@@ -21590,9 +21590,9 @@
               "Petit",
               "Chauve",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef"
             ],
             "role": [
@@ -21625,7 +21625,7 @@
               "Petit": 2,
               "Chauve": 2,
               "Moustachu": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Leader": 3,
@@ -21656,10 +21656,10 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Cape",
               "Fumeur"
             ],
@@ -21696,8 +21696,8 @@
             "physique": {
               "Cheveux blonds": 2,
               "Cicatrice": 3,
-              "Tatoué": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Tatouage": 2
             },
             "role": {
               "Héritier / Héritière": 2,
@@ -21728,11 +21728,11 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux roux",
-              "Barbu",
+              "Barbe",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Cape",
               "Prothèse / Membre manquant"
             ],
@@ -21761,9 +21761,9 @@
           "tagRarity": {
             "physique": {
               "Cheveux roux": 2,
-              "Tatoué": 2,
               "Cape": 2,
-              "Prothèse / Membre manquant": 3
+              "Prothèse / Membre manquant": 3,
+              "Tatouage": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -21793,7 +21793,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -21822,7 +21822,7 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "style-de-combat": {
               "Magie": 3,
@@ -21848,7 +21848,7 @@
               "Femme",
               "Petit",
               "Cheveux bleus",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Allié",
@@ -21876,7 +21876,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux bleus": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Espion": 2
@@ -21905,7 +21905,7 @@
               "Femme",
               "Petit",
               "Cheveux blonds",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings"
             ],
             "role": [
@@ -21941,7 +21941,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux blonds": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Leader": 3,
@@ -21976,7 +21976,7 @@
           "tags": {
             "physique": [
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef",
               "Masque",
               "Cape"
@@ -22010,9 +22010,9 @@
           "tagRarity": {
             "physique": {
               "Cheveux bleus": 2,
-              "Tatoué": 2,
               "Masque": 3,
-              "Cape": 2
+              "Cape": 2,
+              "Tatouage": 2
             },
             "role": {
               "Roi / Reine": 2,
@@ -22043,7 +22043,7 @@
             "physique": [
               "Cheveux roux",
               "Lunettes",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Non-humain",
               "Costume"
@@ -22073,10 +22073,10 @@
             "physique": {
               "Cheveux roux": 2,
               "Lunettes": 3,
-              "Tatoué": 2,
               "Bijoux / Piercings": 2,
               "Non-humain": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Tatouage": 2
             },
             "role": {
               "Garde du corps": 2
@@ -22103,9 +22103,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b22751-ITQZWdiz8Ym7.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Masque",
               "Cape"
             ],
@@ -22142,8 +22142,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux bleus": 2,
-              "Tatoué": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Tatouage": 2
             },
             "role": {
               "Leader": 2,
@@ -22183,7 +22183,7 @@
               "Cheveux gris / blancs",
               "Cheveux violets",
               "Cicatrice",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Leader",
@@ -22219,7 +22219,7 @@
             "physique": {
               "Femme": 2,
               "Cheveux violets": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Espion": 2,
@@ -22250,9 +22250,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/23843.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux bleus",
-              "Tatoué"
+              "Tatouage"
             ],
             "role": [
               "Rival",
@@ -22282,7 +22282,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux bleus": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Rival": 2,
@@ -22312,10 +22312,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51171-XAJmBTPvVPv5.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Cicatrice",
-              "Tatoué",
+              "Tatouage",
               "Bijoux / Piercings",
               "Yeux spéciaux"
             ],
@@ -22349,7 +22349,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux blonds": 2,
-              "Tatoué": 2
+              "Tatouage": 2
             },
             "role": {
               "Rival": 2,
@@ -22382,7 +22382,7 @@
             "physique": [
               "Cheveux longs",
               "Borgne",
-              "Tatoué",
+              "Tatouage",
               "Cape",
               "Yeux spéciaux"
             ],
@@ -22411,8 +22411,8 @@
           "tagRarity": {
             "physique": {
               "Borgne": 2,
-              "Tatoué": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Tatouage": 2
             },
             "role": {
               "Ennemi devenu allié": 2
@@ -22441,7 +22441,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Tatoué",
+              "Tatouage",
               "Cornes",
               "Démon",
               "Tenue traditionnelle"
@@ -22477,9 +22477,9 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Tatoué": 2,
               "Cornes": 2,
-              "Démon": 2
+              "Démon": 2,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -22510,7 +22510,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Tatoué",
+              "Tatouage",
               "Tenue traditionnelle",
               "Costume"
             ],
@@ -22539,8 +22539,8 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Tatoué": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Tatouage": 2
             },
             "role": {
               "Frère / Soeur": 2
@@ -22570,9 +22570,9 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Chauve",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef",
               "Tenue traditionnelle"
             ],
@@ -22598,9 +22598,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 2,
               "Chauve": 2,
-              "Tatoué": 2
+              "Tatouage": 2,
+              "Muscle": 2
             },
             "style-de-combat": {
               "Magie": 3,
@@ -22625,7 +22625,7 @@
               "Petit",
               "Corpulent",
               "Cheveux roux",
-              "Tatoué",
+              "Tatouage",
               "Costume",
               "Nez remarquable"
             ],
@@ -22657,9 +22657,9 @@
             "physique": {
               "Petit": 2,
               "Cheveux roux": 2,
-              "Tatoué": 2,
               "Costume": 2,
-              "Nez remarquable": 2
+              "Nez remarquable": 2,
+              "Tatouage": 2
             },
             "style-de-combat": {
               "Magie": 3,
@@ -22749,10 +22749,10 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux bleus",
-              "Tatoué",
+              "Tatouage",
               "Ailes",
               "Queue",
               "Non-humain",
@@ -22920,8 +22920,8 @@
             "physique": [
               "Âgé",
               "Cheveux gris / blancs",
-              "Barbu",
-              "Tatoué",
+              "Barbe",
+              "Tatouage",
               "Cape"
             ],
             "role": [
@@ -22956,8 +22956,8 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Barbe": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -22992,7 +22992,7 @@
             "physique": [
               "Cheveux longs",
               "Cheveux violets",
-              "Tatoué",
+              "Tatouage",
               "Non-humain",
               "Démon"
             ],
@@ -23026,9 +23026,9 @@
             "physique": {
               "Cheveux longs": 2,
               "Cheveux violets": 2,
-              "Tatoué": 2,
               "Non-humain": 2,
-              "Démon": 3
+              "Démon": 3,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -23061,10 +23061,10 @@
           "tags": {
             "physique": [
               "Âgé",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux gris / blancs",
-              "Barbu",
+              "Barbe",
               "Moustachu",
               "Borgne",
               "Couvre-chef",
@@ -23099,11 +23099,11 @@
           "tagRarity": {
             "physique": {
               "Âgé": 2,
-              "Barbu": 2,
               "Moustachu": 2,
               "Borgne": 2,
               "Cape": 2,
-              "Yeux spéciaux": 2
+              "Yeux spéciaux": 2,
+              "Barbe": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -23136,7 +23136,7 @@
             "physique": [
               "Cheveux longs",
               "Cheveux rouges",
-              "Tatoué",
+              "Tatouage",
               "Couvre-chef"
             ],
             "role": [
@@ -23167,8 +23167,8 @@
             "physique": {
               "Cheveux longs": 2,
               "Cheveux rouges": 2,
-              "Tatoué": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -23199,10 +23199,10 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b34392-lhzXJ1s4vJuj.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cheveux gris / blancs",
-              "Tatoué",
+              "Tatouage",
               "Peau mate"
             ],
             "role": [
@@ -23233,8 +23233,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
-              "Tatoué": 2,
-              "Peau mate": 2
+              "Peau mate": 2,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -23267,8 +23267,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126468-0LxXYtNk75uM.jpg",
           "tags": {
             "physique": [
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Cicatrice",
               "Bijoux / Piercings"
             ],
@@ -23470,7 +23470,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux roses",
               "Cicatrice",
               "Uniforme militaire"
@@ -23686,7 +23686,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux gris / blancs",
               "Lunettes",
               "Yeux spéciaux"
@@ -23838,7 +23838,7 @@
           "tags": {
             "physique": [
               "Femme",
-              "Musclé",
+              "Muscle",
               "Cheveux verts",
               "Lunettes",
               "Cicatrice",
@@ -23920,7 +23920,7 @@
           "tags": {
             "physique": [
               "Cheveux blonds",
-              "Tatoué",
+              "Tatouage",
               "Uniforme militaire",
               "Prothèse / Membre manquant"
             ],
@@ -23947,8 +23947,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux blonds": 2,
-              "Tatoué": 2,
-              "Prothèse / Membre manquant": 3
+              "Prothèse / Membre manquant": 3,
+              "Tatouage": 2
             },
             "role": {
               "Allié": 2
@@ -24035,7 +24035,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Lunettes",
               "Costume"
@@ -24095,7 +24095,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197584-fK7Jc6DLfx7e.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux blonds",
               "Uniforme militaire",
               "Peau mate"
@@ -24156,8 +24156,8 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189237-ZxNJwVPL8DvW.png",
           "tags": {
             "physique": [
-              "Musclé",
-              "Barbu",
+              "Muscle",
+              "Barbe",
               "Lunettes"
             ],
             "role": [
@@ -24262,7 +24262,7 @@
           "tags": {
             "physique": [
               "Grand",
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Cicatrice",
               "Prothèse / Membre manquant"
@@ -24295,9 +24295,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Musclé": 3,
               "Cicatrice": 2,
-              "Prothèse / Membre manquant": 2
+              "Prothèse / Membre manquant": 2,
+              "Muscle": 3
             },
             "role": {
               "Maître / Mentor": 2
@@ -24543,9 +24543,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux roses",
-              "Tatoué",
+              "Tatouage",
               "Yeux spéciaux",
               "Tenue traditionnelle"
             ],
@@ -24582,9 +24582,9 @@
           "tagRarity": {
             "physique": {
               "Cheveux roses": 2,
-              "Tatoué": 2,
               "Yeux spéciaux": 3,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Tatouage": 2
             },
             "role": {
               "Antagoniste": 3
@@ -24619,7 +24619,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cheveux longs",
               "Bijoux / Piercings",
               "Tenue traditionnelle"
@@ -25047,7 +25047,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg",
           "tags": {
             "physique": [
-              "Musclé",
+              "Muscle",
               "Cicatrice",
               "Tenue traditionnelle"
             ],
