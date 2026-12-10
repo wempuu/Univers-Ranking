@@ -82,7 +82,6 @@ Incompatibilités :
 - INTERDIT : Peau mate + Peau colorée
 - INTERDIT : Ennemi devenu allié + Antagoniste
 - INTERDIT : Protagoniste + Allié
-- INTERDIT : Akatsuki + Cape
 - INTERDIT : Capitaine + Chef militaire (sauf : Genryusai Yamamoto)
 
 Raretés impossibles :
