@@ -10,7 +10,7 @@ Univers-Ranking is a pop culture mini games website (French UI), hosted on GitHu
 
 - Always ask the user before every `git push`, for each change, even small ones and even if earlier pushes were approved. Commit locally, then ask.
 - The editors commit straight to GitHub, so the local clone falls behind: always `git pull` before editing anything locally, especially `data/mangas.json`.
-- Cache busting: every page loads `style.css?v=N` and `*.js?v=N` (currently `v=91`). When changing any CSS/JS, bump `N` in all `*.html` files.
+- Cache busting: every page loads `style.css?v=N` and `*.js?v=N` (currently `v=92`). When changing any CSS/JS, bump `N` in all `*.html` files.
 - All pages share the same header/nav (logo = link to home, then Catalogue, Jeux; the footer has "Accueil"): keep them in sync. `anim.js` goes in every page's `<head>` right after style.css.
 - Testing editors in the local preview browser: the user may have a real token in that browser's localStorage (`ur-github-token`). Never submit a fake token or call `storeToken` without checking it first, mock `fetch` before any action that could publish, and remove the mock as soon as the test ends (a leftover mock once broke the user's real "Publier").
 - Scripts containing non-ASCII characters must be saved as UTF-8 **with BOM** (Windows PowerShell 5.1).

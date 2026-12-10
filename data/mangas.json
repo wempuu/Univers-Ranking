@@ -28973,6 +28973,7 @@
               "Organisation"
             ],
             "style-de-combat": [
+              "Barrière / Bouclier",
               "Modification corporelle"
             ],
             "caractere": [
@@ -29002,6 +29003,7 @@
               "Organisation": 2
             },
             "style-de-combat": {
+              "Barrière / Bouclier": 2,
               "Modification corporelle": 2
             },
             "caractere": {
@@ -29068,7 +29070,7 @@
               "Couple": 2
             },
             "style-de-combat": {
-              "Combat aux jambes": 3,
+              "Combat aux jambes": 2,
               "Battle IQ": 2
             },
             "caractere": {
@@ -29176,6 +29178,7 @@
             ],
             "role": [
               "Allié",
+              "Bras droit",
               "Maître / Mentor",
               "Frère / Soeur"
             ],
@@ -29206,6 +29209,7 @@
               "Masque": 2
             },
             "role": {
+              "Bras droit": 3,
               "Maître / Mentor": 2,
               "Frère / Soeur": 2
             },
@@ -29241,7 +29245,6 @@
               "Yeux spéciaux"
             ],
             "role": [
-              "Antagoniste",
               "Allié",
               "Leader",
               "Marchand",
@@ -29411,7 +29414,7 @@
               "Esclave / Opprimé": 2,
               "Fugitif": 2,
               "Frère / Soeur": 2,
-              "Noble déchu": 3
+              "Noble déchu": 2
             },
             "style-de-combat": {
               "Régénération": 3,
@@ -29575,7 +29578,7 @@
               "Excentrique": 2
             },
             "univers": {
-              "Mi-goule": 3,
+              "Mi-goule": 2,
               "Arbre Aogiri": 3
             }
           }
@@ -29587,6 +29590,7 @@
           "tags": {
             "physique": [
               "Cheveux gris / blancs",
+              "Queue",
               "Masque",
               "Yeux spéciaux"
             ],
@@ -29621,6 +29625,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux gris / blancs": 2,
+              "Queue": 2,
               "Masque": 2
             },
             "role": {
@@ -29791,10 +29796,13 @@
             "physique": [
               "Grand",
               "Cheveux longs",
+              "Queue",
               "Masque"
             ],
             "role": [
               "Antagoniste",
+              "Leader",
+              "Criminel",
               "Parent",
               "Garde du corps",
               "Organisation"
@@ -29820,9 +29828,12 @@
           "tagRarity": {
             "physique": {
               "Grand": 2,
+              "Queue": 2,
               "Masque": 3
             },
             "role": {
+              "Leader": 2,
+              "Criminel": 2,
               "Parent": 2,
               "Garde du corps": 2,
               "Organisation": 3
@@ -29856,6 +29867,7 @@
             ],
             "role": [
               "Rival",
+              "Soldat",
               "Prisonnier",
               "Traître",
               "Ennemi devenu allié",
@@ -29865,6 +29877,7 @@
             "style-de-combat": [
               "Arme Tranchante",
               "Transformation",
+              "Régénération",
               "Projectiles"
             ],
             "caractere": [
@@ -29894,6 +29907,7 @@
             "style-de-combat": {
               "Arme Tranchante": 2,
               "Transformation": 2,
+              "Régénération": 2,
               "Projectiles": 2
             },
             "caractere": {
@@ -29922,6 +29936,7 @@
               "Antagoniste",
               "Leader",
               "Maître / Mentor",
+              "Soldat",
               "Chef militaire",
               "Traître",
               "Frère / Soeur"
@@ -29957,6 +29972,7 @@
               "Antagoniste": 3,
               "Leader": 2,
               "Maître / Mentor": 3,
+              "Soldat": 2,
               "Chef militaire": 2,
               "Traître": 2,
               "Frère / Soeur": 2
@@ -29990,6 +30006,7 @@
               "Muscle",
               "Bijoux / Piercings",
               "Yeux spéciaux",
+              "Prothèse / Membre manquant",
               "Costume"
             ],
             "role": [
@@ -30023,6 +30040,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Prothèse / Membre manquant": 3,
               "Costume": 2
             },
             "role": {
@@ -30188,6 +30206,7 @@
               "Uniforme militaire"
             ],
             "role": [
+              "Allié",
               "Maître / Mentor",
               "Soldat",
               "Traître",
@@ -30218,6 +30237,7 @@
               "Cheveux blonds": 2
             },
             "role": {
+              "Allié": 2,
               "Maître / Mentor": 3,
               "Soldat": 2,
               "Orphelin": 2
@@ -30254,6 +30274,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Leader",
               "Maître / Mentor",
               "Soldat",
               "Chef militaire",
@@ -30280,6 +30301,7 @@
             },
             "role": {
               "Antagoniste": 2,
+              "Leader": 2,
               "Maître / Mentor": 2,
               "Soldat": 2,
               "Chef militaire": 2,
@@ -30458,15 +30480,15 @@
               "Cheveux verts",
               "Cicatrice",
               "Borgne",
-              "Uniforme militaire"
+              "Uniforme militaire",
+              "Yeux spéciaux"
             ],
             "role": [
               "Antagoniste",
               "Élève",
               "Soldat",
               "Prisonnier",
-              "Traître",
-              "Orphelin"
+              "Traître"
             ],
             "style-de-combat": [
               "Arme Tranchante",
@@ -30496,8 +30518,7 @@
             "role": {
               "Élève": 2,
               "Soldat": 2,
-              "Traître": 2,
-              "Orphelin": 2
+              "Traître": 2
             },
             "style-de-combat": {
               "Arme Tranchante": 2,
@@ -30526,7 +30547,8 @@
             "physique": [
               "Cheveux longs",
               "Cheveux roux",
-              "Bijoux / Piercings"
+              "Bijoux / Piercings",
+              "Yeux spéciaux"
             ],
             "role": [
               "Leader",
@@ -30619,6 +30641,7 @@
               "Égoïste",
               "Déterminé",
               "Solitaire",
+              "Vengeur",
               "Froid"
             ],
             "univers": [
@@ -30649,6 +30672,7 @@
               "Égoïste": 2,
               "Déterminé": 2,
               "Solitaire": 2,
+              "Vengeur": 2,
               "Froid": 3
             },
             "univers": {
@@ -30672,7 +30696,8 @@
             "role": [
               "Allié",
               "Espion",
-              "Orphelin"
+              "Orphelin",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Non combattant"
@@ -30700,7 +30725,8 @@
             },
             "role": {
               "Allié": 2,
-              "Espion": 2
+              "Espion": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Non combattant": 2
@@ -30822,7 +30848,7 @@
               "Garde du corps": 2
             },
             "style-de-combat": {
-              "Régénération": 2,
+              "Régénération": 3,
               "Fils / Chaînes": 2
             },
             "caractere": {
