@@ -347,7 +347,15 @@
         "Réceptacle",
         "Extension du territoire",
         "Grade spécial",
-        "Z Team"
+        "Z Team",
+        "Yuei",
+        "Classe 1-A",
+        "Big 3",
+        "Ligue des vilains",
+        "Huit Préceptes de la Mort",
+        "Héros pro",
+        "Vilain",
+        "Sans-Alter"
       ]
     }
   },
@@ -25410,6 +25418,2464 @@
               "Fléau": 2,
               "Exorciste": 2,
               "Extension du territoire": 2
+            }
+          }
+        }
+      ]
+    },
+    "my-hero-academia": {
+      "title": "My Hero Academia",
+      "groups": [
+        {
+          "id": "classe-a",
+          "label": "Classe 1-A"
+        },
+        {
+          "id": "eleves",
+          "label": "Autres élèves de Yuei"
+        },
+        {
+          "id": "heros",
+          "label": "Héros pro"
+        },
+        {
+          "id": "vilains",
+          "label": "Vilains"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Izuku Midoriya",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux verts",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Protagoniste",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Vol",
+              "Fils / Chaînes",
+              "Combat aux jambes",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ",
+              "Onde de choc",
+              "Contrôle de la fumée"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Intelligent",
+              "Altruiste",
+              "Déterminé",
+              "Curieux",
+              "Stratège",
+              "Protecteur",
+              "Travailleur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro",
+              "Sans-Alter"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux verts": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Élève": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Fils / Chaînes": 2,
+              "Combat aux jambes": 2,
+              "Super-force": 3,
+              "Super-vitesse": 2,
+              "Battle IQ": 2,
+              "Onde de choc": 2
+            },
+            "caractere": {
+              "Timide": 2,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Altruiste": 3,
+              "Déterminé": 3,
+              "Stratège": 2,
+              "Protecteur": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 3,
+              "Sans-Alter": 3
+            }
+          }
+        },
+        {
+          "name": "Katsuki Bakugo",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Prisonnier",
+              "Ennemi devenu allié",
+              "Deutéragoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Vol",
+              "Explosions",
+              "Super-vitesse",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Intelligent",
+              "Égoïste",
+              "Déterminé",
+              "Impulsif",
+              "Perfectionniste",
+              "Provocateur",
+              "Travailleur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 3,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Explosions": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Arrogant": 3,
+              "Intelligent": 2,
+              "Déterminé": 2,
+              "Impulsif": 2,
+              "Perfectionniste": 2,
+              "Provocateur": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 3
+            }
+          }
+        },
+        {
+          "name": "Shoto Todoroki",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux rouges",
+              "Cheveux gris / blancs",
+              "Cheveux colorés",
+              "Cicatrice",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Héritier / Héritière",
+              "Deutéragoniste",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Contrôle du feu",
+              "Contrôle de la glace"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Naïf",
+              "Solitaire",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2,
+              "Cicatrice": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 3,
+              "Héritier / Héritière": 2,
+              "Deutéragoniste": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Contrôle du feu": 3,
+              "Contrôle de la glace": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Naïf": 2,
+              "Vengeur": 2,
+              "Froid": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 3
+            }
+          }
+        },
+        {
+          "name": "Ochaco Uraraka",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Tritagoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Vol",
+              "Contrôle de la gravité",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Naïf",
+              "Altruiste",
+              "Déterminé",
+              "Romantique",
+              "Cupide"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Contrôle de la gravité": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Déterminé": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 3
+            }
+          }
+        },
+        {
+          "name": "Tenya Iida",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89222-TL8MQM3wJgEB.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux bleus",
+              "Lunettes",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Héritier / Héritière",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat aux jambes",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Intelligent",
+              "Loyal",
+              "Impulsif",
+              "Perfectionniste",
+              "Vengeur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux bleus": 2,
+              "Lunettes": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Combat aux jambes": 3,
+              "Super-vitesse": 3
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Loyal": 2,
+              "Perfectionniste": 2,
+              "Vengeur": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 3
+            }
+          }
+        },
+        {
+          "name": "Eijiro Kirishima",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux rouges",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Modification corporelle",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Protecteur",
+              "Travailleur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux rouges": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Modification corporelle": 2,
+              "Durabilité": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 3,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Protecteur": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Fumikage Tokoyami",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png",
+          "tags": {
+            "physique": [
+              "Cape",
+              "Uniforme militaire",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Allié",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Invocation",
+              "Vol",
+              "Contrôle des ténèbres"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux",
+              "Solitaire",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cape": 2,
+              "Nez remarquable": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Invocation": 2,
+              "Contrôle des ténèbres": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Tsuyu Asui",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux verts",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Poison",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux verts": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Pouvoir animal": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Denki Kaminari",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Cheveux colorés",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Armes à distance",
+              "Contrôle de la foudre"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Impulsif",
+              "Romantique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Armes à distance": 2,
+              "Contrôle de la foudre": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Naïf": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Momo Yaoyorozu",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Héritier / Héritière"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Invocation",
+              "Bâton"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Intelligent",
+              "Naïf",
+              "Altruiste",
+              "Stratège"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Invocation": 2,
+              "Bâton": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Intelligent": 3,
+              "Stratège": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Minoru Mineta",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89244-VVwK9loDHeTV.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Cheveux violets",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Pièges / Ruses",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Timide",
+              "Peureux",
+              "Intelligent",
+              "Pervers",
+              "Provocateur"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 3,
+              "Cheveux violets": 2
+            },
+            "style-de-combat": {
+              "Pièges / Ruses": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Peureux": 2,
+              "Pervers": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Kyoka Jiro",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89897-5vU7N3ayiKRr.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux violets",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Musicien"
+            ],
+            "style-de-combat": [
+              "Contrôle du son"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Intelligent",
+              "Stratège",
+              "Protecteur",
+              "Froid",
+              "Provocateur",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux violets": 2,
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Musicien": 3
+            },
+            "style-de-combat": {
+              "Contrôle du son": 3
+            },
+            "caractere": {
+              "Provocateur": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Mina Ashido",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89247-hu5MCqfoN82E.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roses",
+              "Cornes",
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Peau colorée"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Barrière / Bouclier",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Optimiste",
+              "Perfectionniste",
+              "Romantique",
+              "Fêtard"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux roses": 2,
+              "Cornes": 2,
+              "Peau colorée": 2
+            },
+            "style-de-combat": {
+              "Barrière / Bouclier": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2
+            }
+          }
+        },
+        {
+          "name": "Yuga Aoyama",
+          "group": "classe-a",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127042-a6dlcC3ZYSDx.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Cape",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Espion",
+              "Traître"
+            ],
+            "style-de-combat": [
+              "Laser"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Timide",
+              "Courageux",
+              "Peureux",
+              "Solitaire",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Ligue des vilains",
+              "Héros pro",
+              "Sans-Alter"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Espion": 2,
+              "Traître": 2
+            },
+            "style-de-combat": {
+              "Laser": 3
+            },
+            "caractere": {
+              "Solitaire": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2,
+              "Sans-Alter": 2
+            }
+          }
+        },
+        {
+          "name": "Hitoshi Shinso",
+          "group": "eleves",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89242-u1des6AfOzVQ.png",
+          "tags": {
+            "physique": [
+              "Cheveux violets",
+              "Masque",
+              "Uniforme militaire",
+              "Cernes"
+            ],
+            "role": [
+              "Rival",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Fils / Chaînes"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Déterminé",
+              "Solitaire",
+              "Froid",
+              "Travailleur"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux violets": 2,
+              "Cernes": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Élève": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 3,
+              "Fils / Chaînes": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Déterminé": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Yuei": 3
+            }
+          }
+        },
+        {
+          "name": "Mirio Togata",
+          "group": "eleves",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Cape",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Altruiste",
+              "Charismatique",
+              "Optimiste",
+              "Travailleur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Yuei",
+              "Big 3",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Cape": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Charismatique": 2,
+              "Optimiste": 2,
+              "Travailleur": 2,
+              "Blagueur": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Big 3": 3
+            }
+          }
+        },
+        {
+          "name": "Tamaki Amajiki",
+          "group": "eleves",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125934-HZkorJEHedRy.png",
+          "tags": {
+            "physique": [
+              "Ailes",
+              "Cornes",
+              "Masque",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Modification corporelle",
+              "Battle IQ",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Loyal",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Yuei",
+              "Big 3",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Ailes": 2,
+              "Cornes": 2,
+              "Masque": 2
+            },
+            "style-de-combat": {
+              "Modification corporelle": 3,
+              "Battle IQ": 2,
+              "Pouvoir animal": 3
+            },
+            "caractere": {
+              "Timide": 3,
+              "Loyal": 2,
+              "Pessimiste": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Big 3": 3
+            }
+          }
+        },
+        {
+          "name": "Neito Monoma",
+          "group": "eleves",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125450-3zpOZwFtlYPp.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Uniforme militaire",
+              "Costume"
+            ],
+            "role": [
+              "Rival"
+            ],
+            "style-de-combat": [
+              "Battle IQ",
+              "Copie"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Intelligent",
+              "Loyal",
+              "Stratège",
+              "Excentrique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Rival": 2
+            },
+            "style-de-combat": {
+              "Battle IQ": 2,
+              "Copie": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Stratège": 2,
+              "Excentrique": 2,
+              "Provocateur": 3
+            },
+            "univers": {
+              "Yuei": 3
+            }
+          }
+        },
+        {
+          "name": "Mei Hatsume",
+          "group": "eleves",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89248-8QeMSMjjJ5RO.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roses",
+              "Lunettes",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Scientifique",
+              "Marchand"
+            ],
+            "style-de-combat": [
+              "Pouvoir oculaire",
+              "Non combattant"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Manipulateur",
+              "Égoïste",
+              "Optimiste",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux roses": 2,
+              "Lunettes": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Scientifique": 3
+            },
+            "style-de-combat": {
+              "Pouvoir oculaire": 2,
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Yuei": 3
+            }
+          }
+        },
+        {
+          "name": "All Might",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Élève"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Transformation",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Onde de choc"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Altruiste",
+              "Déterminé",
+              "Charismatique",
+              "Protecteur",
+              "Optimiste"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro",
+              "Sans-Alter"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Muscle": 3,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Maître / Mentor": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Super-force": 3,
+              "Super-vitesse": 2,
+              "Onde de choc": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Déterminé": 2,
+              "Charismatique": 3,
+              "Protecteur": 2,
+              "Optimiste": 2
+            },
+            "univers": {
+              "Yuei": 2,
+              "Héros pro": 3,
+              "Sans-Alter": 2
+            }
+          }
+        },
+        {
+          "name": "Shota Aizawa",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Barbe",
+              "Cicatrice",
+              "Borgne",
+              "Yeux spéciaux",
+              "Prothèse / Membre manquant",
+              "Cernes"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Fils / Chaînes",
+              "Scellement",
+              "Battle IQ",
+              "Pouvoir oculaire",
+              "Pièges / Ruses"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Menteur",
+              "Paresseux",
+              "Protecteur",
+              "Froid",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Yuei",
+              "Classe 1-A",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Borgne": 3,
+              "Yeux spéciaux": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Maître / Mentor": 3
+            },
+            "style-de-combat": {
+              "Fils / Chaînes": 2,
+              "Scellement": 2,
+              "Battle IQ": 2,
+              "Pouvoir oculaire": 2,
+              "Pièges / Ruses": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Menteur": 2,
+              "Paresseux": 2,
+              "Protecteur": 2,
+              "Froid": 2,
+              "Nonchalant": 3
+            },
+            "univers": {
+              "Yuei": 3,
+              "Classe 1-A": 2,
+              "Héros pro": 2
+            }
+          }
+        },
+        {
+          "name": "Endeavor",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126158-Wix9rh7unTDQ.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux rouges",
+              "Barbe",
+              "Moustache",
+              "Cicatrice"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Leader",
+              "Maître / Mentor",
+              "Parent",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Vol",
+              "Contrôle du feu",
+              "Super-force"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Colérique",
+              "Arrogant",
+              "Déterminé",
+              "Froid",
+              "Travailleur"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux rouges": 2,
+              "Barbe": 3,
+              "Moustache": 2,
+              "Cicatrice": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Contrôle du feu": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Déterminé": 3,
+              "Froid": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Héros pro": 3
+            }
+          }
+        },
+        {
+          "name": "Hawks",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128299-eMEsWazNXE56.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Barbe",
+              "Lunettes",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Ailes",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Espion"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Vol",
+              "Super-vitesse",
+              "Battle IQ",
+              "Pouvoir animal",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Menteur",
+              "Manipulateur",
+              "Provocateur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Ailes": 3
+            },
+            "role": {
+              "Espion": 3
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Vol": 2,
+              "Super-vitesse": 3,
+              "Battle IQ": 2,
+              "Pouvoir animal": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 2,
+              "Menteur": 2,
+              "Manipulateur": 2,
+              "Provocateur": 2,
+              "Nonchalant": 3
+            },
+            "univers": {
+              "Héros pro": 2
+            }
+          }
+        },
+        {
+          "name": "Present Mic",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127425-POL7I9NC4emH.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Lunettes"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Contrôle du son",
+              "Onde de choc"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Peureux",
+              "Intelligent",
+              "Loyal",
+              "Excentrique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux blonds": 2,
+              "Lunettes": 2
+            },
+            "style-de-combat": {
+              "Contrôle du son": 3,
+              "Onde de choc": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Loyal": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Yuei": 2,
+              "Héros pro": 2
+            }
+          }
+        },
+        {
+          "name": "Gran Torino",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/127428-CRQhdmFk9I8a.jpg",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Petit",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Masque",
+              "Cape"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Vol",
+              "Combat aux jambes",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Colérique",
+              "Intelligent",
+              "Menteur",
+              "Gourmand",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Vieillesse": 3,
+              "Petit": 2,
+              "Masque": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Combat aux jambes": 2,
+              "Super-vitesse": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Intelligent": 2,
+              "Gourmand": 2,
+              "Excentrique": 2
+            }
+          }
+        },
+        {
+          "name": "Nezu",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b143539-WD70GZlS9rOt.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Cicatrice",
+              "Queue",
+              "Animal anthropomorphe",
+              "Costume"
+            ],
+            "role": [
+              "Leader",
+              "Esclave / Opprimé"
+            ],
+            "style-de-combat": [
+              "Battle IQ",
+              "Pièges / Ruses"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Sadique",
+              "Stratège",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 2,
+              "Cicatrice": 2,
+              "Queue": 2,
+              "Animal anthropomorphe": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Esclave / Opprimé": 2
+            },
+            "style-de-combat": {
+              "Battle IQ": 3,
+              "Pièges / Ruses": 2
+            },
+            "caractere": {
+              "Intelligent": 3,
+              "Sadique": 2,
+              "Stratège": 3,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Yuei": 3
+            }
+          }
+        },
+        {
+          "name": "Midnight",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127427-urv42J2E7TZ2.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux violets",
+              "Masque"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Fils / Chaînes"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Sadique",
+              "Excentrique"
+            ],
+            "univers": [
+              "Yuei",
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux violets": 2,
+              "Masque": 2
+            },
+            "style-de-combat": {
+              "Fils / Chaînes": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Sadique": 3,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Yuei": 2,
+              "Héros pro": 2
+            }
+          }
+        },
+        {
+          "name": "Mirko",
+          "group": "heros",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b148985-7TtdK4VTzPEe.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Queue",
+              "Prothèse / Membre manquant",
+              "Peau mate"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Combat aux jambes",
+              "Laser",
+              "Super-force",
+              "Super-vitesse",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Déterminé",
+              "Impulsif",
+              "Solitaire",
+              "Provocateur"
+            ],
+            "univers": [
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux gris / blancs": 2,
+              "Queue": 2,
+              "Prothèse / Membre manquant": 3,
+              "Peau mate": 2
+            },
+            "style-de-combat": {
+              "Combat aux jambes": 3,
+              "Pouvoir animal": 3
+            },
+            "caractere": {
+              "Courageux": 3,
+              "Déterminé": 2,
+              "Impulsif": 2,
+              "Solitaire": 2
+            },
+            "univers": {
+              "Héros pro": 2
+            }
+          }
+        },
+        {
+          "name": "Tomura Shigaraki",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Cheveux bleus",
+              "Cicatrice",
+              "Masque"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Leader",
+              "Élève",
+              "Criminel",
+              "Orphelin",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ",
+              "Copie"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Égoïste",
+              "Impulsif",
+              "Charismatique"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Cicatrice": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Rival": 2,
+              "Leader": 3,
+              "Élève": 2,
+              "Criminel": 3,
+              "Orphelin": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Durabilité": 2,
+              "Battle IQ": 2,
+              "Copie": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Sadique": 2,
+              "Impulsif": 2,
+              "Charismatique": 2
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "All For One",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/125956-jzhb8Z4peLb8.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Masque",
+              "Aveugle",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Criminel",
+              "Parent",
+              "Frère / Soeur",
+              "Organisation",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Super-force",
+              "Onde de choc",
+              "Copie"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Charismatique"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Cicatrice": 2,
+              "Masque": 2,
+              "Aveugle": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Maître / Mentor": 2,
+              "Criminel": 3,
+              "Parent": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3,
+              "Mafia / Pègre": 3
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Onde de choc": 2,
+              "Copie": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Manipulateur": 3,
+              "Sadique": 2,
+              "Égoïste": 2,
+              "Charismatique": 3
+            },
+            "univers": {
+              "Ligue des vilains": 2,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Dabi",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126378-RFSljq5koy5U.png",
+          "tags": {
+            "physique": [
+              "Cheveux rouges",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Contrôle du feu",
+              "Contrôle de la glace"
+            ],
+            "caractere": [
+              "Calme",
+              "Sadique",
+              "Vengeur",
+              "Froid",
+              "Provocateur"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Cicatrice": 3,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Criminel": 2,
+              "Frère / Soeur": 3,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Contrôle du feu": 3
+            },
+            "caractere": {
+              "Sadique": 2,
+              "Vengeur": 3,
+              "Froid": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Himiko Toga",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125619-iQxQoGHJvjRJ.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Masque",
+              "Yeux spéciaux",
+              "Cernes"
+            ],
+            "role": [
+              "Antagoniste",
+              "Criminel",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Métamorphose",
+              "Copie"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Sadique",
+              "Impulsif",
+              "Excentrique",
+              "Romantique"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2,
+              "Masque": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Criminel": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Métamorphose": 3,
+              "Copie": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Sadique": 2,
+              "Excentrique": 2,
+              "Romantique": 3
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Twice",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89589-0ICQRy2iXj2l.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Barbe",
+              "Cicatrice",
+              "Masque"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Clones"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Loyal",
+              "Excentrique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Masque": 3
+            },
+            "role": {
+              "Criminel": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Clones": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Loyal": 3,
+              "Excentrique": 3,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Stain",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126067-ZL6sRFyaqX9c.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Masque",
+              "Nez remarquable"
+            ],
+            "role": [
+              "Antagoniste",
+              "Criminel",
+              "Prisonnier"
+            ],
+            "style-de-combat": [
+              "Katana",
+              "Arme Tranchante",
+              "Scellement",
+              "Super-vitesse",
+              "Projectiles",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Déterminé",
+              "Charismatique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Masque": 2,
+              "Nez remarquable": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Criminel": 2
+            },
+            "style-de-combat": {
+              "Katana": 3,
+              "Arme Tranchante": 2,
+              "Scellement": 2,
+              "Super-vitesse": 2,
+              "Lames multiples": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Déterminé": 2,
+              "Charismatique": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Overhaul",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/126357-d5wTLYqKchRv.jpg",
+          "tags": {
+            "physique": [
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Masque",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Prisonnier",
+              "Scientifique",
+              "Orphelin",
+              "Mafia / Pègre",
+              "Fusion"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Modification corporelle",
+              "Battle IQ",
+              "Soin",
+              "Contrôle de la terre"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Sadique",
+              "Loyal",
+              "Stratège",
+              "Froid"
+            ],
+            "univers": [
+              "Huit Préceptes de la Mort",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Criminel": 3,
+              "Prisonnier": 2,
+              "Scientifique": 2,
+              "Mafia / Pègre": 3,
+              "Fusion": 2
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Modification corporelle": 2,
+              "Battle IQ": 2,
+              "Soin": 3,
+              "Contrôle de la terre": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Arrogant": 2,
+              "Sadique": 2,
+              "Stratège": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Huit Préceptes de la Mort": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Kurogiri",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137506-EzqPO6yHvjcK.jpg",
+          "tags": {
+            "physique": [
+              "Non-humain",
+              "Yeux spéciaux",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Bras droit",
+              "Criminel",
+              "Prisonnier",
+              "Garde du corps",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Téléportation",
+              "Contrôle de la fumée"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Non-humain": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Bras droit": 2,
+              "Criminel": 2,
+              "Garde du corps": 3,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Téléportation": 3,
+              "Contrôle de la fumée": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Loyal": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 2
+            }
+          }
+        },
+        {
+          "name": "Spinner",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/126005-4MLIKsaBXnhu.png",
+          "tags": {
+            "physique": [
+              "Cheveux roses",
+              "Cicatrice",
+              "Masque",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Modification corporelle",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Loyal",
+              "Déterminé",
+              "Fanatique"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Masque": 2,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Criminel": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Modification corporelle": 2,
+              "Pouvoir animal": 3
+            },
+            "caractere": {
+              "Loyal": 3,
+              "Déterminé": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Mr. Compress",
+          "group": "vilains",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141748-ZlmszNufZ2me.png",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Masque",
+              "Prothèse / Membre manquant",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Scellement",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Loyal",
+              "Excentrique",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Ligue des vilains",
+              "Vilain"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2,
+              "Masque": 2,
+              "Prothèse / Membre manquant": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Criminel": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Scellement": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Loyal": 2,
+              "Excentrique": 3,
+              "Provocateur": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Ligue des vilains": 3,
+              "Vilain": 3
+            }
+          }
+        },
+        {
+          "name": "Eri",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/126093-1SuOurVJnRla.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Cornes"
+            ],
+            "role": [
+              "Prisonnier",
+              "Orphelin",
+              "Esclave / Opprimé"
+            ],
+            "style-de-combat": [
+              "Chronomorphose",
+              "Soin",
+              "Non combattant"
+            ],
+            "caractere": [
+              "Timide",
+              "Peureux",
+              "Altruiste",
+              "Gourmand"
+            ],
+            "univers": [
+              "Yuei"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Enfant": 3,
+              "Cheveux gris / blancs": 2,
+              "Cornes": 2
+            },
+            "role": {
+              "Prisonnier": 2,
+              "Orphelin": 2,
+              "Esclave / Opprimé": 2
+            },
+            "style-de-combat": {
+              "Chronomorphose": 3,
+              "Soin": 3,
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Timide": 3,
+              "Peureux": 2,
+              "Altruiste": 2
+            }
+          }
+        },
+        {
+          "name": "Nana Shimura",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126319-HAwG15r025P1.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Muscle",
+              "Cape"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Vol",
+              "Super-force"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Altruiste",
+              "Protecteur",
+              "Optimiste"
+            ],
+            "univers": [
+              "Héros pro"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Parent": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Optimiste": 2
+            },
+            "univers": {
+              "Héros pro": 2
             }
           }
         }

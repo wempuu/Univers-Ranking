@@ -1138,3 +1138,13 @@ que les Alters, au plus One for All) ni de race.
 - **Réceptacle** : perso dont le corps accueille un fléau ou un autre esprit (Yuji, Megumi). ⭐⭐⭐ si c'est central dans son histoire ; ⭐⭐ sinon.
 - **Extension du territoire** : le perso a déjà déployé une extension du territoire. ⭐⭐⭐ si elle est iconique (Gojo, Sukuna) ; ⭐⭐ sinon ; ⭐ pour une extension incomplète ou simple.
 - **Grade spécial** : exorciste, fléau ou objet maudit de grade spécial. ⭐⭐⭐ pour tous ceux qui ont le tag.
+
+**My Hero Academia**
+- **Yuei** : élève ou professeur du lycée Yuei. ⭐⭐⭐ si le lycée fait partie de l'identité du perso ; ⭐⭐ pour un membre moins associé au lycée ; ⭐ pour un ancien élève ou un passage bref.
+- **Classe 1-A** : élève ou professeur principal de la classe 1-A. ⭐⭐⭐ pour les élèves au cœur de l'histoire ; ⭐⭐ pour les autres élèves et le professeur principal.
+- **Big 3** : membre des Big 3 de Yuei (Mirio, Tamaki, Nejire). ⭐⭐⭐ pour tous ceux qui ont le tag.
+- **Ligue des vilains** : membre de la Ligue des vilains (et du Front de libération du paranormal qui lui succède). ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un membre moins associé ; ⭐ pour un allié ou un passage bref.
+- **Huit Préceptes de la Mort** : membre de ce groupe yakuza (Overhaul). ⭐⭐⭐ pour son chef ; ⭐⭐ pour les autres membres.
+- **Héros pro** : héros professionnel avec une licence. ⭐⭐⭐ si c'est central dans l'histoire du perso (ex. All Might) ; ⭐⭐ pour un héros pro en activité ; ⭐ pour un héros à la retraite ou un élève qui le devient à la fin.
+- **Vilain** : perso qui utilise son pouvoir pour commettre des crimes. ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un vilain moins marquant ; ⭐ pour un ancien vilain.
+- **Sans-Alter** : perso né sans Alter. ⭐⭐⭐ si c'est central dans son histoire (ex. Izuku) ; ⭐⭐ sinon.
