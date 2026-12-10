@@ -15424,7 +15424,8 @@
             },
             "univers": {
               "Shinigami": 2,
-              "Vizard": 2
+              "Vizard": 2,
+              "Fullbringer": 2
             }
           }
         },
@@ -15653,6 +15654,9 @@
               "Calme": 3,
               "Loyal": 2,
               "Protecteur": 2
+            },
+            "univers": {
+              "Fullbringer": 2
             }
           }
         },
