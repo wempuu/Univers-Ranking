@@ -10701,7 +10701,8 @@
               "Froid"
             ],
             "univers": [
-              "Uchiha"
+              "Uchiha",
+              "Akatsuki"
             ]
           },
           "tagRarity": {
@@ -10737,7 +10738,8 @@
               "Froid": 3
             },
             "univers": {
-              "Uchiha": 3
+              "Uchiha": 3,
+              "Akatsuki": 2
             }
           }
         },
@@ -14527,7 +14529,8 @@
               "Curieux": 3
             },
             "univers": {
-              "Sannin": 3
+              "Sannin": 3,
+              "Akatsuki": 2
             }
           }
         },
@@ -14831,7 +14834,9 @@
               "Nonchalant",
               "Blagueur"
             ],
-            "univers": []
+            "univers": [
+              "Akatsuki"
+            ]
           },
           "tagRarity": {
             "physique": {
@@ -14879,7 +14884,8 @@
               "Romantique"
             ],
             "univers": [
-              "Uzumaki"
+              "Uzumaki",
+              "Akatsuki"
             ]
           },
           "tagRarity": {
@@ -14931,7 +14937,9 @@
               "Colérique",
               "Loyal"
             ],
-            "univers": []
+            "univers": [
+              "Akatsuki"
+            ]
           },
           "tagRarity": {
             "physique": {
