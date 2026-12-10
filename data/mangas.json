@@ -6690,8 +6690,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 2,
-              "Z Team": 2
+              "Z Team": 2,
+              "Super Saiyan": 3
             }
           }
         },
@@ -6752,8 +6752,8 @@
             },
             "univers": {
               "Saiyan": 2,
-              "Super Saiyan": 2,
-              "Z Team": 3
+              "Z Team": 3,
+              "Super Saiyan": 3
             }
           }
         },
@@ -6940,8 +6940,8 @@
             },
             "univers": {
               "Saiyan": 2,
-              "Super Saiyan": 2,
-              "Z Team": 2
+              "Z Team": 2,
+              "Super Saiyan": 3
             }
           }
         },
@@ -9989,7 +9989,7 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 3
+              "Super Saiyan": 2
             }
           }
         },
@@ -10147,7 +10147,7 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 3
+              "Super Saiyan": 2
             }
           }
         },
@@ -10306,8 +10306,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 3,
-              "Univers 6": 3
+              "Univers 6": 3,
+              "Super Saiyan": 2
             }
           }
         },
@@ -10361,8 +10361,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 3,
-              "Univers 6": 3
+              "Univers 6": 3,
+              "Super Saiyan": 2
             }
           }
         },
