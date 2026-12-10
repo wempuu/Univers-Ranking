@@ -26408,7 +26408,6 @@
             "physique": {
               "Muscle": 2,
               "Cheveux gris / blancs": 2,
-              "Cicatrice": 2,
               "Masque": 3
             },
             "role": {
@@ -26605,8 +26604,7 @@
             "style-de-combat": [
               "Combat à mains nues",
               "Invisibilité",
-              "Contrôle de la lumière",
-              "Laser"
+              "Contrôle de la lumière"
             ],
             "caractere": [
               "Joyeux",
@@ -27702,8 +27700,8 @@
               "Courageux": 2,
               "Altruiste": 2,
               "Charismatique": 2,
-              "Perfectionniste": 3,
-              "Excentrique": 2
+              "Perfectionniste": 2,
+              "Excentrique": 3
             },
             "univers": {
               "Héros pro": 2
@@ -28440,12 +28438,12 @@
               "Cheveux colorés"
             ],
             "role": [
+              "Antagoniste",
               "Assassin",
               "Espion",
               "Criminel",
               "Prisonnier",
               "Traître",
-              "Ennemi devenu allié",
               "Sniper"
             ],
             "style-de-combat": [
@@ -28470,12 +28468,12 @@
               "Cheveux colorés": 2
             },
             "role": {
+              "Antagoniste": 2,
               "Assassin": 2,
               "Espion": 2,
               "Criminel": 2,
               "Prisonnier": 2,
               "Traître": 2,
-              "Ennemi devenu allié": 2,
               "Sniper": 3
             },
             "style-de-combat": {
@@ -28608,7 +28606,7 @@
             "style-de-combat": {
               "Combat à mains nues": 2,
               "Modification corporelle": 3,
-              "Super-force": 3,
+              "Super-force": 2,
               "Durabilité": 2
             },
             "caractere": {
@@ -28762,9 +28760,6 @@
             ]
           },
           "tagRarity": {
-            "physique": {
-              "Couvre-chef": 2
-            },
             "role": {
               "Rival": 2
             },
@@ -32790,7 +32785,8 @@
               "Élève",
               "Soldat",
               "Criminel",
-              "Orphelin"
+              "Orphelin",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
               "Épée",
@@ -32817,7 +32813,8 @@
             "physique": {
               "Petit": 2,
               "Cicatrice": 2,
-              "Prothèse / Membre manquant": 2
+              "Prothèse / Membre manquant": 2,
+              "Cernes": 2
             },
             "role": {
               "Allié": 2,
@@ -32825,7 +32822,8 @@
               "Maître / Mentor": 2,
               "Soldat": 2,
               "Criminel": 2,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
               "Épée": 3,
@@ -32864,6 +32862,7 @@
               "Protagoniste",
               "Antagoniste",
               "Soldat",
+              "Criminel",
               "Prisonnier",
               "Traître",
               "Orphelin",
@@ -32905,6 +32904,7 @@
               "Protagoniste": 3,
               "Antagoniste": 3,
               "Soldat": 2,
+              "Criminel": 2,
               "Prisonnier": 2,
               "Traître": 3,
               "Orphelin": 2,
@@ -32916,7 +32916,7 @@
               "Épée": 2,
               "Manipulation mentale": 2,
               "Invocation": 2,
-              "Transformation": 3,
+              "Transformation": 2,
               "Régénération": 3,
               "Barrière / Bouclier": 2,
               "Prémonition": 3,
@@ -32933,7 +32933,7 @@
             },
             "univers": {
               "Bataillon d'exploration": 2,
-              "Yeageristes": 2,
+              "Yeageristes": 3,
               "Titan": 3
             }
           }
@@ -33050,7 +33050,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux blonds": 2
+              "Cheveux blonds": 2,
+              "Uniforme militaire": 2
             },
             "role": {
               "Allié": 2,
@@ -33062,7 +33063,6 @@
             },
             "style-de-combat": {
               "Épée": 2,
-              "Transformation": 2,
               "Régénération": 2,
               "Explosions": 3,
               "Battle IQ": 3
@@ -33315,7 +33315,7 @@
             },
             "role": {
               "Allié": 2,
-              "Rival": 3,
+              "Rival": 2,
               "Soldat": 2
             },
             "style-de-combat": {
@@ -33329,7 +33329,7 @@
               "Égoïste": 2,
               "Pessimiste": 2,
               "Romantique": 2,
-              "Provocateur": 2
+              "Provocateur": 3
             },
             "univers": {
               "Bataillon d'exploration": 2
@@ -33412,7 +33412,9 @@
               "Soldat",
               "Prisonnier",
               "Traître",
-              "Orphelin"
+              "Orphelin",
+              "Garde du corps",
+              "Couple"
             ],
             "style-de-combat": [
               "Épée",
@@ -33439,11 +33441,11 @@
             },
             "role": {
               "Traître": 2,
-              "Orphelin": 2
+              "Orphelin": 2,
+              "Garde du corps": 2
             },
             "style-de-combat": {
               "Épée": 2,
-              "Transformation": 2,
               "Régénération": 2
             },
             "caractere": {
@@ -33558,7 +33560,7 @@
               "Antagoniste": 2,
               "Leader": 2,
               "Soldat": 2,
-              "Traître": 2,
+              "Traître": 3,
               "Révolutionnaire": 3
             },
             "style-de-combat": {
@@ -33739,8 +33741,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux blonds": 2,
-              "Uniforme militaire": 2
+              "Cheveux blonds": 2
             },
             "role": {
               "Antagoniste": 3,
@@ -33751,7 +33752,6 @@
             "style-de-combat": {
               "Combat à mains nues": 2,
               "Épée": 2,
-              "Transformation": 2,
               "Régénération": 2,
               "Durabilité": 3
             },
@@ -33791,6 +33791,7 @@
               "Orphelin"
             ],
             "style-de-combat": [
+              "Combat à mains nues",
               "Arts martiaux",
               "Épée",
               "Transformation",
@@ -33826,9 +33827,9 @@
               "Orphelin": 2
             },
             "style-de-combat": {
-              "Arts martiaux": 3,
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
               "Épée": 2,
-              "Transformation": 2,
               "Régénération": 2,
               "Combat aux jambes": 2,
               "Durabilité": 2
@@ -33903,7 +33904,7 @@
               "Soldat": 2,
               "Chef militaire": 2,
               "Traître": 3,
-              "Révolutionnaire": 2,
+              "Révolutionnaire": 3,
               "Frère / Soeur": 3
             },
             "style-de-combat": {
@@ -33974,7 +33975,6 @@
             },
             "style-de-combat": {
               "Armes à feu": 2,
-              "Transformation": 2,
               "Régénération": 2,
               "Battle IQ": 2
             },
@@ -33999,6 +33999,7 @@
             "physique": [
               "Enfant",
               "Ailes",
+              "Queue",
               "Couvre-chef",
               "Uniforme militaire"
             ],
@@ -34028,7 +34029,8 @@
           "tagRarity": {
             "physique": {
               "Enfant": 2,
-              "Ailes": 2
+              "Ailes": 2,
+              "Queue": 2
             },
             "role": {
               "Soldat": 2,
@@ -34094,7 +34096,6 @@
             },
             "style-de-combat": {
               "Épée": 2,
-              "Transformation": 2,
               "Régénération": 2,
               "Explosions": 3
             },
@@ -34255,10 +34256,10 @@
               "Leader",
               "Soldat",
               "Chef militaire",
+              "Gardien",
               "Parent"
             ],
             "style-de-combat": [
-              "Transformation",
               "Battle IQ"
             ],
             "caractere": [
@@ -34283,7 +34284,8 @@
             "role": {
               "Leader": 3,
               "Soldat": 2,
-              "Chef militaire": 3
+              "Chef militaire": 3,
+              "Gardien": 3
             },
             "style-de-combat": {
               "Battle IQ": 2
@@ -34356,7 +34358,7 @@
             "caractere": {
               "Déterminé": 2,
               "Impulsif": 2,
-              "Mystérieux": 3,
+              "Mystérieux": 2,
               "Vengeur": 2,
               "Fanatique": 2
             },
@@ -35058,7 +35060,6 @@
           "tags": {
             "physique": [
               "Couvre-chef",
-              "Uniforme militaire",
               "Yeux spéciaux"
             ],
             "role": [
@@ -35129,9 +35130,11 @@
               "Allié",
               "Maître / Mentor",
               "Médecin",
-              "Assassin"
+              "Assassin",
+              "Deutéragoniste"
             ],
             "style-de-combat": [
+              "Armes à distance",
               "Battle IQ",
               "Pouvoir oculaire",
               "Soin",
@@ -35164,9 +35167,11 @@
               "Allié": 2,
               "Maître / Mentor": 3,
               "Médecin": 2,
-              "Assassin": 2
+              "Assassin": 2,
+              "Deutéragoniste": 3
             },
             "style-de-combat": {
+              "Armes à distance": 2,
               "Battle IQ": 2,
               "Pouvoir oculaire": 2,
               "Soin": 2,
@@ -35260,6 +35265,7 @@
               "Criminel",
               "Traître",
               "Ennemi devenu allié",
+              "Deutéragoniste",
               "Garde du corps",
               "Mafia / Pègre"
             ],
@@ -35294,6 +35300,7 @@
               "Leader": 2,
               "Criminel": 2,
               "Traître": 3,
+              "Deutéragoniste": 3,
               "Garde du corps": 2,
               "Mafia / Pègre": 3
             },
@@ -35471,7 +35478,6 @@
               "Allié",
               "Bras droit",
               "Criminel",
-              "Prisonnier",
               "Sniper",
               "Garde du corps",
               "Mafia / Pègre"
@@ -35592,7 +35598,6 @@
             "physique": [
               "Cheveux gris / blancs",
               "Cheveux colorés",
-              "Cicatrice",
               "Uniforme militaire"
             ],
             "role": [
@@ -35772,8 +35777,7 @@
               "Protecteur": 2
             },
             "univers": {
-              "Phantom Blood": 3,
-              "Battle Tendency": 2
+              "Phantom Blood": 3
             }
           }
         },
@@ -35936,7 +35940,7 @@
             "physique": {
               "Cheveux longs": 2,
               "Cheveux gris / blancs": 2,
-              "Maquillage": 3
+              "Maquillage": 2
             },
             "role": {
               "Allié": 2,
@@ -36139,7 +36143,9 @@
             ],
             "role": [
               "Antagoniste",
+              "Rival",
               "Leader",
+              "Criminel",
               "Traître",
               "Orphelin",
               "Parent",
@@ -36178,7 +36184,9 @@
             },
             "role": {
               "Antagoniste": 3,
+              "Rival": 3,
               "Leader": 2,
+              "Criminel": 2,
               "Traître": 3,
               "Orphelin": 2,
               "Parent": 3,
@@ -36203,7 +36211,8 @@
             "univers": {
               "Manieur de Stand": 3,
               "Phantom Blood": 3,
-              "Stardust Crusaders": 3
+              "Stardust Crusaders": 3,
+              "Stone Ocean": 2
             }
           }
         },
