@@ -87,21 +87,21 @@ Incompatibilités :
 
 Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Cheveux rouges, Cheveux roux, Cheveux gris / blancs, Cheveux verts, Cheveux bleus, Cheveux roses, Cheveux violets
-- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatoué, Cernes
+- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatouage, Cernes
 - MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin, Couple
 - MAX ⭐⭐ : Vol, Projectiles
-- MIN ⭐⭐ : Femme, Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
+- MIN ⭐⭐ : Femme, Chauve, Moustache, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
 - MIN ⭐⭐ : Arts martiaux, Épée, Katana, Armes à feu, Armes à distance, Manipulation mentale, Téléportation, Illusion, Régénération, Contrôle du temps, Contrôle de l'espace, Barrière / Bouclier, Absorption d'énergie, Contrôle des animaux, Prémonition, Clones, Explosions, Contrôle de la gravité, Fils / Chaînes, Pouvoir élastique, Scellement, Pouvoir draconique, Modification corporelle, Contrôle corporel, Arme perçante, Pouvoir démoniaque, Contrôle de la météo, Combat aux jambes, Pouvoir divin, Marteau, Métamorphose, Battle IQ, Manipulation des âmes, Peur, Onde de choc, Pouvoir animal, Soin, Pièges / Ruses, Fantômes / Esprits, Lames multiples, Lance, Hache
 - MIN ⭐⭐ : Manipulateur, Charismatique, Vengeur, Travailleur, Fanatique
-- UNIQUEMENT ⭐⭐ : Peau colorée, Costume, Cheveux colorés, Malade
+- UNIQUEMENT ⭐⭐ : Peau colorée, Costume, Cheveux colorés, Maladie
 - UNIQUEMENT ⭐⭐ : Assassin, Esclave / Opprimé
 - UNIQUEMENT ⭐⭐ : Arme Tranchante, Bâton, Non combattant
 - UNIQUEMENT ⭐⭐⭐ : Squelette, Homme-poisson
 - UNIQUEMENT ⭐⭐⭐ : Protagoniste, Deutéragoniste, Tritagoniste, Cuisinier, Clown, Sniper
 - UNIQUEMENT ⭐⭐⭐ : Invisibilité, Contrôle du son, Pouvoir musical, Magnétisme, Pétrification, Pouvoir Romantique, Chronomorphose, Séisme, Copie, Pouvoir culinaire, Dévoration
 - UNIQUEMENT ⭐⭐⭐ : Pervers
-- SI Âgé : Cheveux gris / blancs MAX ⭐ (sauf : King, Imu)
+- SI Vieillesse : Cheveux gris / blancs MAX ⭐ (sauf : King, Imu)
 
 Liens obligatoires :
 - SI Sniper ⭐⭐ ou plus : Armes à distance ⭐⭐⭐ OU Armes à feu ⭐⭐⭐ (sauf : )
@@ -159,7 +159,7 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
     cela reste très rare).
 - **Enfant** : le perso est un enfant pendant la partie de l'histoire retenue.
   - ⭐⭐⭐ : c'est ce qui définit le perso (Pan, Goten).
-- **Âgé** : le perso est un vieillard.
+- **Vieillesse** : le perso est un vieillard.
   - ⭐⭐⭐ : le perso est un maître âgé emblématique (Tortue Géniale, Netero).
 - **Grand** : le perso est connu pour être grand au sein de son manga.
   - ⭐ : le perso mesure de 1,90 m à 2,20 m.
@@ -167,12 +167,12 @@ séries) ; seuls ceux de la catégorie Univers sont propres à une série.
   - ⭐⭐⭐ : le perso est gigantesque au sein de son manga (ex. les races de géants, Shirahoshi, Shenron,
     Kurama). Les persos très grands mais pas gigantesques dans leur manga (ex. Jack, Kuma, Moria) = ⭐⭐.
 - **Petit** : le perso est nettement plus petit qu'un humain adulte (sans être un enfant).
-- **Musclé** : le perso a une carrure musclée qui se remarque.
+- **Muscle** : le perso a une carrure musclée qui se remarque.
   - ⭐ : le perso est sec et musclé, mais pas anormalement massif.
   - ⭐⭐ : le perso est trop baraqué et massif pour un humain.
   - ⭐⭐⭐ : le perso a au moins Super-force ⭐⭐, et être anormalement musclé et massif est très iconique
     pour lui (ex. Jesus Burgess, Yujiro Hanma de Baki).
-- **Corpulent** : le perso est gros, rond.
+- **Corpulence** : le perso est gros, rond.
 - **Cheveux longs** : le perso a des cheveux longs marquants (hommes uniquement).
   - Cas particuliers : jamais pour les femmes (voir règles), sauf cas spéciaux.
 - **Chauve** : le perso a le crâne rasé ou chauve.
@@ -205,11 +205,11 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Cheveux colorés** : le perso a des cheveux de deux couleurs ou plus (ex. Uta).
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.
-- **Barbu** : le perso porte la barbe.
+- **Barbe** : le perso porte la barbe.
   - ⭐ : le perso a un peu de barbe, qui ne change pas la forme de son visage.
   - ⭐⭐ : le perso a une barbe très fournie.
   - ⭐⭐⭐ : le perso a une barbe iconique ou géante.
-- **Moustachu** : le perso porte la moustache.
+- **Moustache** : le perso porte la moustache.
   - ⭐ : jamais ; si le perso n'a qu'un peu de moustache, il n'a pas le tag (ex. Shanks).
   - ⭐⭐ : le perso a une moustache très fournie.
   - ⭐⭐⭐ : le perso a une moustache iconique ou géante.
@@ -222,7 +222,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
 - **Borgne** : le perso a perdu un œil ou en cache un en permanence.
   - ⭐⭐ : le perso cache un œil.
   - ⭐⭐⭐ : le perso a perdu un œil.
-- **Tatoué** : le perso a un tatouage visible.
+- **Tatouage** : le perso a un tatouage visible.
   - ⭐ : le tatouage est connu mais ne fait pas partie de l'iconographie du perso.
   - ⭐⭐ : le tatouage contribue à la renommée du manga (ex. la Brigade Fantôme), est sur le visage ou fait
     partie de l'histoire du perso.
@@ -331,7 +331,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐ : le nez du perso n'est pas normal.
   - ⭐⭐⭐ : le nez fait partie de l'iconographie du perso (ex. Usopp, Baggy).
   - Cas particuliers : les persos qui ont Animal anthropomorphe ne peuvent pas avoir ce tag.
-- **Malade** : le perso a une maladie incurable, ou a été malade plus de 3 fois dans le manga (ex. Barbe
+- **Maladie** : le perso a une maladie incurable, ou a été malade plus de 3 fois dans le manga (ex. Barbe
   Blanche, Ukitake).
   - ⭐ et ⭐⭐⭐ : jamais.
   - ⭐⭐ : tous les persos qui ont le tag.

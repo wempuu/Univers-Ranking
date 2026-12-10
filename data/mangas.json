@@ -25640,7 +25640,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux colorés": 2,
-              "Cicatrice": 3
+              "Cicatrice": 2
             },
             "role": {
               "Allié": 2,
@@ -25857,9 +25857,9 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png",
           "tags": {
             "physique": [
+              "Animal anthropomorphe",
               "Cape",
-              "Uniforme militaire",
-              "Nez remarquable"
+              "Uniforme militaire"
             ],
             "role": [
               "Allié",
@@ -25885,14 +25885,14 @@
           },
           "tagRarity": {
             "physique": {
-              "Cape": 2,
-              "Nez remarquable": 2
+              "Animal anthropomorphe": 3,
+              "Cape": 2
             },
             "role": {
               "Allié": 2
             },
             "style-de-combat": {
-              "Invocation": 2,
+              "Invocation": 3,
               "Contrôle des ténèbres": 3
             },
             "caractere": {
@@ -26100,6 +26100,9 @@
               "Petit": 3,
               "Cheveux violets": 2
             },
+            "role": {
+              "Allié": 2
+            },
             "style-de-combat": {
               "Pièges / Ruses": 2,
               "Projectiles": 2
@@ -26155,6 +26158,7 @@
               "Prothèse / Membre manquant": 2
             },
             "role": {
+              "Allié": 2,
               "Musicien": 3
             },
             "style-de-combat": {
@@ -26211,6 +26215,9 @@
               "Cornes": 2,
               "Peau colorée": 2
             },
+            "role": {
+              "Allié": 2
+            },
             "style-de-combat": {
               "Barrière / Bouclier": 2
             },
@@ -26265,6 +26272,7 @@
               "Cape": 2
             },
             "role": {
+              "Allié": 2,
               "Espion": 2,
               "Traître": 2
             },
@@ -26414,6 +26422,7 @@
               "Élève"
             ],
             "style-de-combat": [
+              "Transformation",
               "Modification corporelle",
               "Battle IQ",
               "Pouvoir animal"
@@ -26437,6 +26446,7 @@
               "Masque": 2
             },
             "style-de-combat": {
+              "Transformation": 2,
               "Modification corporelle": 3,
               "Battle IQ": 2,
               "Pouvoir animal": 3
@@ -26544,7 +26554,8 @@
               "Yeux spéciaux": 2
             },
             "role": {
-              "Scientifique": 3
+              "Scientifique": 3,
+              "Marchand": 2
             },
             "style-de-combat": {
               "Pouvoir oculaire": 2,
@@ -26746,13 +26757,14 @@
           },
           "tagRarity": {
             "physique": {
+              "Muscle": 2,
               "Cheveux rouges": 2,
               "Barbe": 3,
               "Moustache": 2,
               "Cicatrice": 2
             },
             "role": {
-              "Rival": 2,
+              "Rival": 3,
               "Leader": 2,
               "Maître / Mentor": 2,
               "Parent": 3
@@ -26825,7 +26837,7 @@
               "Vol": 2,
               "Super-vitesse": 3,
               "Battle IQ": 2,
-              "Pouvoir animal": 2,
+              "Pouvoir animal": 3,
               "Projectiles": 2
             },
             "caractere": {
@@ -27200,6 +27212,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/125956-jzhb8Z4peLb8.jpg",
           "tags": {
             "physique": [
+              "Vieillesse",
               "Grand",
               "Muscle",
               "Cheveux gris / blancs",
@@ -27351,6 +27364,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Leader",
               "Criminel",
               "Organisation"
             ],
@@ -27434,7 +27448,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux blonds": 2,
-              "Masque": 3
+              "Masque": 2
             },
             "role": {
               "Criminel": 2,
