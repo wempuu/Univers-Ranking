@@ -15775,7 +15775,7 @@
             },
             "role": {
               "Médecin": 3,
-              "Parent": 2
+              "Parent": 3
             },
             "style-de-combat": {
               "Armes à distance": 2
@@ -23201,7 +23201,7 @@
             },
             "role": {
               "Ennemi devenu allié": 2,
-              "Parent": 2
+              "Parent": 3
             },
             "style-de-combat": {
               "Magie": 3,

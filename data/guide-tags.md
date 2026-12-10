@@ -354,10 +354,12 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : toujours.
   - Cas particuliers : un seul par manga ; ne prend pas Allié.
-- **Deutéragoniste** : le perso est le second personnage principal (ex. Zoro, Sasuke).
+- **Deutéragoniste** : le perso est l'homme le plus important après le protagoniste (ex. Sasuke, Zoro). Il
+  peut y en avoir deux (ex. dans Bleach, Ishida et Renji).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : toujours.
-- **Tritagoniste** : le perso est le troisième personnage principal.
+- **Tritagoniste** : le perso est la femme la plus importante du manga, sauf si c'est le protagoniste (ex.
+  Sakura, Nami). Il peut y en avoir deux (ex. dans Fairy Tail, Erza et Lucy).
   - ⭐ et ⭐⭐ : jamais.
   - ⭐⭐⭐ : toujours.
 - **Antagoniste** : le perso est un ennemi du héros.
