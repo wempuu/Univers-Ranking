@@ -87,8 +87,8 @@ Incompatibilités :
 
 Raretés impossibles :
 - MAX ⭐⭐ : Cheveux blonds, Cheveux rouges, Cheveux roux, Cheveux gris / blancs, Cheveux verts, Cheveux bleus, Cheveux roses, Cheveux violets
-- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatoué
-- MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin
+- MAX ⭐⭐ : Non-humain, Uniforme militaire, Tenue traditionnelle, Tatoué, Cernes
+- MAX ⭐⭐ : Allié, Soldat, Marchand, Orphelin, Couple
 - MAX ⭐⭐ : Vol, Projectiles
 - MIN ⭐⭐ : Femme, Chauve, Moustachu, Animal anthropomorphe, Démon, Cyborg / Robot, Cape, Maquillage, Peau mate
 - MIN ⭐⭐ : Chef militaire, Roi / Reine, Espion, Scientifique, Conseiller, Musicien, Révolutionnaire, Fugitif, Dieu / Divinité, Mascotte, Samouraï, Ninja, Noble déchu, Garde du corps, Ermite / Sage, Mafia / Pègre
@@ -342,6 +342,11 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐⭐ : le perso a la peau mate et ses origines sont connues (ex. la plupart des persos de Kumo dans
     Naruto, les Lunariens dans One Piece).
   - Cas particuliers : incompatible avec Peau colorée.
+- **Cernes** : le perso a des cernes dans son chara design principal (ex. Yuta).
+  - ⭐ : le perso a des cernes, mais elles ne font pas partie de son iconographie ou ne sont pas très
+    marquées (ex. Itachi).
+  - ⭐⭐ : le chara design du perso est connu pour ses cernes bien visibles (ex. Yuta, Gaara).
+  - ⭐⭐⭐ : jamais.
 
 ### Rôle
 
@@ -595,6 +600,11 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐ : le perso a fusionné en cours d'histoire (ex. Piccolo).
   - ⭐⭐⭐ : le perso est le résultat d'une fusion (ex. Gotenks, Vegeto).
   - Cas particuliers : pas pour les simples composants d'une fusion (Goku, Vegeta, Goten, Trunks).
+- **Couple** : le perso est connu pour être en couple (ex. Krilin).
+  - ⭐ : le perso est connu pour être en couple, ou est en couple avec un autre perso connu du manga (ex.
+    Sai et Ino).
+  - ⭐⭐ : le couple est emblématique du manga (ex. Krilin et C-18).
+  - ⭐⭐⭐ : jamais.
 
 ### Combat
 
@@ -693,7 +703,7 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
   - ⭐⭐⭐ : tous les persos qui ont le tag.
 
 **Contrôle des éléments** (même définition pour tous) :
-**Poison**, **Contrôle du feu**, **Contrôle de l'eau**, **Contrôle de la glace**, **Contrôle de la foudre**, **Contrôle du vent**, **Contrôle des ténèbres**, **Contrôle de la lumière**, **Contrôle des plantes**, **Contrôle du sable**, **Contrôle de la fumée**, **Contrôle de la terre**.
+**Poison**, **Contrôle du feu**, **Contrôle de l'eau**, **Contrôle de la glace**, **Contrôle de la foudre**, **Contrôle du vent**, **Contrôle des ténèbres**, **Contrôle de la lumière**, **Contrôle des plantes**, **Contrôle du sable**, **Contrôle de la fumée**, **Contrôle de la terre**, **Manipulation du sang**.
 - le perso produit ou contrôle cet élément.
   - ⭐ : le perso peut produire l'élément grâce à des capacités ou des armes, mais l'utilise rarement
     (ex. Hiruzen Sarutobi pour le feu et l'eau) ou en soutien (ex. Luffy et Sanji pour le feu).
