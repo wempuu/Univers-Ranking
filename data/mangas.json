@@ -5,7 +5,7 @@
       "values": [
         "Femme",
         "Enfant",
-        "Âgé",
+        "Vieillesse",
         "Grand",
         "Petit",
         "Muscle",
@@ -1157,7 +1157,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17142-OXOpztWZIE2A.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux blonds",
               "Cheveux gris / blancs",
               "Barbe",
@@ -1187,8 +1187,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
-              "Lunettes": 2
+              "Lunettes": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Bras droit": 3,
@@ -1441,7 +1441,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Grand",
               "Muscle",
               "Moustachu",
@@ -1480,11 +1480,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Grand": 2,
               "Moustachu": 3,
               "Malade": 2,
-              "Muscle": 2
+              "Muscle": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Leader": 2,
@@ -3043,7 +3043,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/23677.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux longs",
               "Cheveux blonds",
               "Barbe",
@@ -3160,7 +3160,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/10444.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux blonds",
               "Moustachu",
               "Couvre-chef",
@@ -3844,7 +3844,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b216702-aXhFfRg9vHcb.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Cheveux gris / blancs",
               "Barbe",
@@ -3876,11 +3876,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Lunettes": 2,
               "Cicatrice": 2,
               "Prothèse / Membre manquant": 3,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Bras droit": 3,
@@ -3983,7 +3983,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b299038-H3xhQUX5Xv1p.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Corpulent",
               "Cheveux gris / blancs",
               "Barbe",
@@ -4020,11 +4020,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Moustachu": 2,
               "Cornes": 2,
               "Costume": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -4057,7 +4057,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354400-BvIWQjE0TtW6.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Grand",
               "Cheveux longs",
               "Cheveux gris / blancs",
@@ -4092,11 +4092,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Grand": 2,
               "Moustachu": 2,
               "Ailes": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Conseiller": 2,
@@ -4126,7 +4126,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354403-AJA00QvO5Z0O.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Grand",
               "Corpulent",
               "Chauve",
@@ -4160,11 +4160,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Grand": 2,
               "Chauve": 2,
               "Moustachu": 2,
-              "Costume": 2
+              "Costume": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Conseiller": 2,
@@ -4196,7 +4196,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354401-sz8LCWQdl8kk.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Chauve",
               "Lunettes",
@@ -4230,8 +4230,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
-              "Chauve": 2
+              "Chauve": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Conseiller": 2,
@@ -4264,7 +4264,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354402-YPwEh3mS3DiG.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Grand",
               "Cheveux gris / blancs",
               "Barbe",
@@ -4297,9 +4297,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Grand": 2,
-              "Moustachu": 2
+              "Moustachu": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Conseiller": 2,
@@ -4330,7 +4330,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b354399-l0XaDjKqAUP6.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux longs",
               "Cheveux blonds",
               "Barbe",
@@ -4362,10 +4362,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Cheveux blonds": 2,
               "Moustachu": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Chef militaire": 2,
@@ -4946,7 +4946,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13018-kJjHsIg6Zw7Q.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Barbe",
               "Moustachu",
@@ -5010,7 +5010,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8064-dPltKaZ8RAsj.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Cheveux gris / blancs",
               "Barbe",
@@ -5238,7 +5238,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b282077-sPmt79g4douV.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Moustachu"
             ],
@@ -5263,8 +5263,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
-              "Moustachu": 2
+              "Moustachu": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Scientifique": 3,
@@ -6239,7 +6239,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b19271-AqWZCtTJieBx.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Barbe",
               "Moustachu",
@@ -7381,7 +7381,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6167-aMPt1bHf5YbV.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Chauve",
               "Barbe",
               "Moustachu",
@@ -7410,11 +7410,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 3,
               "Chauve": 2,
               "Moustachu": 2,
               "Lunettes": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 3
             },
             "role": {
               "Maître / Mentor": 3,
@@ -8238,7 +8238,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/2146.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Moustachu",
               "Cyborg / Robot"
@@ -8569,7 +8569,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b181305-868RORHbk70Y.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cornes",
               "Non-humain"
             ],
@@ -8595,9 +8595,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Cornes": 2,
-              "Non-humain": 2
+              "Non-humain": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -9211,7 +9211,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/6108.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Non-humain",
               "Cape",
               "Peau colorée"
@@ -9238,10 +9238,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Non-humain": 2,
               "Cape": 2,
-              "Peau colorée": 2
+              "Peau colorée": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Gardien": 2,
@@ -9519,7 +9519,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b180809-GsT9sHOBl65v.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux roux",
               "Nez remarquable"
             ],
@@ -9801,7 +9801,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/7309.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Queue",
               "Animal anthropomorphe"
             ],
@@ -11617,7 +11617,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n7571-fKldLuBWUtCO.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Barbe",
               "Fumeur"
@@ -11647,8 +11647,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
-              "Fumeur": 2
+              "Fumeur": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Leader": 3,
@@ -11675,7 +11675,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23424-JKRQwUL4qSWN.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cicatrice",
               "Borgne",
               "Yeux spéciaux",
@@ -12302,7 +12302,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/17312.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Couvre-chef"
             ],
             "role": [
@@ -12322,8 +12322,8 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
-              "Couvre-chef": 2
+              "Couvre-chef": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Marchand": 2,
@@ -13363,7 +13363,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23475-OXJU3W3rmDQZ.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Petit",
               "Cheveux gris / blancs",
               "Barbe",
@@ -13393,10 +13393,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 3,
               "Petit": 3,
               "Moustachu": 2,
-              "Nez remarquable": 2
+              "Nez remarquable": 2,
+              "Vieillesse": 3
             },
             "role": {
               "Leader": 3,
@@ -14023,7 +14023,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23420-WdZBZUbtfp64.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux bleus",
               "Borgne",
               "Uniforme militaire",
@@ -14166,7 +14166,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/23055.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Cheveux longs",
               "Cheveux blonds",
@@ -14269,7 +14269,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23221-VR3i2c0aDOfk.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux roux",
               "Barbe",
               "Couvre-chef"
@@ -14293,10 +14293,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Cheveux roux": 2,
               "Couvre-chef": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Ninja": 2
@@ -14757,7 +14757,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b57883-TrjcL1LU7qnj.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Barbe",
               "Cornes",
@@ -14785,10 +14785,10 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Cornes": 2,
               "Yeux spéciaux": 3,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Religieux": 3,
@@ -16112,7 +16112,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5726-mO7kc8Abka9J.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Chauve",
               "Barbe",
               "Moustachu",
@@ -16141,12 +16141,12 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 3,
               "Chauve": 2,
               "Moustachu": 2,
               "Cicatrice": 2,
               "Tenue traditionnelle": 2,
-              "Barbe": 3
+              "Barbe": 3,
+              "Vieillesse": 3
             },
             "role": {
               "Leader": 3,
@@ -17386,7 +17386,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/10507.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Barbe",
               "Moustachu",
@@ -17416,11 +17416,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Moustachu": 2,
               "Non-humain": 2,
               "Couvre-chef": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Roi / Reine": 3,
@@ -18371,7 +18371,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Chauve",
               "Cheveux gris / blancs",
               "Barbe",
@@ -18400,11 +18400,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 3,
               "Chauve": 2,
               "Moustachu": 2,
               "Tenue traditionnelle": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 3
             },
             "role": {
               "Leader": 3,
@@ -19055,7 +19055,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n59-6mnrlhnGe2mw.png",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Moustachu",
               "Tenue traditionnelle"
@@ -19080,9 +19080,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Moustachu": 2,
-              "Tenue traditionnelle": 2
+              "Tenue traditionnelle": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Assassin": 2
@@ -21586,7 +21586,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/5333.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Petit",
               "Chauve",
               "Cheveux gris / blancs",
@@ -21621,11 +21621,11 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 3,
               "Petit": 2,
               "Chauve": 2,
               "Moustachu": 2,
-              "Tatouage": 2
+              "Tatouage": 2,
+              "Vieillesse": 3
             },
             "role": {
               "Leader": 3,
@@ -22918,7 +22918,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/n131113-ulgiCu8kvW2h.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Cheveux gris / blancs",
               "Barbe",
               "Tatouage",
@@ -22955,9 +22955,9 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Cape": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Antagoniste": 2,
@@ -23060,7 +23060,7 @@
           "image": "https://s4.anilist.co/file/anilistcdn/character/large/38961.jpg",
           "tags": {
             "physique": [
-              "Âgé",
+              "Vieillesse",
               "Muscle",
               "Cheveux longs",
               "Cheveux gris / blancs",
@@ -23098,12 +23098,12 @@
           },
           "tagRarity": {
             "physique": {
-              "Âgé": 2,
               "Moustachu": 2,
               "Borgne": 2,
               "Cape": 2,
               "Yeux spéciaux": 2,
-              "Barbe": 2
+              "Barbe": 2,
+              "Vieillesse": 2
             },
             "role": {
               "Antagoniste": 2,
