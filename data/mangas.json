@@ -886,7 +886,8 @@
             },
             "univers": {
               "Pirate": 2,
-              "Équipage du Chapeau de paille": 3
+              "Équipage du Chapeau de paille": 3,
+              "Baroque Works": 2
             }
           }
         },
@@ -5715,6 +5716,9 @@
               "Courageux": 2,
               "Altruiste": 3,
               "Déterminé": 2
+            },
+            "univers": {
+              "Baroque Works": 2
             }
           }
         },
