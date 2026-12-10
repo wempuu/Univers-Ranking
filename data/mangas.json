@@ -24250,7 +24250,8 @@
               "Nonchalant": 2
             },
             "univers": {
-              "Lycée de Tokyo": 3
+              "Lycée de Tokyo": 3,
+              "Exorciste": 2
             }
           }
         },
@@ -24679,7 +24680,8 @@
             },
             "univers": {
               "Exorciste maudit": 3,
-              "Grade spécial": 3
+              "Grade spécial": 3,
+              "Exorciste": 2
             }
           }
         },
@@ -25164,7 +25166,8 @@
               "Nonchalant": 2
             },
             "univers": {
-              "Grade spécial": 3
+              "Grade spécial": 3,
+              "Exorciste": 2
             }
           }
         },
@@ -25272,7 +25275,8 @@
               "Intelligent": 3
             },
             "univers": {
-              "Extension du territoire": 3
+              "Extension du territoire": 3,
+              "Exorciste": 2
             }
           }
         },
@@ -25326,6 +25330,9 @@
               "Courageux": 2,
               "Déterminé": 2,
               "Solitaire": 2
+            },
+            "univers": {
+              "Exorciste": 2
             }
           }
         },
