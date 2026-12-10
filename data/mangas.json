@@ -372,7 +372,20 @@
         "Brigade spéciale",
         "Guerriers de Mahr",
         "Yeageristes",
-        "Titan"
+        "Titan",
+        "Manieur de Stand",
+        "Onde",
+        "Rotation",
+        "Joestar",
+        "Passione",
+        "Phantom Blood",
+        "Battle Tendency",
+        "Stardust Crusaders",
+        "Diamond is Unbreakable",
+        "Golden Wind",
+        "Stone Ocean",
+        "Steel Ball Run",
+        "JoJolion"
       ]
     }
   },
@@ -34493,6 +34506,2035 @@
             },
             "univers": {
               "Garnison": 2
+            }
+          }
+        }
+      ]
+    },
+    "jojo": {
+      "title": "JoJo's Bizarre Adventure",
+      "groups": [
+        {
+          "id": "jojo",
+          "label": "JoJo"
+        },
+        {
+          "id": "allies",
+          "label": "Alliés"
+        },
+        {
+          "id": "antagonistes",
+          "label": "Antagonistes"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Jonathan Joestar",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Costume"
+            ],
+            "role": [
+              "Rival",
+              "Élève",
+              "Orphelin",
+              "Deutéragoniste",
+              "Parent",
+              "Frère / Soeur",
+              "Noble",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Épée",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Courageux",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Protecteur",
+              "Vengeur"
+            ],
+            "univers": [
+              "Onde",
+              "Joestar",
+              "Phantom Blood"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Muscle": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Rival": 3,
+              "Élève": 2,
+              "Deutéragoniste": 3,
+              "Parent": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 2,
+              "Épée": 2,
+              "Super-force": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Courageux": 3,
+              "Altruiste": 3,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Protecteur": 2,
+              "Vengeur": 2
+            },
+            "univers": {
+              "Onde": 3,
+              "Joestar": 3,
+              "Phantom Blood": 3
+            }
+          }
+        },
+        {
+          "name": "Joseph Joestar",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Grand",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Couvre-chef",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Élève",
+              "Prisonnier",
+              "Orphelin",
+              "Deutéragoniste",
+              "Parent",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Fils / Chaînes",
+              "Super-force",
+              "Battle IQ",
+              "Pièges / Ruses",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Arrogant",
+              "Peureux",
+              "Menteur",
+              "Paresseux",
+              "Impulsif",
+              "Stratège",
+              "Excentrique",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Onde",
+              "Joestar",
+              "Battle Tendency",
+              "Stardust Crusaders",
+              "Diamond is Unbreakable"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2,
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 2,
+              "Élève": 2,
+              "Deutéragoniste": 3,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Fils / Chaînes": 2,
+              "Battle IQ": 3,
+              "Pièges / Ruses": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Peureux": 2,
+              "Menteur": 2,
+              "Paresseux": 2,
+              "Impulsif": 2,
+              "Stratège": 2,
+              "Excentrique": 2,
+              "Provocateur": 3,
+              "Blagueur": 3
+            },
+            "univers": {
+              "Manieur de Stand": 2,
+              "Onde": 3,
+              "Joestar": 3,
+              "Battle Tendency": 3,
+              "Stardust Crusaders": 2
+            }
+          }
+        },
+        {
+          "name": "Jotaro Kujo",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Bijoux / Piercings",
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Fumeur"
+            ],
+            "role": [
+              "Protagoniste",
+              "Prisonnier",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle du temps",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Courageux",
+              "Intelligent",
+              "Loyal",
+              "Charismatique",
+              "Protecteur",
+              "Froid",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Joestar",
+              "Stardust Crusaders",
+              "Diamond is Unbreakable",
+              "Golden Wind",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 3,
+              "Fumeur": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Parent": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Contrôle du temps": 2,
+              "Super-force": 3,
+              "Super-vitesse": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Calme": 3,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Charismatique": 3,
+              "Froid": 3,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Joestar": 3,
+              "Stardust Crusaders": 3,
+              "Diamond is Unbreakable": 2,
+              "Stone Ocean": 2
+            }
+          }
+        },
+        {
+          "name": "Josuke Higashikata",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13085-CkmgXL7SSLxL.jpg",
+          "tags": {
+            "physique": [
+              "Bijoux / Piercings",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Deutéragoniste",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Super-force",
+              "Battle IQ",
+              "Soin",
+              "Pièges / Ruses"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Courageux",
+              "Altruiste",
+              "Loyal",
+              "Curieux",
+              "Protecteur",
+              "Cupide"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Joestar",
+              "Diamond is Unbreakable"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Battle IQ": 2,
+              "Soin": 3,
+              "Pièges / Ruses": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Courageux": 2,
+              "Altruiste": 3,
+              "Loyal": 2,
+              "Protecteur": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Joestar": 3,
+              "Diamond is Unbreakable": 3
+            }
+          }
+        },
+        {
+          "name": "Giorno Giovanna",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10529-AloL8jjZwjsg.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Leader",
+              "Criminel",
+              "Deutéragoniste",
+              "Frère / Soeur",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle des animaux",
+              "Contrôle des plantes",
+              "Battle IQ",
+              "Soin"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Déterminé",
+              "Stratège",
+              "Charismatique",
+              "Froid"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Joestar",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Criminel": 3,
+              "Deutéragoniste": 3,
+              "Mafia / Pègre": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Contrôle des animaux": 2,
+              "Contrôle des plantes": 2,
+              "Battle IQ": 2,
+              "Soin": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 2,
+              "Déterminé": 3,
+              "Stratège": 2,
+              "Charismatique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Joestar": 3,
+              "Passione": 3,
+              "Golden Wind": 3
+            }
+          }
+        },
+        {
+          "name": "Jolyne Kujo",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11222-Se9QoJHDSeYY.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Cheveux verts",
+              "Cheveux colorés",
+              "Tatouage"
+            ],
+            "role": [
+              "Criminel",
+              "Prisonnier",
+              "Fugitif",
+              "Deutéragoniste"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Fils / Chaînes",
+              "Modification corporelle",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Sadique",
+              "Déterminé",
+              "Impulsif",
+              "Vengeur",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Joestar",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux colorés": 2,
+              "Tatouage": 2
+            },
+            "role": {
+              "Criminel": 2,
+              "Prisonnier": 3,
+              "Fugitif": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Fils / Chaînes": 3,
+              "Modification corporelle": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Courageux": 3,
+              "Déterminé": 2,
+              "Impulsif": 2,
+              "Vengeur": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Joestar": 3,
+              "Stone Ocean": 3
+            }
+          }
+        },
+        {
+          "name": "Johnny Joestar",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Rival",
+              "Élève",
+              "Deutéragoniste",
+              "Parent",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Contrôle de l'espace",
+              "Battle IQ",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Égoïste",
+              "Déterminé",
+              "Pessimiste",
+              "Froid"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Rotation",
+              "Joestar",
+              "Steel Ball Run",
+              "JoJolion"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Élève": 2,
+              "Deutéragoniste": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Contrôle de l'espace": 2,
+              "Battle IQ": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Égoïste": 2,
+              "Déterminé": 3,
+              "Pessimiste": 2
+            },
+            "univers": {
+              "Manieur de Stand": 2,
+              "Rotation": 2,
+              "Joestar": 3,
+              "Steel Ball Run": 3
+            }
+          }
+        },
+        {
+          "name": "Josuke Higashikata (JoJolion)",
+          "group": "jojo",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b43778-A9Ixc5ZeCsD6.png",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Deutéragoniste",
+              "Fusion"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Explosions",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Altruiste",
+              "Déterminé",
+              "Curieux",
+              "Stratège",
+              "Mystérieux",
+              "Excentrique",
+              "Romantique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Rotation",
+              "Joestar",
+              "JoJolion"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Deutéragoniste": 3,
+              "Fusion": 3
+            },
+            "style-de-combat": {
+              "Explosions": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Déterminé": 3,
+              "Curieux": 2,
+              "Stratège": 2,
+              "Mystérieux": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Joestar": 3,
+              "JoJolion": 3
+            }
+          }
+        },
+        {
+          "name": "Gyro Zeppeli",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11772-p7MO37Mk0f5g.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Barbe",
+              "Bijoux / Piercings",
+              "Couvre-chef",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Médecin",
+              "Assassin"
+            ],
+            "style-de-combat": [
+              "Battle IQ",
+              "Pouvoir oculaire",
+              "Soin",
+              "Contrôle corporel",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Altruiste",
+              "Excentrique",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Rotation",
+              "Steel Ball Run"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux blonds": 2,
+              "Bijoux / Piercings": 2,
+              "Couvre-chef": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Maître / Mentor": 3,
+              "Médecin": 2,
+              "Assassin": 2
+            },
+            "style-de-combat": {
+              "Battle IQ": 2,
+              "Pouvoir oculaire": 2,
+              "Soin": 2,
+              "Contrôle corporel": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Excentrique": 2,
+              "Provocateur": 2,
+              "Blagueur": 3
+            },
+            "univers": {
+              "Rotation": 3,
+              "Steel Ball Run": 3
+            }
+          }
+        },
+        {
+          "name": "Rohan Kishibe",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12659-hgT3g7q7oHnU.png",
+          "tags": {
+            "physique": [
+              "Cheveux verts",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Contrôle corporel"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Égoïste",
+              "Curieux",
+              "Perfectionniste",
+              "Excentrique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Diamond is Unbreakable"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux verts": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 3,
+              "Contrôle corporel": 2
+            },
+            "caractere": {
+              "Arrogant": 3,
+              "Curieux": 3,
+              "Perfectionniste": 2,
+              "Excentrique": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Diamond is Unbreakable": 3
+            }
+          }
+        },
+        {
+          "name": "Bruno Bucciarati",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13045-TIpIF82cMkG9.png",
+          "tags": {
+            "physique": [
+              "Bijoux / Piercings",
+              "Aveugle"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Criminel",
+              "Traître",
+              "Ennemi devenu allié",
+              "Garde du corps",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle de l'espace",
+              "Modification corporelle",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Charismatique",
+              "Protecteur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Aveugle": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2,
+              "Criminel": 2,
+              "Traître": 3,
+              "Garde du corps": 2,
+              "Mafia / Pègre": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Contrôle de l'espace": 3,
+              "Modification corporelle": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Charismatique": 3,
+              "Protecteur": 3
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Passione": 3,
+              "Golden Wind": 3
+            }
+          }
+        },
+        {
+          "name": "Noriaki Kakyoin",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux rouges",
+              "Lunettes",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Fils / Chaînes",
+              "Battle IQ",
+              "Contrôle corporel",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Courageux",
+              "Intelligent",
+              "Loyal",
+              "Déterminé",
+              "Stratège",
+              "Solitaire",
+              "Excentrique",
+              "Froid"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stardust Crusaders"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux rouges": 2,
+              "Cicatrice": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Fils / Chaînes": 3,
+              "Battle IQ": 2,
+              "Contrôle corporel": 3,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Stratège": 2,
+              "Solitaire": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stardust Crusaders": 3
+            }
+          }
+        },
+        {
+          "name": "Jean-Pierre Polnareff",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Borgne",
+              "Bijoux / Piercings",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Ennemi devenu allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Super-vitesse",
+              "Manipulation des âmes"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Loyal",
+              "Impulsif",
+              "Vengeur",
+              "Romantique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stardust Crusaders",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Borgne": 3,
+              "Bijoux / Piercings": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Ennemi devenu allié": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Super-vitesse": 2,
+              "Manipulation des âmes": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Loyal": 2,
+              "Impulsif": 2,
+              "Vengeur": 3,
+              "Romantique": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stardust Crusaders": 3,
+              "Golden Wind": 2
+            }
+          }
+        },
+        {
+          "name": "Guido Mista",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13084-DMCv7SP1uRBq.png",
+          "tags": {
+            "physique": [
+              "Couvre-chef",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Bras droit",
+              "Criminel",
+              "Prisonnier",
+              "Sniper",
+              "Garde du corps",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Sadique",
+              "Loyal",
+              "Gourmand",
+              "Optimiste",
+              "Excentrique",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Bras droit": 2,
+              "Criminel": 2,
+              "Sniper": 3,
+              "Garde du corps": 2,
+              "Mafia / Pègre": 2
+            },
+            "style-de-combat": {
+              "Armes à feu": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Loyal": 2,
+              "Optimiste": 2,
+              "Excentrique": 3,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Passione": 3,
+              "Golden Wind": 3
+            }
+          }
+        },
+        {
+          "name": "Narancia Ghirga",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11895-qLSpMN3gVLHP.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds"
+            ],
+            "role": [
+              "Allié",
+              "Criminel",
+              "Prisonnier",
+              "Orphelin",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Armes à feu",
+              "Explosions"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Naïf",
+              "Loyal",
+              "Gourmand",
+              "Impulsif"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Allié": 2,
+              "Criminel": 2,
+              "Mafia / Pègre": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Armes à feu": 2,
+              "Explosions": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Colérique": 3,
+              "Naïf": 2,
+              "Loyal": 2,
+              "Impulsif": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Passione": 3,
+              "Golden Wind": 3
+            }
+          }
+        },
+        {
+          "name": "Okuyasu Nijimura",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n28991-IYMZXahuCel5.png",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Cheveux colorés",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Ennemi devenu allié",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Téléportation",
+              "Contrôle de l'espace"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Naïf",
+              "Loyal",
+              "Gourmand",
+              "Curieux",
+              "Impulsif"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Diamond is Unbreakable"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Ennemi devenu allié": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Téléportation": 2,
+              "Contrôle de l'espace": 3
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Naïf": 3,
+              "Loyal": 2,
+              "Gourmand": 2,
+              "Curieux": 2,
+              "Impulsif": 3
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Diamond is Unbreakable": 3
+            }
+          }
+        },
+        {
+          "name": "Caesar Zeppeli",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21959-Cm9Rlh0EFAQw.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Élève",
+              "Criminel",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Super-force",
+              "Durabilité",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Déterminé",
+              "Impulsif",
+              "Vengeur",
+              "Romantique"
+            ],
+            "univers": [
+              "Onde",
+              "Battle Tendency"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 2,
+              "Élève": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Déterminé": 3,
+              "Impulsif": 2,
+              "Vengeur": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Onde": 3,
+              "Battle Tendency": 3
+            }
+          }
+        },
+        {
+          "name": "Speedwagon",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n21938-7iTMOJ4i6ET8.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Couvre-chef",
+              "Costume"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Criminel",
+              "Marchand",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Marteau"
+            ],
+            "caractere": [
+              "Courageux",
+              "Peureux",
+              "Altruiste",
+              "Loyal",
+              "Protecteur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Phantom Blood",
+              "Battle Tendency"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Cicatrice": 2,
+              "Couvre-chef": 3,
+              "Costume": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2,
+              "Criminel": 2,
+              "Marchand": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Marteau": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Loyal": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Phantom Blood": 3,
+              "Battle Tendency": 2
+            }
+          }
+        },
+        {
+          "name": "Weather Report",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17675-rrayRQnq2awa.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Cheveux gris / blancs",
+              "Cornes",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Allié",
+              "Prisonnier",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Illusion",
+              "Poison",
+              "Contrôle de la foudre",
+              "Contrôle du vent",
+              "Contrôle de la météo"
+            ],
+            "caractere": [
+              "Calme",
+              "Sadique",
+              "Altruiste",
+              "Mystérieux",
+              "Vengeur",
+              "Excentrique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Couvre-chef": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Prisonnier": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Illusion": 2,
+              "Contrôle de la foudre": 2,
+              "Contrôle du vent": 2,
+              "Contrôle de la météo": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Altruiste": 2,
+              "Mystérieux": 3,
+              "Vengeur": 3,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stone Ocean": 3
+            }
+          }
+        },
+        {
+          "name": "Koichi Hirose",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24496-h2oMSeBxyYUc.jpg",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Cheveux gris / blancs",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Contrôle de la gravité",
+              "Contrôle du son"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Timide",
+              "Courageux",
+              "Peureux",
+              "Naïf",
+              "Altruiste",
+              "Loyal"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Diamond is Unbreakable",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 2,
+              "Cheveux gris / blancs": 2
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Contrôle de la gravité": 2,
+              "Contrôle du son": 3
+            },
+            "caractere": {
+              "Timide": 2,
+              "Courageux": 3,
+              "Peureux": 2,
+              "Altruiste": 2,
+              "Loyal": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Diamond is Unbreakable": 3
+            }
+          }
+        },
+        {
+          "name": "Leone Abbacchio",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17525-mlrTtUKPeEOb.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux gris / blancs",
+              "Maquillage"
+            ],
+            "role": [
+              "Allié",
+              "Criminel",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Loyal",
+              "Pessimiste",
+              "Froid",
+              "Provocateur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux gris / blancs": 2,
+              "Maquillage": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Criminel": 2,
+              "Mafia / Pègre": 2
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Loyal": 3,
+              "Pessimiste": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Passione": 2,
+              "Golden Wind": 3
+            }
+          }
+        },
+        {
+          "name": "Foo Fighters",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32507-IRB4mLw5kdo6.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux verts",
+              "Non-humain"
+            ],
+            "role": [
+              "Allié",
+              "Prisonnier",
+              "Gardien",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Métamorphose",
+              "Soin",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Naïf",
+              "Loyal",
+              "Curieux",
+              "Excentrique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux verts": 2,
+              "Non-humain": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Prisonnier": 2,
+              "Gardien": 2,
+              "Ennemi devenu allié": 3
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Métamorphose": 3,
+              "Soin": 3,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Naïf": 2,
+              "Loyal": 2,
+              "Curieux": 3
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stone Ocean": 3
+            }
+          }
+        },
+        {
+          "name": "Mohammed Avdol",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8946-BumWgNGkPP9W.jpg",
+          "tags": {
+            "physique": [
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Tenue traditionnelle",
+              "Peau mate"
+            ],
+            "role": [
+              "Allié",
+              "Bras droit"
+            ],
+            "style-de-combat": [
+              "Contrôle du feu"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Stratège"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stardust Crusaders"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Bijoux / Piercings": 2,
+              "Peau mate": 3
+            },
+            "role": {
+              "Allié": 2
+            },
+            "style-de-combat": {
+              "Contrôle du feu": 3
+            },
+            "caractere": {
+              "Sérieux": 3,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Altruiste": 2,
+              "Loyal": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stardust Crusaders": 3
+            }
+          }
+        },
+        {
+          "name": "Yasuho Hirose",
+          "group": "allies",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b42779-0B8YRF1UTvZd.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roses"
+            ],
+            "role": [
+              "Allié",
+              "Tritagoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Naïf",
+              "Altruiste",
+              "Curieux",
+              "Romantique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "JoJolion"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux roses": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Altruiste": 2,
+              "Curieux": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "JoJolion": 3
+            }
+          }
+        },
+        {
+          "name": "Dio Brando",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4004-w0OtWuvjhftG.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Cicatrice",
+              "Non-humain"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Traître",
+              "Orphelin",
+              "Parent",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Régénération",
+              "Contrôle de la glace",
+              "Contrôle du temps",
+              "Absorption d'énergie",
+              "Laser",
+              "Super-force",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Charismatique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Joestar",
+              "Phantom Blood",
+              "Stardust Crusaders",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Non-humain": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Traître": 3,
+              "Orphelin": 2,
+              "Parent": 3,
+              "Frère / Soeur": 3
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 3,
+              "Régénération": 3,
+              "Contrôle de la glace": 2,
+              "Contrôle du temps": 3,
+              "Absorption d'énergie": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Arrogant": 3,
+              "Manipulateur": 3,
+              "Sadique": 2,
+              "Égoïste": 2,
+              "Charismatique": 3,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Phantom Blood": 3,
+              "Stardust Crusaders": 3
+            }
+          }
+        },
+        {
+          "name": "Yoshikage Kira",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12055-eCEkIVV4qoCu.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Costume"
+            ],
+            "role": [
+              "Antagoniste",
+              "Criminel",
+              "Fugitif"
+            ],
+            "style-de-combat": [
+              "Contrôle du temps",
+              "Explosions",
+              "Métamorphose",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Sadique",
+              "Égoïste",
+              "Perfectionniste",
+              "Pervers"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Diamond is Unbreakable"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Costume": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Criminel": 2,
+              "Fugitif": 2
+            },
+            "style-de-combat": {
+              "Contrôle du temps": 2,
+              "Explosions": 3,
+              "Métamorphose": 2
+            },
+            "caractere": {
+              "Calme": 3,
+              "Intelligent": 2,
+              "Sadique": 2,
+              "Égoïste": 2,
+              "Perfectionniste": 2,
+              "Pervers": 3
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Diamond is Unbreakable": 3
+            }
+          }
+        },
+        {
+          "name": "Funny Valentine",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20147-paS2fNaB3yOv.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Corpulence",
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Cicatrice"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Chef militaire",
+              "Roi / Reine",
+              "Orphelin",
+              "Noble déchu",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle de l'espace",
+              "Barrière / Bouclier",
+              "Clones"
+            ],
+            "caractere": [
+              "Calme",
+              "Manipulateur",
+              "Déterminé",
+              "Charismatique",
+              "Fanatique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Steel Ball Run"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Chef militaire": 3,
+              "Roi / Reine": 2,
+              "Noble déchu": 2
+            },
+            "style-de-combat": {
+              "Contrôle de l'espace": 3,
+              "Barrière / Bouclier": 3,
+              "Clones": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Manipulateur": 2,
+              "Déterminé": 3,
+              "Charismatique": 3,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Steel Ball Run": 3
+            }
+          }
+        },
+        {
+          "name": "Diego Brando",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20148-mVGqsVJ2t27v.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Queue",
+              "Couvre-chef",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Contrôle des animaux",
+              "Super-force",
+              "Super-vitesse",
+              "Pouvoir animal"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Égoïste",
+              "Déterminé",
+              "Solitaire",
+              "Vengeur",
+              "Cupide"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Steel Ball Run"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Queue": 2,
+              "Couvre-chef": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Rival": 3,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Contrôle des animaux": 2,
+              "Pouvoir animal": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Égoïste": 3,
+              "Déterminé": 2,
+              "Solitaire": 2,
+              "Vengeur": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Steel Ball Run": 3
+            }
+          }
+        },
+        {
+          "name": "Enrico Pucci",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17676-6m5VaQl0SR20.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Peau mate"
+            ],
+            "role": [
+              "Antagoniste",
+              "Religieux",
+              "Frère / Soeur",
+              "Fusion"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Illusion",
+              "Contrôle du temps",
+              "Contrôle de la gravité",
+              "Manipulation des âmes"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Manipulateur",
+              "Fanatique"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Stone Ocean"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Peau mate": 3
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Religieux": 3,
+              "Frère / Soeur": 2,
+              "Fusion": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 2,
+              "Illusion": 2,
+              "Contrôle du temps": 3,
+              "Contrôle de la gravité": 3,
+              "Manipulation des âmes": 3
+            },
+            "caractere": {
+              "Calme": 3,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Stone Ocean": 3
+            }
+          }
+        },
+        {
+          "name": "Diavolo",
+          "group": "antagonistes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27155-ZqYlVLxAZjzV.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Cheveux rouges",
+              "Cheveux roses",
+              "Cheveux colorés",
+              "Tatouage"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Criminel",
+              "Parent",
+              "Mafia / Pègre"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Contrôle du temps",
+              "Prémonition",
+              "Métamorphose",
+              "Super-force"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Peureux",
+              "Égoïste",
+              "Mystérieux",
+              "Froid"
+            ],
+            "univers": [
+              "Manieur de Stand",
+              "Passione",
+              "Golden Wind"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Criminel": 3,
+              "Parent": 2,
+              "Mafia / Pègre": 3
+            },
+            "style-de-combat": {
+              "Contrôle du temps": 3,
+              "Prémonition": 2,
+              "Métamorphose": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Égoïste": 2,
+              "Mystérieux": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Manieur de Stand": 3,
+              "Passione": 3,
+              "Golden Wind": 3
             }
           }
         }

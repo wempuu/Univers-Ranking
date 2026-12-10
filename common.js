@@ -24,6 +24,7 @@ const MANGA_STYLE = {
   "tokyo-ghoul": { kana: "トーキョーグール", color: "#e8ecff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx102351-yD3Ty9YZFMsf.jpg" },
   "demon-slayer": { kana: "キメツノヤイバ", color: "#ff5fa2", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101922-WBsBl0ClmgYL.jpg" },
   "attack-on-titan": { kana: "シンゲキノキョジン", color: "#d08a4a", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg" },
+  "jojo": { kana: "ジョジョ", color: "#e040fb", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20474-xuqem5GBlBtb.jpg" },
 };
 
 // Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }

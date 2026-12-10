@@ -1170,3 +1170,11 @@ que les Alters, au plus One for All) ni de race.
 - **Guerriers de Mahr** : membre ou candidat de l'unité des Guerriers de Mahr. ⭐⭐⭐ si c'est son identité (ex. Reiner, Gabi) ; ⭐⭐ pour un membre moins associé.
 - **Yeageristes** : membre ou partisan des Yeageristes. ⭐⭐⭐ pour leurs meneurs (ex. Floch, Yelena) ; ⭐⭐ pour les autres membres ; ⭐ pour un partisan bref.
 - **Titan** : détenteur d'un des Neuf Titans (ou perso qui se transforme en Titan conscient). ⭐⭐⭐ si le Titan est central pour le perso (ex. Eren, Reiner) ; ⭐⭐ s'il l'a détenu moins longtemps ou si ce n'est pas son trait principal ; ⭐ pour un Titan pur ou une transformation brève.
+
+**JoJo's Bizarre Adventure**
+- **Manieur de Stand** : le perso a un Stand. ⭐⭐⭐ si son Stand est au cœur de son identité et de ses combats (ex. Jotaro, Giorno) ; ⭐⭐ s'il a un Stand mais se bat aussi beaucoup autrement (ex. Johnny avec la Rotation) ; ⭐ s'il obtient un Stand tard ou s'en sert peu.
+- **Onde** : le perso maîtrise l'Onde (Hamon). ⭐⭐⭐ si c'est son pouvoir principal (ex. Jonathan, Caesar) ; ⭐⭐ s'il la maîtrise mais n'en est pas connu en premier ; ⭐ pour un usage bref.
+- **Rotation** : le perso maîtrise la Rotation des Zeppeli. ⭐⭐⭐ si c'est son pouvoir principal (ex. Gyro) ; ⭐⭐ s'il l'apprend et s'en sert souvent ; ⭐ pour un usage bref.
+- **Joestar** : membre de la lignée Joestar (ou porteur de la tache de naissance en étoile). ⭐⭐⭐ pour les JoJo ; ⭐⭐ pour un membre de la famille moins central ; ⭐ pour un lien de sang lointain ou inattendu.
+- **Passione** : membre de la Passione. ⭐⭐⭐ si c'est son identité (ex. Bucciarati, Diavolo) ; ⭐⭐ pour un membre moins associé ; ⭐ pour un lien bref.
+- **Phantom Blood**, **Battle Tendency**, **Stardust Crusaders**, **Diamond is Unbreakable**, **Golden Wind**, **Stone Ocean**, **Steel Ball Run**, **JoJolion** : la partie où le perso apparaît. ⭐⭐⭐ pour sa partie principale ; ⭐⭐ pour une autre partie où il a un rôle important ; ⭐ pour une apparition brève dans une autre partie.
