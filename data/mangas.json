@@ -10657,7 +10657,8 @@
             },
             "univers": {
               "Jinchuriki": 3,
-              "Uzumaki": 2
+              "Uzumaki": 2,
+              "Kage": 2
             }
           }
         },
@@ -10865,7 +10866,8 @@
               "Nonchalant": 2
             },
             "univers": {
-              "ANBU": 2
+              "ANBU": 2,
+              "Kage": 2
             }
           }
         },
@@ -13685,8 +13687,8 @@
               "Froid": 2
             },
             "univers": {
-              "Kage": 3,
-              "Jinchuriki": 3
+              "Jinchuriki": 3,
+              "Kage": 2
             }
           }
         },
@@ -13781,6 +13783,9 @@
             "caractere": {
               "Calme": 2,
               "Nonchalant": 3
+            },
+            "univers": {
+              "Kage": 2
             }
           }
         },
@@ -14004,6 +14009,9 @@
               "Timide": 3,
               "Calme": 2,
               "Loyal": 2
+            },
+            "univers": {
+              "Kage": 2
             }
           }
         },
@@ -14144,6 +14152,9 @@
             "caractere": {
               "Courageux": 2,
               "Provocateur": 3
+            },
+            "univers": {
+              "Kage": 2
             }
           }
         },
