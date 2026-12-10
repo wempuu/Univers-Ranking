@@ -1155,3 +1155,10 @@ que les Alters, au plus One for All) ni de race.
 - **Arbre Aogiri** : membre de l'organisation de goules Arbre Aogiri. ⭐⭐⭐ pour ses chefs et membres emblématiques ; ⭐⭐ pour les autres ; ⭐ pour un allié ou un passage bref.
 - **CCG** : enquêteur ou membre de la Commission de contre-mesures anti-goules. ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un membre moins associé ; ⭐ pour un passage bref.
 - **Quinx** : membre de l'escouade Quinx (humains dotés d'un kagune). ⭐⭐⭐ pour ses membres ; ⭐⭐ pour leur mentor.
+
+**Demon Slayer**
+- **Pourfendeur** : membre du Corps des pourfendeurs de démons. ⭐⭐⭐ si c'est son identité (Tanjiro, les Piliers) ; ⭐⭐ pour un membre moins associé au Corps ; ⭐ pour un ancien membre ou un allié proche (ex. Nezuko).
+- **Pilier** : un des Piliers, les pourfendeurs les plus forts du Corps. ⭐⭐⭐ pour tous ceux qui ont le tag.
+- **Lune supérieure** : démon des six Lunes supérieures de Muzan. ⭐⭐⭐ pour tous ceux qui ont le tag.
+- **Lune inférieure** : démon des six Lunes inférieures de Muzan. ⭐⭐⭐ pour tous ceux qui ont le tag.
+- **Marque du pourfendeur** : perso qui a éveillé la marque du pourfendeur. ⭐⭐⭐ si la marque est centrale pour lui (ex. Yoriichi, Tanjiro) ; ⭐⭐ sinon.

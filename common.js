@@ -22,6 +22,7 @@ const MANGA_STYLE = {
   "jujutsu-kaisen": { kana: "ジュジュツカイセン", color: "#4a6dff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg" },
   "my-hero-academia": { kana: "ボクノヒーローアカデミア", color: "#00c46a", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg" },
   "tokyo-ghoul": { kana: "トーキョーグール", color: "#e8ecff", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx102351-yD3Ty9YZFMsf.jpg" },
+  "demon-slayer": { kana: "キメツノヤイバ", color: "#ff5fa2", cover: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101922-WBsBl0ClmgYL.jpg" },
 };
 
 // Fichier complet : { tags: { <tag-slug>: { label } }, mangas: { <manga-slug>: { title, characters } } }

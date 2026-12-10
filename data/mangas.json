@@ -361,7 +361,12 @@
         "Anteiku",
         "Arbre Aogiri",
         "CCG",
-        "Quinx"
+        "Quinx",
+        "Pourfendeur",
+        "Pilier",
+        "Lune supérieure",
+        "Lune inférieure",
+        "Marque du pourfendeur"
       ]
     }
   },
@@ -30859,6 +30864,1851 @@
             },
             "univers": {
               "Goule": 2
+            }
+          }
+        }
+      ]
+    },
+    "demon-slayer": {
+      "title": "Demon Slayer",
+      "groups": [
+        {
+          "id": "pourfendeurs",
+          "label": "Pourfendeurs"
+        },
+        {
+          "id": "piliers",
+          "label": "Piliers"
+        },
+        {
+          "id": "demons",
+          "label": "Démons"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Tanjiro Kamado",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cicatrice",
+              "Borgne",
+              "Bijoux / Piercings",
+              "Démon",
+              "Uniforme militaire",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Protagoniste",
+              "Élève",
+              "Orphelin",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Prémonition",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Naïf",
+              "Altruiste",
+              "Déterminé",
+              "Protecteur",
+              "Travailleur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 3,
+              "Bijoux / Piercings": 2,
+              "Démon": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Élève": 2,
+              "Orphelin": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Prémonition": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Naïf": 2,
+              "Altruiste": 3,
+              "Déterminé": 3,
+              "Protecteur": 3,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Marque du pourfendeur": 3
+            }
+          }
+        },
+        {
+          "name": "Nezuko Kamado",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roux",
+              "Cheveux colorés",
+              "Cornes",
+              "Non-humain",
+              "Démon",
+              "Masque",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Orphelin",
+              "Frère / Soeur",
+              "Tritagoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Contrôle du feu",
+              "Modification corporelle",
+              "Combat aux jambes",
+              "Super-force",
+              "Manipulation du sang"
+            ],
+            "caractere": [
+              "Calme",
+              "Courageux",
+              "Altruiste",
+              "Loyal",
+              "Protecteur"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Cheveux colorés": 2,
+              "Cornes": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Masque": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Orphelin": 2,
+              "Frère / Soeur": 3,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Régénération": 3,
+              "Contrôle du feu": 2,
+              "Modification corporelle": 2,
+              "Combat aux jambes": 2,
+              "Manipulation du sang": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Protecteur": 3
+            }
+          }
+        },
+        {
+          "name": "Inosuke Hashibira",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux bleus",
+              "Cheveux colorés",
+              "Masque"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Orphelin",
+              "Deutéragoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Katana",
+              "Modification corporelle",
+              "Pouvoir animal",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Naïf",
+              "Impulsif",
+              "Vengeur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2,
+              "Masque": 3
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 2,
+              "Orphelin": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 2,
+              "Modification corporelle": 2,
+              "Pouvoir animal": 2,
+              "Lames multiples": 3
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Naïf": 2,
+              "Impulsif": 3,
+              "Vengeur": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3
+            }
+          }
+        },
+        {
+          "name": "Zenitsu Agatsuma",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Cheveux roux",
+              "Cheveux colorés",
+              "Uniforme militaire",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Orphelin",
+              "Deutéragoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Peureux",
+              "Loyal",
+              "Pessimiste",
+              "Vengeur",
+              "Romantique",
+              "Pervers"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Élève": 2,
+              "Orphelin": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Super-vitesse": 3
+            },
+            "caractere": {
+              "Peureux": 3,
+              "Pessimiste": 2,
+              "Vengeur": 2,
+              "Romantique": 2,
+              "Pervers": 3
+            },
+            "univers": {
+              "Pourfendeur": 3
+            }
+          }
+        },
+        {
+          "name": "Kanao Tsuyuri",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Borgne",
+              "Bijoux / Piercings",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Médecin",
+              "Orphelin",
+              "Esclave / Opprimé",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-vitesse",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Calme",
+              "Timide",
+              "Déterminé",
+              "Froid"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Yeux spéciaux": 2
+            },
+            "role": {
+              "Esclave / Opprimé": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Timide": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Genya Shinazugawa",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cicatrice",
+              "Démon",
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Armes à feu",
+              "Régénération",
+              "Absorption d'énergie",
+              "Dévoration"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Déterminé",
+              "Solitaire",
+              "Protecteur"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cicatrice": 2,
+              "Démon": 2,
+              "Yeux spéciaux": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Orphelin": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Armes à feu": 3,
+              "Régénération": 2,
+              "Absorption d'énergie": 2,
+              "Dévoration": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Solitaire": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Sabito",
+          "group": "pourfendeurs",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137809-6Tkle99lCBl8.png",
+          "tags": {
+            "physique": [
+              "Cheveux roses",
+              "Cicatrice",
+              "Masque",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Élève",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Altruiste",
+              "Mystérieux",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Cicatrice": 2,
+              "Masque": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Maître / Mentor": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Courageux": 2,
+              "Altruiste": 2
+            }
+          }
+        },
+        {
+          "name": "Giyu Tomioka",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
+          "tags": {
+            "physique": [
+              "Uniforme militaire",
+              "Prothèse / Membre manquant",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Solitaire",
+              "Froid"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Prothèse / Membre manquant": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Solitaire": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Kyojuro Rengoku",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Cheveux blonds",
+              "Cheveux rouges",
+              "Cheveux colorés",
+              "Cape",
+              "Uniforme militaire",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Héritier / Héritière",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Déterminé",
+              "Gourmand",
+              "Charismatique",
+              "Protecteur",
+              "Optimiste",
+              "Excentrique"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Maître / Mentor": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Courageux": 3,
+              "Déterminé": 2,
+              "Gourmand": 2,
+              "Charismatique": 3,
+              "Protecteur": 3,
+              "Optimiste": 2,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3
+            }
+          }
+        },
+        {
+          "name": "Shinobu Kocho",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Cheveux violets",
+              "Cheveux colorés",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Médecin",
+              "Scientifique",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Poison",
+              "Arme perçante",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Intelligent",
+              "Sadique",
+              "Déterminé",
+              "Vengeur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Médecin": 3,
+              "Scientifique": 2,
+              "Orphelin": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 2,
+              "Poison": 3,
+              "Arme perçante": 2,
+              "Super-vitesse": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Colérique": 2,
+              "Intelligent": 2,
+              "Déterminé": 2,
+              "Vengeur": 3,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3
+            }
+          }
+        },
+        {
+          "name": "Tengen Uzui",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Borgne",
+              "Bijoux / Piercings",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant",
+              "Maquillage"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Frère / Soeur",
+              "Garde du corps",
+              "Ninja",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Explosions",
+              "Super-vitesse",
+              "Battle IQ",
+              "Projectiles",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Charismatique",
+              "Protecteur",
+              "Excentrique",
+              "Fêtard"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Borgne": 3,
+              "Bijoux / Piercings": 3,
+              "Prothèse / Membre manquant": 2,
+              "Maquillage": 2
+            },
+            "role": {
+              "Garde du corps": 2,
+              "Ninja": 3,
+              "Couple": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Explosions": 2,
+              "Super-vitesse": 2,
+              "Battle IQ": 2,
+              "Lames multiples": 3
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Charismatique": 2,
+              "Protecteur": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3
+            }
+          }
+        },
+        {
+          "name": "Mitsuri Kanroji",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux verts",
+              "Cheveux roses",
+              "Cheveux colorés",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Élève",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Timide",
+              "Naïf",
+              "Altruiste",
+              "Gourmand",
+              "Romantique"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux colorés": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Timide": 2,
+              "Altruiste": 2,
+              "Gourmand": 3,
+              "Romantique": 3
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Muichiro Tokito",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png",
+          "tags": {
+            "physique": [
+              "Enfant",
+              "Cheveux longs",
+              "Cheveux verts",
+              "Cheveux colorés",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Froid",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Enfant": 2,
+              "Cheveux longs": 2,
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Orphelin": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Super-vitesse": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Froid": 2,
+              "Nonchalant": 3
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Obanai Iguro",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Cicatrice",
+              "Masque",
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Aveugle"
+            ],
+            "role": [
+              "Allié",
+              "Prisonnier",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Contrôle des animaux",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Loyal",
+              "Protecteur",
+              "Froid",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 3,
+              "Aveugle": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 2,
+              "Contrôle des animaux": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Loyal": 2,
+              "Froid": 2,
+              "Romantique": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Sanemi Shinazugawa",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137774-O1iYrnGLB71l.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Cicatrice",
+              "Uniforme militaire",
+              "Cernes"
+            ],
+            "role": [
+              "Allié",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Super-vitesse",
+              "Durabilité",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Colérique",
+              "Impulsif",
+              "Protecteur",
+              "Froid",
+              "Provocateur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux gris / blancs": 2,
+              "Cicatrice": 3
+            },
+            "role": {
+              "Orphelin": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Lames multiples": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Impulsif": 2,
+              "Protecteur": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Gyomei Himejima",
+          "group": "piliers",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137778-H4Uzb9cSCvZ6.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cicatrice",
+              "Bijoux / Piercings",
+              "Uniforme militaire",
+              "Aveugle"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Prisonnier",
+              "Religieux"
+            ],
+            "style-de-combat": [
+              "Arme contondante",
+              "Fils / Chaînes",
+              "Super-force",
+              "Durabilité",
+              "Hache"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Altruiste",
+              "Protecteur",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Muscle": 2,
+              "Aveugle": 3
+            },
+            "role": {
+              "Religieux": 3
+            },
+            "style-de-combat": {
+              "Arme contondante": 3,
+              "Fils / Chaînes": 2,
+              "Super-force": 2,
+              "Hache": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Altruiste": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Pilier": 3,
+              "Marque du pourfendeur": 2
+            }
+          }
+        },
+        {
+          "name": "Akaza",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux roses",
+              "Tatouage",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Antagoniste",
+              "Élève",
+              "Criminel",
+              "Prisonnier",
+              "Orphelin",
+              "Organisation",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Arts martiaux",
+              "Régénération",
+              "Pouvoir démoniaque",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité",
+              "Onde de choc"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Déterminé",
+              "Romantique",
+              "Travailleur"
+            ],
+            "univers": [
+              "Lune supérieure"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux roses": 2,
+              "Tatouage": 2,
+              "Non-humain": 2,
+              "Démon": 3
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Criminel": 2,
+              "Orphelin": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Arts martiaux": 3,
+              "Régénération": 3,
+              "Pouvoir démoniaque": 2,
+              "Onde de choc": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Déterminé": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Lune supérieure": 3
+            }
+          }
+        },
+        {
+          "name": "Muzan Kibutsuji",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux gris / blancs",
+              "Non-humain",
+              "Démon",
+              "Couvre-chef",
+              "Yeux spéciaux",
+              "Costume",
+              "Maladie"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Roi / Reine",
+              "Fugitif",
+              "Organisation",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Régénération",
+              "Absorption d'énergie",
+              "Modification corporelle",
+              "Pouvoir démoniaque",
+              "Métamorphose",
+              "Super-vitesse",
+              "Contrôle corporel",
+              "Manipulation du sang"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Peureux",
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Égoïste",
+              "Perfectionniste",
+              "Froid"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Non-humain": 2,
+              "Démon": 3,
+              "Costume": 2,
+              "Maladie": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Roi / Reine": 3,
+              "Fugitif": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 2,
+              "Régénération": 3,
+              "Absorption d'énergie": 2,
+              "Modification corporelle": 3,
+              "Pouvoir démoniaque": 3,
+              "Métamorphose": 3,
+              "Contrôle corporel": 2,
+              "Manipulation du sang": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Peureux": 2,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Sadique": 2,
+              "Égoïste": 3,
+              "Perfectionniste": 2,
+              "Froid": 2
+            }
+          }
+        },
+        {
+          "name": "Doma",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144591-v2yrXtHorZFS.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Non-humain",
+              "Démon",
+              "Couvre-chef",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Religieux",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Régénération",
+              "Contrôle de la glace",
+              "Absorption d'énergie",
+              "Clones",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Charismatique",
+              "Froid",
+              "Provocateur",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Lune supérieure"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Religieux": 3,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Régénération": 2,
+              "Contrôle de la glace": 3,
+              "Absorption d'énergie": 2,
+              "Clones": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Calme": 2,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Sadique": 2,
+              "Charismatique": 2,
+              "Froid": 3,
+              "Provocateur": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Lune supérieure": 3
+            }
+          }
+        },
+        {
+          "name": "Kokushibo",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141918-Bfgq88XJFOPz.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Cheveux rouges",
+              "Cheveux colorés",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Rival",
+              "Bras droit",
+              "Traître",
+              "Samouraï",
+              "Parent",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Régénération",
+              "Battle IQ",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Égoïste",
+              "Loyal",
+              "Déterminé",
+              "Froid"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Lune supérieure",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux colorés": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Yeux spéciaux": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Rival": 2,
+              "Bras droit": 3,
+              "Traître": 2,
+              "Samouraï": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Régénération": 2,
+              "Battle IQ": 2,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Égoïste": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Lune supérieure": 3,
+              "Marque du pourfendeur": 3
+            }
+          }
+        },
+        {
+          "name": "Daki",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139734-ZEy1ccFcwjaK.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux gris / blancs",
+              "Cheveux verts",
+              "Cheveux colorés",
+              "Bijoux / Piercings",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux",
+              "Tenue traditionnelle",
+              "Maquillage"
+            ],
+            "role": [
+              "Antagoniste",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Fils / Chaînes",
+              "Scellement",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Égoïste",
+              "Impulsif"
+            ],
+            "univers": [
+              "Lune supérieure"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux colorés": 2,
+              "Bijoux / Piercings": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Tenue traditionnelle": 2,
+              "Maquillage": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Fils / Chaînes": 2,
+              "Scellement": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Sadique": 2,
+              "Égoïste": 2,
+              "Impulsif": 2
+            },
+            "univers": {
+              "Lune supérieure": 3
+            }
+          }
+        },
+        {
+          "name": "Gyutaro",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139735-o4G63Po27zND.png",
+          "tags": {
+            "physique": [
+              "Cheveux verts",
+              "Cheveux colorés",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux",
+              "Peau colorée"
+            ],
+            "role": [
+              "Antagoniste",
+              "Frère / Soeur",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Régénération",
+              "Poison",
+              "Battle IQ",
+              "Manipulation du sang"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Protecteur",
+              "Provocateur"
+            ],
+            "univers": [
+              "Lune supérieure"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Peau colorée": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Frère / Soeur": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Régénération": 2,
+              "Poison": 2,
+              "Battle IQ": 2,
+              "Manipulation du sang": 3
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Sadique": 2,
+              "Protecteur": 3,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Lune supérieure": 3
+            }
+          }
+        },
+        {
+          "name": "Rui",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139739-BP0eUt2P9pRv.png",
+          "tags": {
+            "physique": [
+              "Enfant",
+              "Cheveux gris / blancs",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Régénération",
+              "Fils / Chaînes",
+              "Manipulation du sang"
+            ],
+            "caractere": [
+              "Calme",
+              "Colérique",
+              "Arrogant",
+              "Sadique",
+              "Froid"
+            ],
+            "univers": [
+              "Lune inférieure"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Enfant": 3,
+              "Cheveux gris / blancs": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Organisation": 3
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Fils / Chaînes": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Colérique": 2,
+              "Sadique": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Lune inférieure": 3
+            }
+          }
+        },
+        {
+          "name": "Tamayo",
+          "group": "demons",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138847-rOwIPLKaR5Ux.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Bijoux / Piercings",
+              "Non-humain",
+              "Démon",
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Médecin",
+              "Scientifique",
+              "Traître",
+              "Fugitif",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Manipulation mentale",
+              "Illusion",
+              "Poison",
+              "Soin"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Déterminé",
+              "Vengeur"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Non-humain": 2,
+              "Démon": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Médecin": 3,
+              "Scientifique": 3,
+              "Traître": 2,
+              "Fugitif": 2
+            },
+            "style-de-combat": {
+              "Manipulation mentale": 2,
+              "Illusion": 2,
+              "Poison": 2,
+              "Soin": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 3,
+              "Altruiste": 2,
+              "Déterminé": 2,
+              "Vengeur": 3
+            }
+          }
+        },
+        {
+          "name": "Yoriichi Tsugikuni",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b149220-OuBk7B3O6WD6.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Cheveux rouges",
+              "Cheveux colorés",
+              "Bijoux / Piercings",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Maître / Mentor",
+              "Samouraï",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Katana",
+              "Battle IQ",
+              "Pouvoir oculaire"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Altruiste",
+              "Protecteur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Marque du pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Cheveux colorés": 2,
+              "Bijoux / Piercings": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Maître / Mentor": 2,
+              "Samouraï": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3,
+              "Battle IQ": 2,
+              "Pouvoir oculaire": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Altruiste": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Pourfendeur": 3,
+              "Marque du pourfendeur": 3
+            }
+          }
+        },
+        {
+          "name": "Hotaru Haganezuka",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138990-E5kiUoLigpyX.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Cicatrice",
+              "Borgne",
+              "Couvre-chef",
+              "Masque",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Colérique",
+              "Gourmand",
+              "Impulsif",
+              "Solitaire",
+              "Perfectionniste",
+              "Excentrique",
+              "Travailleur"
+            ],
+            "univers": [
+              "Pourfendeur"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2,
+              "Masque": 3,
+              "Tenue traditionnelle": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Gourmand": 2,
+              "Impulsif": 2,
+              "Perfectionniste": 3,
+              "Excentrique": 2,
+              "Travailleur": 2
+            }
+          }
+        },
+        {
+          "name": "Sakonji Urokodaki",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137773-N4O52f73dJKZ.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Cheveux gris / blancs",
+              "Couvre-chef",
+              "Masque",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Maître / Mentor",
+              "Ermite / Sage"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Katana",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Altruiste",
+              "Protecteur"
+            ],
+            "univers": [
+              "Pourfendeur",
+              "Pilier"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Vieillesse": 2,
+              "Masque": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Maître / Mentor": 3,
+              "Ermite / Sage": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Katana": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Altruiste": 2,
+              "Protecteur": 3
+            },
+            "univers": {
+              "Pilier": 3
             }
           }
         }
