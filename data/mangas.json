@@ -15493,8 +15493,8 @@
               "Loyal": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Vice-capitaine": 2
+              "Vice-capitaine": 2,
+              "Shinigami": 2
             }
           }
         },
@@ -15979,8 +15979,8 @@
               "Froid": 3
             },
             "univers": {
-              "Shinigami": 3,
-              "Capitaine": 3
+              "Capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16097,8 +16097,8 @@
               "Froid": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Capitaine": 3
+              "Capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16160,8 +16160,8 @@
               "Charismatique": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Capitaine": 3
+              "Capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16218,8 +16218,8 @@
               "Nonchalant": 3
             },
             "univers": {
-              "Shinigami": 3,
-              "Capitaine": 3
+              "Capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16275,8 +16275,8 @@
               "Altruiste": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Capitaine": 3
+              "Capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16567,8 +16567,8 @@
               "Impulsif": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Vice-capitaine": 3
+              "Vice-capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16619,8 +16619,8 @@
               "Fêtard": 3
             },
             "univers": {
-              "Shinigami": 3,
-              "Vice-capitaine": 3
+              "Vice-capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16943,8 +16943,8 @@
               "Loyal": 2
             },
             "univers": {
-              "Shinigami": 3,
-              "Vice-capitaine": 3
+              "Vice-capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -16992,8 +16992,8 @@
               "Fanatique": 3
             },
             "univers": {
-              "Shinigami": 3,
-              "Vice-capitaine": 3
+              "Vice-capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
@@ -17045,7 +17045,8 @@
               "Loyal": 3
             },
             "univers": {
-              "Vice-capitaine": 3
+              "Vice-capitaine": 3,
+              "Shinigami": 2
             }
           }
         },
