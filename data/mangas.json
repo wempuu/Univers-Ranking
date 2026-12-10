@@ -30897,8 +30897,9 @@
           "tags": {
             "physique": [
               "Muscle",
+              "Cheveux rouges",
+              "Cheveux colorés",
               "Cicatrice",
-              "Borgne",
               "Bijoux / Piercings",
               "Démon",
               "Uniforme militaire",
@@ -30934,6 +30935,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Cheveux colorés": 2,
               "Cicatrice": 3,
               "Bijoux / Piercings": 2,
               "Démon": 2,
@@ -30989,6 +30991,7 @@
               "Couple"
             ],
             "style-de-combat": [
+              "Combat à mains nues",
               "Transformation",
               "Régénération",
               "Contrôle du feu",
@@ -31025,6 +31028,8 @@
               "Tritagoniste": 3
             },
             "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Transformation": 2,
               "Régénération": 3,
               "Contrôle du feu": 2,
               "Modification corporelle": 2,
@@ -31081,7 +31086,7 @@
           "tagRarity": {
             "physique": {
               "Cheveux colorés": 2,
-              "Masque": 3
+              "Masque": 2
             },
             "role": {
               "Allié": 2,
@@ -31181,7 +31186,6 @@
           "tags": {
             "physique": [
               "Femme",
-              "Borgne",
               "Bijoux / Piercings",
               "Uniforme militaire",
               "Yeux spéciaux"
@@ -31217,6 +31221,7 @@
               "Yeux spéciaux": 2
             },
             "role": {
+              "Médecin": 2,
               "Esclave / Opprimé": 2,
               "Frère / Soeur": 2
             },
@@ -31226,8 +31231,8 @@
               "Pouvoir oculaire": 2
             },
             "caractere": {
-              "Calme": 2,
-              "Timide": 3,
+              "Calme": 3,
+              "Timide": 2,
               "Froid": 2
             },
             "univers": {
@@ -31286,7 +31291,7 @@
             },
             "style-de-combat": {
               "Épée": 2,
-              "Katana": 3,
+              "Katana": 2,
               "Armes à feu": 3,
               "Régénération": 2,
               "Absorption d'énergie": 2,
@@ -31426,7 +31431,8 @@
               "Cheveux colorés",
               "Cape",
               "Uniforme militaire",
-              "Yeux spéciaux"
+              "Yeux spéciaux",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -31457,7 +31463,8 @@
           "tagRarity": {
             "physique": {
               "Cheveux colorés": 2,
-              "Cape": 2
+              "Cape": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Maître / Mentor": 2
@@ -31493,7 +31500,8 @@
               "Petit",
               "Cheveux violets",
               "Cheveux colorés",
-              "Uniforme militaire"
+              "Uniforme militaire",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -31527,7 +31535,8 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux colorés": 2
+              "Cheveux colorés": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Maître / Mentor": 2,
@@ -31582,6 +31591,7 @@
               "Couple"
             ],
             "style-de-combat": [
+              "Épée",
               "Arme Tranchante",
               "Explosions",
               "Super-vitesse",
@@ -31615,6 +31625,7 @@
               "Couple": 2
             },
             "style-de-combat": {
+              "Épée": 2,
               "Arme Tranchante": 2,
               "Explosions": 2,
               "Super-vitesse": 2,
@@ -31643,7 +31654,8 @@
               "Cheveux verts",
               "Cheveux roses",
               "Cheveux colorés",
-              "Uniforme militaire"
+              "Uniforme militaire",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -31675,7 +31687,8 @@
           "tagRarity": {
             "physique": {
               "Femme": 2,
-              "Cheveux colorés": 2
+              "Cheveux colorés": 2,
+              "Tenue traditionnelle": 2
             },
             "style-de-combat": {
               "Épée": 2,
@@ -31706,7 +31719,8 @@
               "Cheveux longs",
               "Cheveux verts",
               "Cheveux colorés",
-              "Uniforme militaire"
+              "Uniforme militaire",
+              "Tenue traditionnelle"
             ],
             "role": [
               "Allié",
@@ -31734,7 +31748,8 @@
             "physique": {
               "Enfant": 2,
               "Cheveux longs": 2,
-              "Cheveux colorés": 2
+              "Cheveux colorés": 2,
+              "Tenue traditionnelle": 2
             },
             "role": {
               "Orphelin": 2,
@@ -31768,6 +31783,7 @@
               "Masque",
               "Uniforme militaire",
               "Yeux spéciaux",
+              "Tenue traditionnelle",
               "Aveugle"
             ],
             "role": [
@@ -31798,7 +31814,9 @@
           },
           "tagRarity": {
             "physique": {
+              "Cicatrice": 2,
               "Masque": 3,
+              "Tenue traditionnelle": 2,
               "Aveugle": 2
             },
             "style-de-combat": {
@@ -31930,6 +31948,7 @@
               "Aveugle": 3
             },
             "role": {
+              "Leader": 2,
               "Religieux": 3
             },
             "style-de-combat": {
@@ -32010,7 +32029,7 @@
             "style-de-combat": {
               "Combat à mains nues": 2,
               "Arts martiaux": 3,
-              "Régénération": 3,
+              "Régénération": 2,
               "Pouvoir démoniaque": 2,
               "Onde de choc": 3
             },
@@ -32115,6 +32134,7 @@
             "physique": [
               "Muscle",
               "Cheveux blonds",
+              "Cheveux colorés",
               "Non-humain",
               "Démon",
               "Couvre-chef",
@@ -32152,7 +32172,7 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux blonds": 2,
+              "Cheveux colorés": 2,
               "Non-humain": 2,
               "Démon": 3,
               "Tenue traditionnelle": 2
@@ -32244,7 +32264,7 @@
             },
             "role": {
               "Antagoniste": 2,
-              "Rival": 2,
+              "Rival": 3,
               "Bras droit": 3,
               "Traître": 2,
               "Samouraï": 2,
@@ -32253,8 +32273,8 @@
             },
             "style-de-combat": {
               "Épée": 2,
-              "Katana": 3,
-              "Régénération": 2,
+              "Katana": 2,
+              "Régénération": 3,
               "Battle IQ": 2,
               "Pouvoir oculaire": 2
             },
@@ -32494,7 +32514,6 @@
             "style-de-combat": [
               "Manipulation mentale",
               "Illusion",
-              "Poison",
               "Soin"
             ],
             "caractere": [
@@ -32524,7 +32543,6 @@
             "style-de-combat": {
               "Manipulation mentale": 2,
               "Illusion": 2,
-              "Poison": 2,
               "Soin": 2
             },
             "caractere": {
@@ -32576,7 +32594,7 @@
             "physique": {
               "Cheveux longs": 2,
               "Cheveux colorés": 2,
-              "Bijoux / Piercings": 3,
+              "Bijoux / Piercings": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
@@ -32621,7 +32639,8 @@
             ],
             "style-de-combat": [
               "Arme Tranchante",
-              "Durabilité"
+              "Durabilité",
+              "Non combattant"
             ],
             "caractere": [
               "Colérique",
@@ -32643,7 +32662,8 @@
               "Tenue traditionnelle": 2
             },
             "style-de-combat": {
-              "Arme Tranchante": 2
+              "Arme Tranchante": 2,
+              "Non combattant": 2
             },
             "caractere": {
               "Colérique": 3,
