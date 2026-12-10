@@ -1162,3 +1162,11 @@ que les Alters, au plus One for All) ni de race.
 - **Lune supérieure** : démon des six Lunes supérieures de Muzan. ⭐⭐⭐ pour tous ceux qui ont le tag.
 - **Lune inférieure** : démon des six Lunes inférieures de Muzan. ⭐⭐⭐ pour tous ceux qui ont le tag.
 - **Marque du pourfendeur** : perso qui a éveillé la marque du pourfendeur. ⭐⭐⭐ si la marque est centrale pour lui (ex. Yoriichi, Tanjiro) ; ⭐⭐ sinon.
+
+**Attack on Titan**
+- **Bataillon d'exploration** : membre du Bataillon d'exploration. ⭐⭐⭐ si c'est son identité (ex. Livaï, Erwin) ; ⭐⭐ pour un membre moins associé au Bataillon ; ⭐ pour un passage bref ou un ancien membre.
+- **Garnison** : membre de la Garnison (troupes qui gardent les murs). ⭐⭐⭐ si c'est son identité (ex. Pixis) ; ⭐⭐ pour un membre moins associé ; ⭐ pour un passage bref.
+- **Brigade spéciale** : membre de la Brigade spéciale (police militaire) ou de ses escouades. ⭐⭐⭐ si c'est son identité ; ⭐⭐ pour un membre moins associé ; ⭐ pour un passage bref.
+- **Guerriers de Mahr** : membre ou candidat de l'unité des Guerriers de Mahr. ⭐⭐⭐ si c'est son identité (ex. Reiner, Gabi) ; ⭐⭐ pour un membre moins associé.
+- **Yeageristes** : membre ou partisan des Yeageristes. ⭐⭐⭐ pour leurs meneurs (ex. Floch, Yelena) ; ⭐⭐ pour les autres membres ; ⭐ pour un partisan bref.
+- **Titan** : détenteur d'un des Neuf Titans (ou perso qui se transforme en Titan conscient). ⭐⭐⭐ si le Titan est central pour le perso (ex. Eren, Reiner) ; ⭐⭐ s'il l'a détenu moins longtemps ou si ce n'est pas son trait principal ; ⭐ pour un Titan pur ou une transformation brève.

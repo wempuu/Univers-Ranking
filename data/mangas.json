@@ -366,7 +366,13 @@
         "Pilier",
         "Lune supérieure",
         "Lune inférieure",
-        "Marque du pourfendeur"
+        "Marque du pourfendeur",
+        "Bataillon d'exploration",
+        "Garnison",
+        "Brigade spéciale",
+        "Guerriers de Mahr",
+        "Yeageristes",
+        "Titan"
       ]
     }
   },
@@ -32729,6 +32735,1764 @@
             },
             "univers": {
               "Pilier": 3
+            }
+          }
+        }
+      ]
+    },
+    "attack-on-titan": {
+      "title": "Attack on Titan",
+      "groups": [
+        {
+          "id": "bataillon",
+          "label": "Bataillon d'exploration"
+        },
+        {
+          "id": "mahr",
+          "label": "Guerriers de Mahr"
+        },
+        {
+          "id": "autres",
+          "label": "Autres"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Livaï",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+          "tags": {
+            "physique": [
+              "Petit",
+              "Muscle",
+              "Cicatrice",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant",
+              "Cernes"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Élève",
+              "Soldat",
+              "Criminel",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Super-force",
+              "Super-vitesse",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Déterminé",
+              "Protecteur",
+              "Perfectionniste",
+              "Vengeur",
+              "Froid",
+              "Provocateur"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Petit": 2,
+              "Cicatrice": 2,
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Criminel": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Super-force": 2,
+              "Super-vitesse": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Protecteur": 2,
+              "Perfectionniste": 3,
+              "Vengeur": 2,
+              "Froid": 3,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 3
+            }
+          }
+        },
+        {
+          "name": "Eren Jaeger",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Barbe",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Protagoniste",
+              "Antagoniste",
+              "Soldat",
+              "Prisonnier",
+              "Traître",
+              "Orphelin",
+              "Fugitif",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Épée",
+              "Manipulation mentale",
+              "Invocation",
+              "Transformation",
+              "Régénération",
+              "Barrière / Bouclier",
+              "Prémonition",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Déterminé",
+              "Impulsif",
+              "Protecteur",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Yeageristes",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Antagoniste": 3,
+              "Soldat": 2,
+              "Prisonnier": 2,
+              "Traître": 3,
+              "Orphelin": 2,
+              "Fugitif": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 2,
+              "Épée": 2,
+              "Manipulation mentale": 2,
+              "Invocation": 2,
+              "Transformation": 3,
+              "Régénération": 3,
+              "Barrière / Bouclier": 2,
+              "Prémonition": 3,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Colérique": 3,
+              "Courageux": 2,
+              "Déterminé": 3,
+              "Impulsif": 2,
+              "Protecteur": 2,
+              "Vengeur": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 2,
+              "Yeageristes": 2,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Mikasa Ackerman",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Muscle",
+              "Cicatrice",
+              "Tatouage",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Héritier / Héritière",
+              "Orphelin",
+              "Tritagoniste",
+              "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Explosions",
+              "Super-force",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Protecteur",
+              "Pessimiste",
+              "Froid",
+              "Romantique"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Tatouage": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Soldat": 2,
+              "Orphelin": 2,
+              "Tritagoniste": 3,
+              "Garde du corps": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Explosions": 2,
+              "Super-force": 2,
+              "Super-vitesse": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Loyal": 3,
+              "Protecteur": 3,
+              "Froid": 2,
+              "Romantique": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 2
+            }
+          }
+        },
+        {
+          "name": "Armin Arlert",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Orphelin",
+              "Deutéragoniste"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Explosions",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Timide",
+              "Peureux",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Curieux",
+              "Stratège"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 3,
+              "Orphelin": 2,
+              "Deutéragoniste": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 2,
+              "Explosions": 3,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Timide": 2,
+              "Intelligent": 3,
+              "Altruiste": 2,
+              "Loyal": 2,
+              "Curieux": 2,
+              "Stratège": 3
+            },
+            "univers": {
+              "Bataillon d'exploration": 3,
+              "Titan": 2
+            }
+          }
+        },
+        {
+          "name": "Hansi Zoë",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png",
+          "tags": {
+            "physique": [
+              "Lunettes",
+              "Borgne",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Scientifique"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Explosions",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Courageux",
+              "Intelligent",
+              "Manipulateur",
+              "Sadique",
+              "Curieux",
+              "Impulsif",
+              "Excentrique"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Lunettes": 3,
+              "Borgne": 2,
+              "Uniforme militaire": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 3,
+              "Scientifique": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Explosions": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Manipulateur": 2,
+              "Curieux": 3,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Bataillon d'exploration": 3
+            }
+          }
+        },
+        {
+          "name": "Erwin Smith",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Uniforme militaire",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux",
+              "Manipulateur",
+              "Égoïste",
+              "Déterminé",
+              "Curieux",
+              "Stratège",
+              "Charismatique"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Uniforme militaire": 2,
+              "Prothèse / Membre manquant": 3
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Courageux": 2,
+              "Manipulateur": 2,
+              "Déterminé": 2,
+              "Curieux": 2,
+              "Stratège": 3,
+              "Charismatique": 3
+            },
+            "univers": {
+              "Bataillon d'exploration": 3
+            }
+          }
+        },
+        {
+          "name": "Sasha Braus",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Sniper"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Armes à distance"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Timide",
+              "Courageux",
+              "Naïf",
+              "Égoïste",
+              "Gourmand",
+              "Excentrique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Soldat": 2,
+              "Sniper": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Armes à distance": 3
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Naïf": 2,
+              "Gourmand": 3,
+              "Excentrique": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 2
+            }
+          }
+        },
+        {
+          "name": "Jean Kirschtein",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Cheveux colorés",
+              "Barbe",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Leader",
+              "Soldat"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Armes à feu",
+              "Explosions",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Colérique",
+              "Peureux",
+              "Égoïste",
+              "Altruiste",
+              "Pessimiste",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux colorés": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Rival": 3,
+              "Soldat": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Armes à feu": 2,
+              "Explosions": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Égoïste": 2,
+              "Pessimiste": 2,
+              "Romantique": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 2
+            }
+          }
+        },
+        {
+          "name": "Historia Reiss",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Petit",
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Roi / Reine",
+              "Héritier / Héritière",
+              "Orphelin",
+              "Parent",
+              "Frère / Soeur",
+              "Noble",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Menteur",
+              "Altruiste",
+              "Déterminé",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Petit": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Roi / Reine": 2,
+              "Héritier / Héritière": 3,
+              "Orphelin": 2,
+              "Frère / Soeur": 2,
+              "Noble": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Timide": 2,
+              "Menteur": 2,
+              "Altruiste": 3
+            }
+          }
+        },
+        {
+          "name": "Ymir",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71479-huCD908XIdqv.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Prisonnier",
+              "Traître",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Intelligent",
+              "Égoïste",
+              "Mystérieux",
+              "Protecteur",
+              "Romantique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Traître": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 2
+            },
+            "caractere": {
+              "Égoïste": 2,
+              "Mystérieux": 2,
+              "Protecteur": 3,
+              "Romantique": 2,
+              "Provocateur": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 2,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Connie Springer",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png",
+          "tags": {
+            "physique": [
+              "Chauve",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Naïf",
+              "Loyal",
+              "Impulsif",
+              "Optimiste",
+              "Blagueur"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Chauve": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Soldat": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Armes à feu": 2
+            },
+            "caractere": {
+              "Joyeux": 2,
+              "Naïf": 2,
+              "Loyal": 2,
+              "Impulsif": 2,
+              "Optimiste": 2,
+              "Blagueur": 3
+            },
+            "univers": {
+              "Bataillon d'exploration": 2
+            }
+          }
+        },
+        {
+          "name": "Floch Forster",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127703-qNIccR0yPZKu.png",
+          "tags": {
+            "physique": [
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Soldat",
+              "Traître",
+              "Révolutionnaire"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Arrogant",
+              "Courageux",
+              "Peureux",
+              "Sadique",
+              "Déterminé",
+              "Charismatique",
+              "Provocateur",
+              "Fanatique"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Garnison",
+              "Yeageristes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Soldat": 2,
+              "Traître": 2,
+              "Révolutionnaire": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Armes à feu": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Déterminé": 2,
+              "Charismatique": 2,
+              "Provocateur": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Bataillon d'exploration": 2,
+              "Yeageristes": 3
+            }
+          }
+        },
+        {
+          "name": "Petra Ral",
+          "group": "bataillon",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n62501-CfTtAAgs64nE.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Courageux",
+              "Altruiste",
+              "Loyal",
+              "Protecteur",
+              "Romantique"
+            ],
+            "univers": [
+              "Bataillon d'exploration"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Soldat": 2,
+              "Garde du corps": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Altruiste": 2,
+              "Loyal": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Bataillon d'exploration": 3
+            }
+          }
+        },
+        {
+          "name": "Gabi Braun",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125659-O37MZQWibV7g.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Rival",
+              "Soldat",
+              "Prisonnier",
+              "Esclave / Opprimé",
+              "Ennemi devenu allié",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Armes à feu",
+              "Explosions"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Déterminé",
+              "Impulsif",
+              "Vengeur",
+              "Fanatique"
+            ],
+            "univers": [
+              "Guerriers de Mahr"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Enfant": 2
+            },
+            "role": {
+              "Soldat": 2,
+              "Esclave / Opprimé": 2,
+              "Ennemi devenu allié": 2
+            },
+            "style-de-combat": {
+              "Armes à feu": 3,
+              "Explosions": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 2,
+              "Courageux": 2,
+              "Déterminé": 2,
+              "Impulsif": 3,
+              "Vengeur": 2,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 3
+            }
+          }
+        },
+        {
+          "name": "Reiner Braun",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Barbe",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Bras droit",
+              "Soldat",
+              "Espion",
+              "Traître"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Super-force",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Menteur",
+              "Loyal",
+              "Déterminé",
+              "Protecteur",
+              "Pessimiste"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Uniforme militaire": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Soldat": 2,
+              "Espion": 3,
+              "Traître": 3
+            },
+            "style-de-combat": {
+              "Combat à mains nues": 2,
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 2,
+              "Durabilité": 3
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Menteur": 2,
+              "Loyal": 2,
+              "Déterminé": 2,
+              "Protecteur": 2,
+              "Pessimiste": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 3,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Annie Leonhart",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Muscle",
+              "Cheveux blonds",
+              "Bijoux / Piercings",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Maître / Mentor",
+              "Soldat",
+              "Espion",
+              "Prisonnier",
+              "Traître",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Arts martiaux",
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Combat aux jambes",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Paresseux",
+              "Solitaire",
+              "Froid",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Brigade spéciale",
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Soldat": 2,
+              "Espion": 3,
+              "Prisonnier": 2,
+              "Traître": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Arts martiaux": 3,
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 2,
+              "Combat aux jambes": 2,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 2,
+              "Solitaire": 2,
+              "Froid": 3,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Brigade spéciale": 2,
+              "Guerriers de Mahr": 3,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Zeke Jaeger",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux blonds",
+              "Barbe",
+              "Lunettes",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Traître",
+              "Révolutionnaire",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Super-force",
+              "Battle IQ",
+              "Contrôle corporel",
+              "Projectiles"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Manipulateur",
+              "Curieux",
+              "Stratège",
+              "Pessimiste",
+              "Froid"
+            ],
+            "univers": [
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2,
+              "Barbe": 2,
+              "Lunettes": 2,
+              "Uniforme militaire": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Traître": 3,
+              "Révolutionnaire": 2,
+              "Frère / Soeur": 3
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Régénération": 2,
+              "Super-force": 2,
+              "Battle IQ": 2,
+              "Contrôle corporel": 2,
+              "Projectiles": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 3,
+              "Manipulateur": 2,
+              "Stratège": 2,
+              "Pessimiste": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 2,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Pieck Finger",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125603-Z2rgiHUGbAmY.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire",
+              "Cernes"
+            ],
+            "role": [
+              "Antagoniste",
+              "Soldat",
+              "Espion",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Armes à feu",
+              "Transformation",
+              "Régénération",
+              "Durabilité",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Excentrique",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Soldat": 2,
+              "Espion": 2
+            },
+            "style-de-combat": {
+              "Armes à feu": 2,
+              "Transformation": 2,
+              "Régénération": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 3,
+              "Loyal": 2,
+              "Excentrique": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 3,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Falco Grice",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125660-mrmpOJLjJIkv.jpg",
+          "tags": {
+            "physique": [
+              "Enfant",
+              "Ailes",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Vol"
+            ],
+            "caractere": [
+              "Timide",
+              "Courageux",
+              "Naïf",
+              "Altruiste",
+              "Romantique"
+            ],
+            "univers": [
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Enfant": 2,
+              "Ailes": 2
+            },
+            "role": {
+              "Soldat": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Transformation": 2,
+              "Régénération": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Naïf": 2,
+              "Altruiste": 3,
+              "Romantique": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 3,
+              "Titan": 2
+            }
+          }
+        },
+        {
+          "name": "Bertolt Hoover",
+          "group": "mahr",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46488-wm6HvkdkHoZu.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Soldat",
+              "Espion",
+              "Traître"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Transformation",
+              "Régénération",
+              "Explosions"
+            ],
+            "caractere": [
+              "Calme",
+              "Timide",
+              "Peureux",
+              "Loyal",
+              "Froid",
+              "Romantique"
+            ],
+            "univers": [
+              "Bataillon d'exploration",
+              "Guerriers de Mahr",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Antagoniste": 2,
+              "Soldat": 2,
+              "Espion": 3,
+              "Traître": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Transformation": 2,
+              "Régénération": 2,
+              "Explosions": 3
+            },
+            "caractere": {
+              "Timide": 2,
+              "Peureux": 2,
+              "Loyal": 2,
+              "Froid": 2
+            },
+            "univers": {
+              "Guerriers de Mahr": 3,
+              "Titan": 3
+            }
+          }
+        },
+        {
+          "name": "Yelena",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133216-HKl61n4F7eYv.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Grand",
+              "Cheveux blonds",
+              "Barbe",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Soldat",
+              "Espion",
+              "Traître",
+              "Révolutionnaire"
+            ],
+            "style-de-combat": [
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Calme",
+              "Manipulateur",
+              "Sadique",
+              "Loyal",
+              "Mystérieux",
+              "Fanatique"
+            ],
+            "univers": [
+              "Yeageristes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Espion": 2,
+              "Traître": 2,
+              "Révolutionnaire": 3
+            },
+            "style-de-combat": {
+              "Armes à feu": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Manipulateur": 2,
+              "Loyal": 2,
+              "Mystérieux": 2,
+              "Fanatique": 3
+            },
+            "univers": {
+              "Yeageristes": 3
+            }
+          }
+        },
+        {
+          "name": "Kenny Ackerman",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/127443-aVMXGOchpsvj.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Barbe",
+              "Couvre-chef"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Maître / Mentor",
+              "Soldat",
+              "Criminel",
+              "Garde du corps"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Armes à feu",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sadique",
+              "Égoïste",
+              "Stratège",
+              "Excentrique",
+              "Froid",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Brigade spéciale"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 3
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Criminel": 2,
+              "Garde du corps": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Armes à feu": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sadique": 2,
+              "Froid": 2,
+              "Provocateur": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Brigade spéciale": 2
+            }
+          }
+        },
+        {
+          "name": "Dot Pixis",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62485-I0U5Cat3z65K.png",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Chauve",
+              "Moustache",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Parent"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Altruiste",
+              "Stratège",
+              "Charismatique",
+              "Excentrique"
+            ],
+            "univers": [
+              "Garnison",
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Vieillesse": 2,
+              "Chauve": 2,
+              "Moustache": 2,
+              "Uniforme militaire": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Soldat": 2,
+              "Chef militaire": 3
+            },
+            "style-de-combat": {
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Stratège": 3,
+              "Charismatique": 2,
+              "Excentrique": 3
+            },
+            "univers": {
+              "Garnison": 3
+            }
+          }
+        },
+        {
+          "name": "Grisha Jaeger",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg",
+          "tags": {
+            "physique": [
+              "Barbe",
+              "Lunettes",
+              "Cicatrice"
+            ],
+            "role": [
+              "Médecin",
+              "Espion",
+              "Prisonnier",
+              "Révolutionnaire",
+              "Parent",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Transformation",
+              "Régénération",
+              "Prémonition",
+              "Soin"
+            ],
+            "caractere": [
+              "Courageux",
+              "Intelligent",
+              "Déterminé",
+              "Impulsif",
+              "Mystérieux",
+              "Vengeur",
+              "Fanatique"
+            ],
+            "univers": [
+              "Titan"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Lunettes": 2
+            },
+            "role": {
+              "Médecin": 3,
+              "Espion": 2,
+              "Révolutionnaire": 2,
+              "Parent": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Régénération": 2,
+              "Prémonition": 2,
+              "Soin": 2
+            },
+            "caractere": {
+              "Déterminé": 2,
+              "Impulsif": 2,
+              "Mystérieux": 3,
+              "Vengeur": 2,
+              "Fanatique": 2
+            },
+            "univers": {
+              "Titan": 2
+            }
+          }
+        },
+        {
+          "name": "Hitch Dreyse",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b86017-m6vXFRKWMwUo.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Soldat"
+            ],
+            "style-de-combat": [
+              "Armes à feu"
+            ],
+            "caractere": [
+              "Égoïste",
+              "Altruiste",
+              "Paresseux",
+              "Provocateur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Brigade spéciale",
+              "Yeageristes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2
+            },
+            "role": {
+              "Soldat": 2
+            },
+            "style-de-combat": {
+              "Armes à feu": 2
+            },
+            "caractere": {
+              "Paresseux": 3,
+              "Provocateur": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Brigade spéciale": 3
+            }
+          }
+        },
+        {
+          "name": "Marco Bodt",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Calme",
+              "Altruiste",
+              "Loyal"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Soldat": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Altruiste": 3,
+              "Loyal": 2
+            }
+          }
+        },
+        {
+          "name": "Hannes",
+          "group": "autres",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46492-5kRaMLDCVD0B.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux blonds",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Soldat",
+              "Gardien",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Peureux",
+              "Altruiste",
+              "Paresseux",
+              "Protecteur",
+              "Fêtard",
+              "Nonchalant"
+            ],
+            "univers": [
+              "Garnison"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux blonds": 2
+            },
+            "role": {
+              "Soldat": 2,
+              "Gardien": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Peureux": 2,
+              "Altruiste": 2,
+              "Paresseux": 2,
+              "Protecteur": 3,
+              "Fêtard": 3,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Garnison": 2
             }
           }
         }
