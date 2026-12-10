@@ -424,7 +424,8 @@
               "Volonté du D.",
               "Haki des rois",
               "Supernova",
-              "Équipage du Chapeau de paille"
+              "Équipage du Chapeau de paille",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -466,7 +467,8 @@
               "Volonté du D.": 3,
               "Haki des rois": 3,
               "Supernova": 2,
-              "Équipage du Chapeau de paille": 3
+              "Équipage du Chapeau de paille": 3,
+              "Zoan": 2
             }
           }
         },
@@ -1541,7 +1543,8 @@
             "univers": [
               "Pirate",
               "Zoan mythique",
-              "Équipage de Barbe Blanche"
+              "Équipage de Barbe Blanche",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -1569,7 +1572,8 @@
             "univers": {
               "Pirate": 2,
               "Zoan mythique": 3,
-              "Équipage de Barbe Blanche": 3
+              "Équipage de Barbe Blanche": 3,
+              "Zoan": 2
             }
           }
         },
@@ -2045,7 +2049,8 @@
               "Zoan mythique",
               "Haki des rois",
               "Équipage aux Cent Bêtes",
-              "Équipage de Rocks"
+              "Équipage de Rocks",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -2081,7 +2086,8 @@
               "Zoan mythique": 3,
               "Haki des rois": 2,
               "Équipage aux Cent Bêtes": 3,
-              "Équipage de Rocks": 2
+              "Équipage de Rocks": 2,
+              "Zoan": 2
             }
           }
         },
@@ -2120,7 +2126,8 @@
               "Zoan mythique",
               "Haki des rois",
               "Wano",
-              "Équipage aux Cent Bêtes"
+              "Équipage aux Cent Bêtes",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -2150,7 +2157,8 @@
               "Pirate": 2,
               "Zoan mythique": 3,
               "Haki des rois": 2,
-              "Wano": 2
+              "Wano": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4004,7 +4012,8 @@
             "univers": [
               "Dragon céleste",
               "Gorosei",
-              "Haki des rois"
+              "Haki des rois",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4035,7 +4044,8 @@
             "univers": {
               "Dragon céleste": 2,
               "Gorosei": 3,
-              "Haki des rois": 2
+              "Haki des rois": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4074,7 +4084,8 @@
             "univers": [
               "Dragon céleste",
               "Gorosei",
-              "Haki des rois"
+              "Haki des rois",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4102,7 +4113,8 @@
             "univers": {
               "Dragon céleste": 2,
               "Gorosei": 3,
-              "Haki des rois": 2
+              "Haki des rois": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4140,7 +4152,8 @@
             "univers": [
               "Dragon céleste",
               "Gorosei",
-              "Haki des rois"
+              "Haki des rois",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4170,7 +4183,8 @@
             "univers": {
               "Dragon céleste": 2,
               "Gorosei": 3,
-              "Haki des rois": 2
+              "Haki des rois": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4208,7 +4222,8 @@
             "univers": [
               "Dragon céleste",
               "Gorosei",
-              "Haki des rois"
+              "Haki des rois",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4236,7 +4251,8 @@
             "univers": {
               "Dragon céleste": 2,
               "Gorosei": 3,
-              "Haki des rois": 2
+              "Haki des rois": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4273,7 +4289,8 @@
             "univers": [
               "Dragon céleste",
               "Gorosei",
-              "Haki des rois"
+              "Haki des rois",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4300,7 +4317,8 @@
             "univers": {
               "Dragon céleste": 2,
               "Gorosei": 3,
-              "Haki des rois": 2
+              "Haki des rois": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4522,7 +4540,8 @@
             "univers": [
               "Chevalier divin",
               "Zoan mythique",
-              "Dragon céleste"
+              "Dragon céleste",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4549,7 +4568,8 @@
             "univers": {
               "Chevalier divin": 3,
               "Zoan mythique": 3,
-              "Dragon céleste": 2
+              "Dragon céleste": 2,
+              "Zoan": 2
             }
           }
         },
@@ -4950,7 +4970,8 @@
             "univers": [
               "Zoan mythique",
               "Haki des rois",
-              "Marine"
+              "Marine",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -4976,7 +4997,8 @@
             "univers": {
               "Zoan mythique": 3,
               "Haki des rois": 2,
-              "Marine": 3
+              "Marine": 3,
+              "Zoan": 2
             }
           }
         },
@@ -6123,7 +6145,8 @@
             "univers": [
               "Zoan mythique",
               "Haki des rois",
-              "Géant"
+              "Géant",
+              "Zoan"
             ]
           },
           "tagRarity": {
@@ -6152,7 +6175,8 @@
             "univers": {
               "Zoan mythique": 3,
               "Haki des rois": 2,
-              "Géant": 3
+              "Géant": 3,
+              "Zoan": 2
             }
           }
         },
