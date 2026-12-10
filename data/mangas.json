@@ -346,7 +346,8 @@
         "Exorciste maudit",
         "Réceptacle",
         "Extension du territoire",
-        "Grade spécial"
+        "Grade spécial",
+        "Z Team"
       ]
     }
   },
@@ -6579,7 +6580,8 @@
             "univers": [
               "Saiyan",
               "Super Saiyan",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6613,7 +6615,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 3
+              "Super Saiyan": 3,
+              "Z Team": 3
             }
           }
         },
@@ -6657,7 +6660,8 @@
               "Super Saiyan",
               "Majin",
               "Armée de Freezer",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6686,7 +6690,8 @@
             },
             "univers": {
               "Saiyan": 3,
-              "Super Saiyan": 2
+              "Super Saiyan": 2,
+              "Z Team": 2
             }
           }
         },
@@ -6723,7 +6728,8 @@
             "univers": [
               "Saiyan",
               "Super Saiyan",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6746,7 +6752,8 @@
             },
             "univers": {
               "Saiyan": 2,
-              "Super Saiyan": 2
+              "Super Saiyan": 2,
+              "Z Team": 3
             }
           }
         },
@@ -6784,7 +6791,8 @@
             ],
             "univers": [
               "Namek",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6814,7 +6822,8 @@
               "Protecteur": 3
             },
             "univers": {
-              "Namek": 3
+              "Namek": 3,
+              "Z Team": 3
             }
           }
         },
@@ -6846,7 +6855,8 @@
               "Loyal"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6869,6 +6879,9 @@
               "Joyeux": 2,
               "Peureux": 2,
               "Loyal": 3
+            },
+            "univers": {
+              "Z Team": 3
             }
           }
         },
@@ -6902,7 +6915,8 @@
             "univers": [
               "Saiyan",
               "Super Saiyan",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6926,7 +6940,8 @@
             },
             "univers": {
               "Saiyan": 2,
-              "Super Saiyan": 2
+              "Super Saiyan": 2,
+              "Z Team": 2
             }
           }
         },
@@ -6957,7 +6972,8 @@
             "univers": [
               "Saiyan",
               "Super Saiyan",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -6978,7 +6994,8 @@
               "Naïf": 2
             },
             "univers": {
-              "Saiyan": 2
+              "Saiyan": 2,
+              "Z Team": 2
             }
           }
         },
@@ -7010,7 +7027,8 @@
               "Travailleur"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7032,6 +7050,9 @@
               "Sérieux": 2,
               "Loyal": 2,
               "Travailleur": 2
+            },
+            "univers": {
+              "Z Team": 3
             }
           }
         },
@@ -7063,7 +7084,8 @@
               "Romantique"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7080,6 +7102,9 @@
             },
             "caractere": {
               "Romantique": 2
+            },
+            "univers": {
+              "Z Team": 3
             }
           }
         },
@@ -7108,7 +7133,8 @@
               "Loyal"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7116,6 +7142,9 @@
               "Petit": 2,
               "Peau colorée": 2,
               "Maquillage": 2
+            },
+            "role": {
+              "Allié": 2
             },
             "style-de-combat": {
               "Télékinésie": 3,
@@ -7125,8 +7154,8 @@
               "Timide": 2,
               "Loyal": 3
             },
-            "role": {
-              "Allié": 2
+            "univers": {
+              "Z Team": 3
             }
           }
         },
@@ -7162,7 +7191,8 @@
             "univers": [
               "Androïde",
               "Red Ribbon",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7187,7 +7217,8 @@
             },
             "univers": {
               "Androïde": 3,
-              "Red Ribbon": 2
+              "Red Ribbon": 2,
+              "Z Team": 2
             }
           }
         },
@@ -7220,7 +7251,8 @@
             "univers": [
               "Androïde",
               "Red Ribbon",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7372,7 +7404,8 @@
               "Pervers"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7396,6 +7429,9 @@
             "caractere": {
               "Excentrique": 2,
               "Pervers": 3
+            },
+            "univers": {
+              "Z Team": 2
             }
           }
         },
@@ -7467,7 +7503,8 @@
               "Gourmand"
             ],
             "univers": [
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7485,6 +7522,9 @@
               "Peureux": 2,
               "Paresseux": 2,
               "Gourmand": 3
+            },
+            "univers": {
+              "Z Team": 2
             }
           }
         },
@@ -7558,7 +7598,8 @@
             ],
             "univers": [
               "Saiyan",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
@@ -7599,10 +7640,14 @@
             ],
             "univers": [
               "Majin",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {
+            "physique": {
+              "Peau mate": 3
+            },
             "role": {
               "Élève": 3
             },
@@ -7615,9 +7660,6 @@
             },
             "univers": {
               "Majin": 2
-            },
-            "physique": {
-              "Peau mate": 3
             }
           }
         },
@@ -7778,7 +7820,8 @@
             ],
             "univers": [
               "Majin",
-              "Univers 7"
+              "Univers 7",
+              "Z Team"
             ]
           },
           "tagRarity": {

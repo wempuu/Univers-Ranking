@@ -1092,6 +1092,10 @@ que les Alters, au plus One for All) ni de race.
 - **Ange**
 - **Univers 6**, **Univers 10**, **Univers 11** : ⭐⭐⭐ (ou ⭐⭐) pour leurs rares représentants.
 - **Univers 7** : ⭐ pour tous les autres persos de Dragon Ball (sauf Zeno, au-dessus des univers).
+- **Z Team** : membre de la Z Team, aussi appelée Z Fighters ou Dragon Team. ⭐⭐⭐ si l'appartenance fait
+  partie de l'identité du perso (membres de la première heure qui combattent avec l'équipe) ; ⭐⭐ pour un
+  membre important mais moins associé à l'équipe (ex. Vegeta, qui la rejoint à contrecœur) ; ⭐ pour un
+  membre tardif ou ponctuel (ex. C-17, Pan).
 
 **Naruto**
 - **Kage** : chef d'un village (Hokage, Kazekage…).
