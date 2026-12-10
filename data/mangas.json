@@ -24532,7 +24532,8 @@
             },
             "univers": {
               "Lycée de Kyoto": 3,
-              "Exorciste": 2
+              "Exorciste": 2,
+              "Lycée de Tokyo": 2
             }
           }
         },
@@ -24683,7 +24684,8 @@
             "univers": {
               "Exorciste maudit": 3,
               "Grade spécial": 3,
-              "Exorciste": 2
+              "Exorciste": 2,
+              "Lycée de Tokyo": 2
             }
           }
         },
@@ -25225,7 +25227,8 @@
               "Cupide": 3
             },
             "univers": {
-              "Exorciste": 2
+              "Exorciste": 2,
+              "Lycée de Tokyo": 2
             }
           }
         },
