@@ -24574,7 +24574,8 @@
             "univers": [
               "Exorciste maudit",
               "Extension du territoire",
-              "Grade spécial"
+              "Grade spécial",
+              "Exorciste"
             ]
           },
           "tagRarity": {
@@ -24606,7 +24607,8 @@
             "univers": {
               "Exorciste maudit": 3,
               "Extension du territoire": 3,
-              "Grade spécial": 3
+              "Grade spécial": 3,
+              "Exorciste": 2
             }
           }
         },
@@ -24727,7 +24729,8 @@
             "univers": [
               "Clan Kamo",
               "Exorciste maudit",
-              "Extension du territoire"
+              "Extension du territoire",
+              "Exorciste"
             ]
           },
           "tagRarity": {
@@ -24763,7 +24766,8 @@
             "univers": {
               "Clan Kamo": 2,
               "Exorciste maudit": 3,
-              "Extension du territoire": 2
+              "Extension du territoire": 2,
+              "Exorciste": 2
             }
           }
         },
@@ -25073,7 +25077,8 @@
               "Cupide"
             ],
             "univers": [
-              "Clan Zenin"
+              "Clan Zenin",
+              "Exorciste"
             ]
           },
           "tagRarity": {
@@ -25104,7 +25109,8 @@
               "Cupide": 2
             },
             "univers": {
-              "Clan Zenin": 3
+              "Clan Zenin": 3,
+              "Exorciste": 2
             }
           }
         },
