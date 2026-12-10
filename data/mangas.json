@@ -18189,8 +18189,8 @@
               "Impulsif": 2
             },
             "univers": {
-              "Hunter": 3,
-              "Nen : Renforcement": 3
+              "Nen : Renforcement": 3,
+              "Hunter": 2
             }
           }
         },
@@ -18360,8 +18360,8 @@
               "Excentrique": 2
             },
             "univers": {
-              "Hunter": 3,
-              "Zodiaque": 2
+              "Zodiaque": 2,
+              "Hunter": 2
             }
           }
         },
@@ -18422,8 +18422,8 @@
               "Travailleur": 3
             },
             "univers": {
-              "Hunter": 3,
-              "Nen : Renforcement": 3
+              "Nen : Renforcement": 3,
+              "Hunter": 2
             }
           }
         },
@@ -18520,7 +18520,8 @@
               "Calme": 2
             },
             "univers": {
-              "Nen : Renforcement": 3
+              "Nen : Renforcement": 3,
+              "Hunter": 2
             }
           }
         },
@@ -18990,7 +18991,8 @@
             "univers": {
               "Brigade Fantôme": 2,
               "Zoldyck": 3,
-              "Nen : Manipulation": 3
+              "Nen : Manipulation": 3,
+              "Hunter": 2
             }
           }
         },
@@ -19409,7 +19411,8 @@
             },
             "univers": {
               "Brigade Fantôme": 2,
-              "Nen : Transformation": 3
+              "Nen : Transformation": 3,
+              "Hunter": 2
             }
           }
         },
@@ -20460,7 +20463,8 @@
             },
             "univers": {
               "Fourmi-chimère": 2,
-              "Nen : Renforcement": 3
+              "Nen : Renforcement": 3,
+              "Hunter": 2
             }
           }
         },
