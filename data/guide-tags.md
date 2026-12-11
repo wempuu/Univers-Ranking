@@ -98,7 +98,7 @@ Raretés impossibles :
 - UNIQUEMENT ⭐⭐ : Arme Tranchante, Bâton, Non combattant
 - UNIQUEMENT ⭐⭐⭐ : Squelette, Homme-poisson
 - UNIQUEMENT ⭐⭐⭐ : Protagoniste, Deutéragoniste, Tritagoniste, Cuisinier, Clown, Sniper
-- UNIQUEMENT ⭐⭐⭐ : Invisibilité, Contrôle du son, Pouvoir musical, Magnétisme, Pétrification, Pouvoir Romantique, Chronomorphose, Séisme, Copie, Pouvoir culinaire, Dévoration
+- UNIQUEMENT ⭐⭐⭐ : Invisibilité, Contrôle du son, Pouvoir musical, Magnétisme, Pétrification, Pouvoir Romantique, Chronomorphose, Séisme, Copie, Pouvoir culinaire
 - UNIQUEMENT ⭐⭐⭐ : Pervers
 - SI Vieillesse : Cheveux gris / blancs MAX ⭐ (sauf : King, Imu)
 
@@ -940,8 +940,9 @@ Même définition pour **Cheveux rouges** (rouge vif), **Cheveux roux** (orange)
     pas ce tag : il reçoit au moins 1 tag Combat, le plus associable à lui.
 - **Dévoration** : le pouvoir du perso lui permet de manger des gens ou des objets (ex. Wapol, Gluttony
   de Fullmetal Alchemist).
-  - ⭐ et ⭐⭐ : jamais.
-  - ⭐⭐⭐ : tous les persos qui ont le tag.
+  - ⭐ : le perso mange seulement son élément pour reprendre des forces (ex. les Chasseurs de dragons de Fairy Tail).
+  - ⭐⭐ : jamais.
+  - ⭐⭐⭐ : le perso mange des gens ou des objets (ex. Wapol, Gluttony).
 - **Lames multiples** : le perso est un épéiste qui se bat avec deux épées ou plus.
   - ⭐ : jamais.
   - ⭐⭐ : le perso s'est déjà battu avec plusieurs lames (ex. Killer Bee).
