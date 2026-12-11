@@ -385,7 +385,15 @@
         "Golden Wind",
         "Stone Ocean",
         "Steel Ball Run",
-        "JoJolion"
+        "JoJolion",
+        "Qin",
+        "Zhao",
+        "Wei",
+        "Six Grands Généraux de Qin",
+        "Trois Grands Célestes de Zhao",
+        "Quatre Rois Célestes de Wei",
+        "Unité Hi Shin",
+        "Tribus des montagnes"
       ]
     }
   },
@@ -36542,6 +36550,1358 @@
               "Manieur de Stand": 3,
               "Passione": 3,
               "Golden Wind": 3
+            }
+          }
+        }
+      ]
+    },
+    "kingdom": {
+      "title": "Kingdom",
+      "groups": [
+        {
+          "id": "hishin",
+          "label": "Unité Hi Shin"
+        },
+        {
+          "id": "generaux",
+          "label": "Généraux de Qin"
+        },
+        {
+          "id": "cour",
+          "label": "Cour de Qin"
+        },
+        {
+          "id": "royaumes",
+          "label": "Autres royaumes"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Shin",
+          "group": "hishin",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64573-Lketo3ID6eNl.jpg",
+          "tags": {
+            "physique": [
+              "Enfant",
+              "Muscle",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Protagoniste",
+              "Rival",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Orphelin",
+              "Esclave / Opprimé",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Arme Tranchante",
+              "Super-force",
+              "Super-vitesse",
+              "Durabilité"
+            ],
+            "caractere": [
+              "Colérique",
+              "Courageux",
+              "Naïf",
+              "Loyal",
+              "Déterminé",
+              "Impulsif",
+              "Charismatique",
+              "Travailleur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Qin",
+              "Unité Hi Shin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Protagoniste": 3,
+              "Rival": 2,
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Orphelin": 2,
+              "Esclave / Opprimé": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Arme Tranchante": 2,
+              "Super-force": 2,
+              "Durabilité": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Courageux": 3,
+              "Loyal": 2,
+              "Déterminé": 3,
+              "Impulsif": 3,
+              "Charismatique": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Qin": 3,
+              "Unité Hi Shin": 3
+            }
+          }
+        },
+        {
+          "name": "Kyou Kai",
+          "group": "hishin",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65445-bdvFkod8JpZ1.jpg",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Bras droit",
+              "Médecin",
+              "Assassin",
+              "Soldat",
+              "Chef militaire",
+              "Orphelin",
+              "Frère / Soeur",
+              "Tritagoniste",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Super-vitesse",
+              "Battle IQ",
+              "Soin"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Stratège",
+              "Vengeur",
+              "Froid"
+            ],
+            "univers": [
+              "Qin",
+              "Unité Hi Shin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Bras droit": 2,
+              "Assassin": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Frère / Soeur": 2,
+              "Tritagoniste": 3
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Super-vitesse": 2,
+              "Battle IQ": 2,
+              "Soin": 2
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 2,
+              "Stratège": 2,
+              "Vengeur": 3,
+              "Froid": 3
+            },
+            "univers": {
+              "Qin": 2,
+              "Unité Hi Shin": 3
+            }
+          }
+        },
+        {
+          "name": "Ten",
+          "group": "hishin",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65407-Thy96GwaSNdf.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Enfant",
+              "Masque"
+            ],
+            "role": [
+              "Allié",
+              "Médecin",
+              "Soldat",
+              "Conseiller",
+              "Orphelin",
+              "Mascotte",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Armes à distance",
+              "Battle IQ",
+              "Soin"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Intelligent",
+              "Déterminé",
+              "Curieux",
+              "Stratège",
+              "Cupide"
+            ],
+            "univers": [
+              "Qin",
+              "Unité Hi Shin",
+              "Tribus des montagnes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 3,
+              "Masque": 2
+            },
+            "role": {
+              "Allié": 2,
+              "Soldat": 2,
+              "Conseiller": 2,
+              "Orphelin": 2,
+              "Mascotte": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Armes à distance": 2,
+              "Battle IQ": 3,
+              "Soin": 2
+            },
+            "caractere": {
+              "Intelligent": 2,
+              "Curieux": 2,
+              "Stratège": 3,
+              "Cupide": 2
+            },
+            "univers": {
+              "Qin": 2,
+              "Unité Hi Shin": 3
+            }
+          }
+        },
+        {
+          "name": "Ouki",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/65443-IJjkkvRrnsvH.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Barbe",
+              "Cicatrice",
+              "Tatouage",
+              "Bijoux / Piercings",
+              "Cape"
+            ],
+            "role": [
+              "Rival",
+              "Leader",
+              "Maître / Mentor",
+              "Soldat",
+              "Chef militaire",
+              "Noble",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Calme",
+              "Stratège",
+              "Charismatique",
+              "Excentrique",
+              "Provocateur",
+              "Blagueur"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Muscle": 2,
+              "Cape": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 3,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Noble": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-force": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Stratège": 3,
+              "Charismatique": 3,
+              "Excentrique": 3,
+              "Provocateur": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Qin": 3,
+              "Six Grands Généraux de Qin": 3
+            }
+          }
+        },
+        {
+          "name": "Kanki",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137855-2DbejZ4TErnw.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Barbe",
+              "Cicatrice",
+              "Bijoux / Piercings"
+            ],
+            "role": [
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Criminel"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Battle IQ",
+              "Pièges / Ruses"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Manipulateur",
+              "Sadique",
+              "Stratège",
+              "Charismatique",
+              "Mystérieux",
+              "Provocateur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Bijoux / Piercings": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Criminel": 3
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Battle IQ": 3,
+              "Pièges / Ruses": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Manipulateur": 2,
+              "Sadique": 3,
+              "Stratège": 3,
+              "Charismatique": 2,
+              "Provocateur": 2,
+              "Nonchalant": 2
+            },
+            "univers": {
+              "Qin": 2,
+              "Six Grands Généraux de Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Ousen",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87540-QE419IogVrad.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Barbe",
+              "Couvre-chef",
+              "Masque"
+            ],
+            "role": [
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Parent",
+              "Noble"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Battle IQ",
+              "Pièges / Ruses"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Égoïste",
+              "Stratège",
+              "Mystérieux",
+              "Perfectionniste",
+              "Froid"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Couvre-chef": 2,
+              "Masque": 3
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Parent": 2,
+              "Noble": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Battle IQ": 3,
+              "Pièges / Ruses": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Intelligent": 3,
+              "Stratège": 3,
+              "Mystérieux": 2,
+              "Perfectionniste": 2,
+              "Froid": 3
+            },
+            "univers": {
+              "Qin": 2,
+              "Six Grands Généraux de Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Hyou Kou",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/121231-uTEKI2nmCXxN.jpg",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Grand",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Moustache",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Leader",
+              "Maître / Mentor",
+              "Soldat",
+              "Chef militaire"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Impulsif",
+              "Excentrique",
+              "Fêtard"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Vieillesse": 2,
+              "Barbe": 2,
+              "Moustache": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Soldat": 2,
+              "Chef militaire": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Impulsif": 3,
+              "Excentrique": 2,
+              "Fêtard": 2
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Mou Ten",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87538-6TtSKneZ3etw.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Bijoux / Piercings",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Leader",
+              "Élève",
+              "Soldat",
+              "Chef militaire",
+              "Héritier / Héritière",
+              "Frère / Soeur",
+              "Noble"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Calme",
+              "Intelligent",
+              "Stratège",
+              "Protecteur",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Rival": 2,
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Héritier / Héritière": 2,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Joyeux": 3,
+              "Intelligent": 2,
+              "Stratège": 3,
+              "Protecteur": 2,
+              "Nonchalant": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Tou",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/66931-NgtPIjU6TQnI.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Moustache",
+              "Yeux spéciaux"
+            ],
+            "role": [
+              "Leader",
+              "Bras droit",
+              "Soldat",
+              "Chef militaire"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal",
+              "Excentrique",
+              "Blagueur"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Cheveux longs": 2,
+              "Moustache": 3
+            },
+            "role": {
+              "Leader": 2,
+              "Bras droit": 3,
+              "Soldat": 2,
+              "Chef militaire": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 3,
+              "Loyal": 3,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Qin": 2,
+              "Six Grands Généraux de Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Mou Bu",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b70195-EG7Jhy0sKpFH.png",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Barbe"
+            ],
+            "role": [
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Parent",
+              "Frère / Soeur",
+              "Noble",
+              "Organisation"
+            ],
+            "style-de-combat": [
+              "Arme contondante",
+              "Super-force"
+            ],
+            "caractere": [
+              "Colérique",
+              "Arrogant",
+              "Courageux",
+              "Impulsif"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Grand": 2,
+              "Muscle": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Parent": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Arme contondante": 3,
+              "Super-force": 2
+            },
+            "caractere": {
+              "Colérique": 2,
+              "Arrogant": 3,
+              "Courageux": 2,
+              "Impulsif": 2
+            },
+            "univers": {
+              "Qin": 2,
+              "Six Grands Généraux de Qin": 3
+            }
+          }
+        },
+        {
+          "name": "Ouhon",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87535-x70f4WECTTcJ.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Rival",
+              "Leader",
+              "Élève",
+              "Soldat",
+              "Chef militaire",
+              "Héritier / Héritière",
+              "Parent",
+              "Noble",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Arme perçante",
+              "Super-vitesse",
+              "Battle IQ",
+              "Lance"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Arrogant",
+              "Loyal",
+              "Déterminé",
+              "Protecteur",
+              "Froid",
+              "Travailleur"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "role": {
+              "Rival": 3,
+              "Leader": 2,
+              "Élève": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Héritier / Héritière": 2,
+              "Noble": 2
+            },
+            "style-de-combat": {
+              "Arme perçante": 3,
+              "Battle IQ": 2,
+              "Lance": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Arrogant": 3,
+              "Déterminé": 2,
+              "Froid": 2,
+              "Travailleur": 2
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Heki",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65411-6djQdrUHFtmV.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Barbe",
+              "Moustache",
+              "Couvre-chef",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Bras droit",
+              "Soldat",
+              "Chef militaire",
+              "Prisonnier",
+              "Esclave / Opprimé"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Arme Tranchante"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Peureux",
+              "Naïf",
+              "Altruiste",
+              "Loyal",
+              "Déterminé",
+              "Protecteur"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Moustache": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Esclave / Opprimé": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Arme Tranchante": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Courageux": 2,
+              "Loyal": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Yotanwa",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b66701-UJIKRkxzzG1D.png",
+          "tags": {
+            "physique": [
+              "Femme",
+              "Cheveux roux",
+              "Cornes",
+              "Masque",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Chef militaire",
+              "Roi / Reine"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Super-vitesse"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Courageux",
+              "Intelligent",
+              "Déterminé",
+              "Charismatique",
+              "Protecteur"
+            ],
+            "univers": [
+              "Qin",
+              "Six Grands Généraux de Qin",
+              "Tribus des montagnes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Femme": 2,
+              "Cheveux roux": 2,
+              "Cornes": 2,
+              "Masque": 3,
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Chef militaire": 2,
+              "Roi / Reine": 3
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Déterminé": 2,
+              "Charismatique": 3,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Qin": 2,
+              "Six Grands Généraux de Qin": 2,
+              "Tribus des montagnes": 3
+            }
+          }
+        },
+        {
+          "name": "Bajio",
+          "group": "generaux",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/n132037-VH6uAllnGv7l.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Masque"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Bras droit",
+              "Orphelin"
+            ],
+            "style-de-combat": [
+              "Combat à mains nues",
+              "Épée",
+              "Super-force",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Loyal"
+            ],
+            "univers": [
+              "Qin",
+              "Tribus des montagnes"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Masque": 3
+            },
+            "role": {
+              "Bras droit": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Super-force": 2,
+              "Lames multiples": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Loyal": 3
+            },
+            "univers": {
+              "Tribus des montagnes": 3
+            }
+          }
+        },
+        {
+          "name": "Ei Sei",
+          "group": "cour",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64109-L69p4dz68Dms.jpg",
+          "tags": {
+            "physique": [
+              "Muscle",
+              "Cheveux longs",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Leader",
+              "Roi / Reine",
+              "Fugitif",
+              "Deutéragoniste",
+              "Parent",
+              "Frère / Soeur",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Épée"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Courageux",
+              "Intelligent",
+              "Déterminé",
+              "Charismatique",
+              "Froid"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Leader": 3,
+              "Roi / Reine": 2,
+              "Fugitif": 2,
+              "Deutéragoniste": 3,
+              "Frère / Soeur": 2
+            },
+            "style-de-combat": {
+              "Épée": 2
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Courageux": 2,
+              "Intelligent": 2,
+              "Déterminé": 3,
+              "Charismatique": 3,
+              "Froid": 2
+            },
+            "univers": {
+              "Qin": 3
+            }
+          }
+        },
+        {
+          "name": "Ryo Fui",
+          "group": "cour",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/66705-6D99gyHLBr8n.jpg",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Barbe",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Marchand",
+              "Conseiller",
+              "Organisation",
+              "Couple"
+            ],
+            "style-de-combat": [
+              "Non combattant"
+            ],
+            "caractere": [
+              "Calme",
+              "Arrogant",
+              "Intelligent",
+              "Manipulateur",
+              "Égoïste",
+              "Charismatique",
+              "Cupide"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 2,
+              "Marchand": 2,
+              "Conseiller": 2,
+              "Organisation": 2
+            },
+            "style-de-combat": {
+              "Non combattant": 2
+            },
+            "caractere": {
+              "Arrogant": 2,
+              "Intelligent": 2,
+              "Manipulateur": 3,
+              "Charismatique": 2,
+              "Cupide": 2
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Shouheikun",
+          "group": "cour",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b70199-Ze0BXbCWJDvx.png",
+          "tags": {
+            "physique": [
+              "Cheveux longs",
+              "Barbe",
+              "Uniforme militaire",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Allié",
+              "Leader",
+              "Maître / Mentor",
+              "Élève",
+              "Chef militaire",
+              "Conseiller",
+              "Ennemi devenu allié"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Stratège",
+              "Mystérieux",
+              "Froid"
+            ],
+            "univers": [
+              "Qin"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Leader": 2,
+              "Maître / Mentor": 2,
+              "Chef militaire": 3,
+              "Conseiller": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Sérieux": 2,
+              "Calme": 2,
+              "Intelligent": 3,
+              "Stratège": 3
+            },
+            "univers": {
+              "Qin": 2
+            }
+          }
+        },
+        {
+          "name": "Ri Boku",
+          "group": "royaumes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/76788-Ln8sT7C6DhR8.jpg",
+          "tags": {
+            "physique": [
+              "Grand",
+              "Muscle",
+              "Cheveux longs",
+              "Barbe",
+              "Cicatrice",
+              "Tenue traditionnelle"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Conseiller"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Sérieux",
+              "Calme",
+              "Intelligent",
+              "Altruiste",
+              "Loyal",
+              "Stratège",
+              "Charismatique",
+              "Protecteur"
+            ],
+            "univers": [
+              "Zhao",
+              "Trois Grands Célestes de Zhao"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Tenue traditionnelle": 2
+            },
+            "role": {
+              "Antagoniste": 3,
+              "Leader": 3,
+              "Soldat": 2,
+              "Chef militaire": 3,
+              "Conseiller": 2
+            },
+            "style-de-combat": {
+              "Épée": 2,
+              "Battle IQ": 3
+            },
+            "caractere": {
+              "Calme": 2,
+              "Intelligent": 3,
+              "Loyal": 2,
+              "Stratège": 3,
+              "Charismatique": 2,
+              "Protecteur": 2
+            },
+            "univers": {
+              "Zhao": 3,
+              "Trois Grands Célestes de Zhao": 3
+            }
+          }
+        },
+        {
+          "name": "Ren Pa",
+          "group": "royaumes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/87543.jpg",
+          "tags": {
+            "physique": [
+              "Vieillesse",
+              "Muscle",
+              "Cheveux gris / blancs",
+              "Barbe",
+              "Moustache",
+              "Cicatrice",
+              "Uniforme militaire"
+            ],
+            "role": [
+              "Antagoniste",
+              "Leader",
+              "Soldat",
+              "Chef militaire",
+              "Traître",
+              "Conseiller",
+              "Fugitif"
+            ],
+            "style-de-combat": [
+              "Arme Tranchante",
+              "Super-force",
+              "Battle IQ"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Courageux",
+              "Charismatique",
+              "Provocateur"
+            ],
+            "univers": [
+              "Zhao",
+              "Wei",
+              "Trois Grands Célestes de Zhao"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Muscle": 2,
+              "Moustache": 2,
+              "Cicatrice": 2,
+              "Uniforme militaire": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Leader": 3,
+              "Soldat": 2,
+              "Chef militaire": 3,
+              "Traître": 3,
+              "Conseiller": 2,
+              "Fugitif": 2
+            },
+            "style-de-combat": {
+              "Arme Tranchante": 2,
+              "Super-force": 2,
+              "Battle IQ": 2
+            },
+            "caractere": {
+              "Courageux": 2,
+              "Charismatique": 3
+            },
+            "univers": {
+              "Zhao": 2,
+              "Trois Grands Célestes de Zhao": 3
+            }
+          }
+        },
+        {
+          "name": "Rinko",
+          "group": "royaumes",
+          "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87542-MW3YXoPFg5R6.jpg",
+          "tags": {
+            "physique": [
+              "Uniforme militaire",
+              "Yeux spéciaux",
+              "Prothèse / Membre manquant"
+            ],
+            "role": [
+              "Antagoniste",
+              "Bras droit",
+              "Soldat",
+              "Chef militaire",
+              "Orphelin",
+              "Frère / Soeur"
+            ],
+            "style-de-combat": [
+              "Épée",
+              "Super-force",
+              "Lames multiples"
+            ],
+            "caractere": [
+              "Joyeux",
+              "Loyal",
+              "Nonchalant",
+              "Blagueur"
+            ],
+            "univers": [
+              "Zhao",
+              "Wei",
+              "Quatre Rois Célestes de Wei"
+            ]
+          },
+          "tagRarity": {
+            "physique": {
+              "Prothèse / Membre manquant": 2
+            },
+            "role": {
+              "Antagoniste": 2,
+              "Bras droit": 2,
+              "Soldat": 2,
+              "Chef militaire": 2,
+              "Orphelin": 2
+            },
+            "style-de-combat": {
+              "Épée": 3,
+              "Lames multiples": 3
+            },
+            "caractere": {
+              "Loyal": 2,
+              "Nonchalant": 2,
+              "Blagueur": 2
+            },
+            "univers": {
+              "Wei": 2,
+              "Quatre Rois Célestes de Wei": 3
             }
           }
         }

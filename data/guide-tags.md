@@ -1179,3 +1179,11 @@ que les Alters, au plus One for All) ni de race.
 - **Joestar** : membre de la lignée Joestar (ou porteur de la tache de naissance en étoile). ⭐⭐⭐ pour les JoJo ; ⭐⭐ pour un membre de la famille moins central ; ⭐ pour un lien de sang lointain ou inattendu.
 - **Passione** : membre de la Passione. ⭐⭐⭐ si c'est son identité (ex. Bucciarati, Diavolo) ; ⭐⭐ pour un membre moins associé ; ⭐ pour un lien bref.
 - **Phantom Blood**, **Battle Tendency**, **Stardust Crusaders**, **Diamond is Unbreakable**, **Golden Wind**, **Stone Ocean**, **Steel Ball Run**, **JoJolion** : la partie où le perso apparaît. ⭐⭐⭐ pour sa partie principale ; ⭐⭐ pour une autre partie où il a un rôle important ; ⭐ pour une apparition brève dans une autre partie.
+
+**Kingdom**
+- **Qin**, **Zhao**, **Wei** : le royaume que sert le perso. ⭐⭐⭐ si ce royaume fait partie de son identité (ex. Ei Sei pour Qin, Ri Boku pour Zhao) ; ⭐⭐ pour un perso au service de ce royaume sans en être une figure ; ⭐ pour un royaume servi brièvement ou par le passé.
+- **Six Grands Généraux de Qin** : membre des Six Grands Généraux de Qin, anciens ou nouveaux. ⭐⭐⭐ si le titre fait son identité (ex. Ouki) ; ⭐⭐ pour un membre moins associé au titre.
+- **Trois Grands Célestes de Zhao** : membre des Trois Grands Célestes de Zhao. ⭐⭐⭐ si le titre fait son identité (ex. Ri Boku, Ren Pa) ; ⭐⭐ pour un membre moins associé.
+- **Quatre Rois Célestes de Wei** : membre des Quatre Rois Célestes de Ren Pa. ⭐⭐⭐ si le titre fait son identité ; ⭐⭐ pour un membre moins associé.
+- **Unité Hi Shin** : membre de l'unité Hi Shin de Shin. ⭐⭐⭐ pour ses figures (ex. Shin, Kyou Kai) ; ⭐⭐ pour un membre moins central ; ⭐ pour un lien bref.
+- **Tribus des montagnes** : membre d'une tribu des montagnes (peuple de Yotanwa). ⭐⭐⭐ si c'est son identité (ex. Yotanwa) ; ⭐⭐ pour un membre moins associé ; ⭐ pour une origine peu montrée.
