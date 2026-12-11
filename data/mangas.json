@@ -36584,6 +36584,7 @@
             "physique": [
               "Enfant",
               "Muscle",
+              "Uniforme militaire",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -36703,7 +36704,6 @@
             },
             "role": {
               "Allié": 2,
-              "Bras droit": 2,
               "Assassin": 2,
               "Soldat": 2,
               "Chef militaire": 2,
@@ -36720,7 +36720,7 @@
               "Calme": 2,
               "Intelligent": 2,
               "Stratège": 2,
-              "Vengeur": 3,
+              "Vengeur": 2,
               "Froid": 3
             },
             "univers": {
@@ -36810,7 +36810,8 @@
               "Cicatrice",
               "Tatouage",
               "Bijoux / Piercings",
-              "Cape"
+              "Cape",
+              "Uniforme militaire"
             ],
             "role": [
               "Rival",
@@ -36847,7 +36848,7 @@
             },
             "role": {
               "Rival": 2,
-              "Leader": 3,
+              "Leader": 2,
               "Maître / Mentor": 2,
               "Soldat": 2,
               "Chef militaire": 2,
@@ -36881,7 +36882,8 @@
               "Cheveux longs",
               "Barbe",
               "Cicatrice",
-              "Bijoux / Piercings"
+              "Bijoux / Piercings",
+              "Uniforme militaire"
             ],
             "role": [
               "Leader",
@@ -36912,10 +36914,6 @@
             ]
           },
           "tagRarity": {
-            "physique": {
-              "Cheveux longs": 2,
-              "Bijoux / Piercings": 2
-            },
             "role": {
               "Leader": 2,
               "Soldat": 2,
@@ -36953,7 +36951,8 @@
               "Cheveux longs",
               "Barbe",
               "Couvre-chef",
-              "Masque"
+              "Masque",
+              "Uniforme militaire"
             ],
             "role": [
               "Leader",
@@ -37026,6 +37025,7 @@
               "Cheveux gris / blancs",
               "Barbe",
               "Moustache",
+              "Uniforme militaire",
               "Yeux spéciaux"
             ],
             "role": [
@@ -37084,6 +37084,7 @@
             "physique": [
               "Cheveux longs",
               "Bijoux / Piercings",
+              "Uniforme militaire",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -37153,6 +37154,7 @@
               "Muscle",
               "Cheveux longs",
               "Moustache",
+              "Uniforme militaire",
               "Yeux spéciaux"
             ],
             "role": [
@@ -37180,7 +37182,6 @@
           },
           "tagRarity": {
             "physique": {
-              "Cheveux longs": 2,
               "Moustache": 3
             },
             "role": {
@@ -37213,14 +37214,15 @@
             "physique": [
               "Grand",
               "Muscle",
-              "Barbe"
+              "Barbe",
+              "Uniforme militaire"
             ],
             "role": [
               "Leader",
               "Soldat",
               "Chef militaire",
+              "Ennemi devenu allié",
               "Parent",
-              "Frère / Soeur",
               "Noble",
               "Organisation"
             ],
@@ -37409,6 +37411,7 @@
               "Cheveux roux",
               "Cornes",
               "Masque",
+              "Uniforme militaire",
               "Tenue traditionnelle"
             ],
             "role": [
@@ -37441,16 +37444,16 @@
               "Femme": 2,
               "Cheveux roux": 2,
               "Cornes": 2,
-              "Masque": 3,
+              "Masque": 2,
               "Tenue traditionnelle": 2
             },
             "role": {
-              "Leader": 3,
+              "Leader": 2,
               "Chef militaire": 2,
-              "Roi / Reine": 3
+              "Roi / Reine": 2
             },
             "style-de-combat": {
-              "Épée": 2
+              "Épée": 3
             },
             "caractere": {
               "Courageux": 2,
@@ -37507,7 +37510,7 @@
               "Orphelin": 2
             },
             "style-de-combat": {
-              "Épée": 2,
+              "Épée": 3,
               "Super-force": 2,
               "Lames multiples": 3
             },
@@ -37622,7 +37625,7 @@
               "Tenue traditionnelle": 2
             },
             "role": {
-              "Antagoniste": 3,
+              "Antagoniste": 2,
               "Leader": 2,
               "Marchand": 2,
               "Conseiller": 2,
@@ -37661,7 +37664,8 @@
               "Élève",
               "Chef militaire",
               "Conseiller",
-              "Ennemi devenu allié"
+              "Ennemi devenu allié",
+              "Organisation"
             ],
             "style-de-combat": [
               "Arme Tranchante",
@@ -37688,7 +37692,8 @@
               "Leader": 2,
               "Maître / Mentor": 2,
               "Chef militaire": 3,
-              "Conseiller": 2
+              "Conseiller": 2,
+              "Organisation": 2
             },
             "style-de-combat": {
               "Arme Tranchante": 2,
@@ -37789,6 +37794,7 @@
             ],
             "role": [
               "Antagoniste",
+              "Rival",
               "Leader",
               "Soldat",
               "Chef militaire",
@@ -37815,6 +37821,7 @@
           },
           "tagRarity": {
             "physique": {
+              "Vieillesse": 2,
               "Muscle": 2,
               "Moustache": 2,
               "Cicatrice": 2,
@@ -37822,6 +37829,7 @@
             },
             "role": {
               "Antagoniste": 2,
+              "Rival": 2,
               "Leader": 3,
               "Soldat": 2,
               "Chef militaire": 3,
